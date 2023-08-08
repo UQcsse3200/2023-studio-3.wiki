@@ -24,6 +24,18 @@ F1. Design multiple levels
 
 (Add features here)
 
+## Projectile mechanic
+(Added this as a spinoff from the tower mechanic - will need to be implemented)
+
+### MUST HAVE
+
+1. Projectiles from both towers and enemies that cause damage
+
+### Future features
+
+F1. Projectile animations
+F2. Different projectile types
+
 ## Build mechanic
 
 ### MUST HAVE
