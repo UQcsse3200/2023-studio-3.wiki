@@ -1,0 +1,3 @@
+The earth has been destroyed by some nuclear event and there are no more viable resources available. As a result, a group of engineers have decided to venture to different planets in order to collect resources. Each planet would represent a different level and at each planet the engineers set up base and the aliens of the planet come and attack/retaliate as the humans are taking their resources. This is where the plants vs zombies idea comes in, as the engineers set up their defense and begin collecting the resource from that planet, and the aliens begin attacking.
+
+The story ends/the game is completed when the engineers have visited each planet and successfully collected all the resources and have now returned to earth to reestablish. 
