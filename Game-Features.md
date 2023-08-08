@@ -1,5 +1,3 @@
-# Game features
-
 ## The overall game mechanic - Inspired by Plants vs Zombies
 
 ### MUST HAVE
