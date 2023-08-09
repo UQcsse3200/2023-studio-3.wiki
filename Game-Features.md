@@ -47,20 +47,26 @@ F2. Different projectile types
 
 F1. Towers and fortifications can be upgraded/stacked - implement an upgrade menu?
 
-## Mobs
+## Mobs - General
 
 ### MUST HAVE
 
-1. Different elemental enemies
-> a. This needs to be clarified/expanded
-2. Mobs have weaknesses to or immunity against different attacks/effects
-3. Mobs can damage or stun towers
-4. Bosses that attack at certain waves
+1. Mobs can move in a straight line along the row in the grid
+2. Mobs have a health bar and can take damage from projectiles from the towers
+3. Mobs can send projectiles and damage towers (which also have their own health bar)
+4. Certain mobs may have immunity to certain attacks from towers (those projectiles wouldn't affect their health bar)
 
-### Future features
+### Future Features
 
-F1. Mobs can change lanes/redirect around defensive structures - (After all, they're not zombies)
-F2. (Maybe) Human engineers are selectable/controllable units that build/repair/upgrade/buff towers
+F1. Mobs can change lanes/redirect around towers (direction is randomised when they encounter a tower)
+F2. Mobs have different elemental effects
+> a. Different planets have properties that affect the mobs (may affect the projectile they send, how much damage they take from other projectiles)
+F3. (Maybe) Human engineers are selectable/controllable units that build/repair/upgrade/buff towers
+
+## Mobs - Bosses
+### MUST HAVE
+
+### Future Features
 
 ## Economy mechanic
 
