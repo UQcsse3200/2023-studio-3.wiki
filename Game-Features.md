@@ -59,9 +59,9 @@ F1. Towers and fortifications can be upgraded/stacked - implement an upgrade men
 
 ### Future Features
 
-F1. Mobs can change lanes/redirect around towers (direction is randomised when they encounter a tower)
-F2. (Maybe) Human engineers are selectable/controllable units that build/repair/upgrade/buff towers
-F3. Mobs have different elemental effects
+1. Mobs can change lanes/redirect around towers (direction is randomised when they encounter a tower)
+2. (Maybe) Human engineers are selectable/controllable units that build/repair/upgrade/buff towers
+3. Mobs have different elemental effects
 > a. Different planets have properties that affect the mobs (may affect the projectile they send, how much damage they take from other projectiles)
 
 ## Mobs - Bosses
