@@ -52,7 +52,7 @@ F1. Towers and fortifications can be upgraded/stacked - implement an upgrade men
 ### MUST HAVE
 
 1. Mobs can move in a straight line along the row in the grid
-2. Mobs have a health bar and can take damage from projectiles from the towers
+2. Mobs have a health bar and can take damage from projectiles from the towers (the health bar won't be displayed, but instead the graphic of mob will change - as they take more damage, they appear more "beaten up" etc.)
 3. Mobs can send projectiles and damage towers (which also have their own health bar)
 4. Certain mobs may have immunity to certain attacks from towers (those projectiles wouldn't affect their health bar)
 
