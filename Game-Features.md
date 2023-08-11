@@ -95,7 +95,7 @@ F1. Towers and fortifications can be upgraded/stacked - implement an upgrade men
 
 ## Mobs - Bosses
 ### MUST HAVE
-
+1. Bosses will come during significant waves
 ### Future Features
 
 ## Economy mechanic
