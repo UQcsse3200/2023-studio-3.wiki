@@ -4,6 +4,7 @@
 
 1. Fixed lanes along which towers fire and enemies move towards the resource extractors (base)
 2. The game arena is separated into a grid with discrete placement positions
+3. Aliens will come from one side like in plants vs zombies
 
 ### Future features
 
