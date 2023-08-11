@@ -5,6 +5,7 @@
 1. Fixed lanes along which towers fire and enemies move towards the resource extractors (base)
 2. The game arena is separated into a grid with discrete placement positions
 3. Aliens will come from one side like in plants vs zombies
+4. Players will have a certain amount of time to place towers and defences after each wave
 
 ### Future features
 
@@ -83,6 +84,7 @@ F1. Towers and fortifications can be upgraded/stacked - implement an upgrade men
 3. Mobs can send projectiles and damage towers (which also have their own health bar)
 4. Certain mobs may have immunity to certain attacks from towers (those projectiles wouldn't affect their health bar)
 5. Each mob has its own set of properties - speed, starting health bar, amount of damage received from a certain projectile, amount of damage given when firing its own projectile
+6. Mobs will come in waves
 
 ### Future Features
 
