@@ -109,3 +109,7 @@ F1. Towers and fortifications can be upgraded/stacked - implement an upgrade men
 ### Future features
 
 (Add features here)
+
+## HUD
+1. Health and gold will always be shown with gold being displayed on a button that opens the shop when clicked.
+2. When towers are clicked a small pop up will display the possible upgrades with costs etc.
