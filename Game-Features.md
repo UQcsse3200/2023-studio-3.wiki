@@ -1,5 +1,7 @@
 ## The overall game mechanic - Inspired by Plants vs Zombies
 
+## Map
+
 ### MUST HAVE
 
 1. Fixed lanes along which towers fire and enemies move towards the resource extractors (base)
@@ -12,23 +14,31 @@
 
 F1. Design multiple levels 
 
-## Tower mechanic
+## Towers (not including attack)
+
+* Towers can be created and placed on tiles on the map
+* Towers block movement through the tile
+* Multiple towers can be placed along one lane
+* Towers can be damaged and destroyed by mobs (towers have health)
+* Tower appearance will differ depending on type, amount of health left
+* Tower animations for construction state, firing, destruction
 
 ### MUST HAVE
 
 1. Towers that damage enemies using different weapons/effects
 2. Defensive fortifications such as walls/armour
 3. Towers have other abilities
-> a. Add abilities here...
-4. Planets buff/restrict towers
-5. Towers and structures can be upgraded - (move this to build mechanic section)
+   * Passive towers (walls) that have high health but no attacks
+   * Towers that have direct fire capability
+   * Towers that have indirect fire capability ('mortars')
 
 ### Future features
 
-(Add features here)
+1. Planets buff/restrict towers (Should this be in the map section?)
+2. Add more types of towers (different types of weapons/defensive mechanisms)
 
-## Projectile mechanic
-(Added this as a spinoff from the tower mechanic - will need to be implemented)
+
+## (Tower and Mob) Projectile mechanic
 
 * Projectile Design
   * Starting point
@@ -62,8 +72,8 @@ F1. Design multiple levels
 
 ### Future features
 
-F1. Projectile animations
-F2. Different projectile types
+1. Projectile animations
+2. Different projectile types
 
 ## Build mechanic
 
@@ -74,7 +84,7 @@ F2. Different projectile types
 
 ### Future features
 
-F1. Towers and fortifications can be upgraded/stacked - implement an upgrade menu?
+1. Towers and fortifications can be upgraded/stacked - implement an upgrade menu?
 
 ## Mobs - General
 
