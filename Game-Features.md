@@ -10,6 +10,10 @@
 4. Players will have a certain amount of time to place towers and defences after each wave
 5. HP will be human lives remaining (if a zombie gets through all defences it will take a certain amount of lives depending on which zombie is getting through.
 
+(Isometric and multiple sided defence were considered:
+- Isometric view adds some complexity to the implementation, and it was thought would require higher quality assets.
+- Multiple sided defence was discounted due to the concern about having mobs animated from different angles, having too many lanes which would require many more towers to defend, and screen size. The entire map was to be shown on one screen without panning, which cuts down on usable screen space)
+
 ### Future features
 
 F1. Design multiple levels 
