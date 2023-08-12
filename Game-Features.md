@@ -79,6 +79,8 @@ F1. Design multiple levels
 1. Projectile animations
 2. Different projectile types
 
+[Multi‐target Projectiles](Multi‐target-Projectiles)
+
 ## Build mechanic
 
 ### MUST HAVE
