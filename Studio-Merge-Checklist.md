@@ -2,6 +2,8 @@
 
 This is a general guide that I hope everyone in the studio follows to ensure that main (and the features you've been working on) doesn't break.
 
+Later into the semester, if main is repeatedly broken, I will look to implementing a proper checklist system.
+
 ## Steps
 0. (Expected) Run the build command and test that the game is working
 1. Merge the Main branch into your current branch
