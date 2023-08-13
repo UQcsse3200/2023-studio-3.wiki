@@ -6,7 +6,7 @@
 
 1. Fixed lanes along which towers fire and enemies move towards the resource extractors (base)
 2. The game arena is separated into a grid with discrete placement positions
-3. Aliens will come from one side like in plants vs zombies
+3. Aliens will come from one side like in plants vs zombies; Using hybrid side/top-down view
 4. Players will have a certain amount of time to place towers and defences after each wave
 5. HP will be human lives remaining (if a zombie gets through all defences it will take a certain amount of lives depending on which zombie is getting through.
 
