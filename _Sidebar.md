@@ -1,6 +1,8 @@
 # Table of Contents
 [Home](./)
 
+[Game Design Document](https://github.com/UQcsse3200/2023-studio-3/wiki/Game-Design-Document)
+
 ## Game Engine
 [Getting Started](Getting-Started)
 
