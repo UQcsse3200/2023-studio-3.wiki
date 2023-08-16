@@ -2,6 +2,7 @@
 
 A prototype 'screenshot' of the game to be produced gives an indication of the direction this game will take.
 
+![image](https://cdn.discordapp.com/attachments/1132319840900747375/1141244100792827995/image.png)
 
 The environment/backdrop used in the prototype above is a part of the [Desolate Places pack](https://sim-kaart.itch.io/atmospheric-pixel-art-background-images-of-space-destinations).
 
