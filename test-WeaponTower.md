@@ -1,0 +1,1 @@
+This is going to be the page for the weapon tower.
