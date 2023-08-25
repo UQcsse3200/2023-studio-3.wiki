@@ -5,7 +5,6 @@ You can use the navigation bar on the right to find the page you're looking for.
 
 ## Studio Game
 [Studio Game Documentation](Game-Directory)
-* [Test](Test): This is the test page.
 
 ## Merge Checklist
 [Studio Merge Checklist](Studio-Merge-Checklist)
