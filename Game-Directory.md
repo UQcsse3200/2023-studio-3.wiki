@@ -1,1 +1,1 @@
-.
+* [Test](Test) : this is the test page.
