@@ -1,0 +1,1 @@
+General mobs are a type of entity which traverse across the grid, towards the towers. When they are in a certain range of the towers, they shoot projectiles to try and destroy the towers.
