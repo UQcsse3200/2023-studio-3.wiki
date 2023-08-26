@@ -1,0 +1,1 @@
+This page will contain all the entities added by Team 2.
