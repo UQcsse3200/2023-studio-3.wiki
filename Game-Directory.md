@@ -1,2 +1,2 @@
 # Entities
-**This page includes all the new added entities in the game.
+**This page includes all the new added entities in the game.**
