@@ -1,0 +1,3 @@
+This task is responsible for finding enemies in a straight line and changing the state of tower. Any Tower entity initialized should have an instance of this task in it's `AITaskComponent list`.
+
+Tower states are switched using `updateTowerState` function which assess the current state of the tower and switches if the target is in visible range. The presence of an enemy is detected using [Tower Idle](Tower-Idle) task.
