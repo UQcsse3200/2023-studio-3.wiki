@@ -1,0 +1,1 @@
+This component stores the cost of towers(including walls). Any entity that necessitates cost should contain an instance of this component.
