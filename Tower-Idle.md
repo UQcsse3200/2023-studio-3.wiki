@@ -1,0 +1,1 @@
+In this state, tower scans for enemies in a straight line using the `isTargetVisible()` function. If an enemy is found, the state of the tower is switched to deploy state followed by firing state if further checks meet.
