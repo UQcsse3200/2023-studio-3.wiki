@@ -1,1 +1,1 @@
-[Cost Component](Cost-Component)
+[Cost Component](Cost-Component) (For now)
