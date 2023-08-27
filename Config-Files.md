@@ -1,1 +1,1 @@
-`WeaponTowerConfig`, `WallTowerConfig` files create the required variables which are overriden by `configs/tower.json` file and are intialized in the `baseTowerConfig` file. More about how config files are handled can be found at [Configuring Entities](Configuring Entities) page.
+`WeaponTowerConfig`, `WallTowerConfig` files create the required variables which are overriden by `configs/tower.json` file and are intialized in the `baseTowerConfig` file. More about how config files are handled can be found at [Configuring Entities](Configuring-Entities) page.
