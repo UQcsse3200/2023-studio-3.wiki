@@ -1,1 +1,1 @@
-This is the Entity Component page.
+[Cost Component](Cost-Component)
