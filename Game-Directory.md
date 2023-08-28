@@ -3,7 +3,7 @@
 * [Tower Factory](Tower-Factory)
 
 # Components
-**All the components related to tower are mentioned below:**
+**All the newly added components for towers are mentioned below:**
 * [New Game Components](New-Game-Components)
 
 # Config Files
