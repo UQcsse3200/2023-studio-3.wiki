@@ -47,6 +47,7 @@ wall
         .addComponent(new TextureRenderComponent("images/wall.png"));
 ```
 The png image used for walls:
+
 ![wallTower](https://github.com/UQcsse3200/2023-studio-3/assets/90083703/0b46f3f2-93a3-4119-83c3-a8c0ef3f5ed2)
 
 ## UML diagram
