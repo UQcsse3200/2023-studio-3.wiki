@@ -1,5 +1,5 @@
 # Entities
-**This page includes all the newly added entities in the game.**
+**The following pages describe how newly added entities work. (For the time-being there is just tower factory)**
 * [Tower Factory](Tower-Factory)
 
 # Components
