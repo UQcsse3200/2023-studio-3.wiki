@@ -20,7 +20,7 @@ The methods defined in this class are outlined as follows:
 * `start()`: defines what to do when the task is called (in this instance, print to the terminal)
 * `getPriority() -> int`: retrieve the current task priority based on whether the action is currently occurring or not
 * `getDistanceToTarget() -> float`: retrieve the current distance between the mob and the target
-* `getActivePriority() ->int`: retrieve the current active priority to determine whether the shoot task should continue or stop
+* `getActivePriority() -> int`: retrieve the current active priority to determine whether the shoot task should continue or stop
 * `getInactivePriority() -> int`: retrieve the current inactive priority to determine whether to start the shoot task or to continue not performing the action
 * `isTargetVisible() -> bool`: returns True if the target entity is directly visible by the mob and False otherwise
 
