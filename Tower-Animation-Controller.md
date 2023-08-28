@@ -1,5 +1,5 @@
 # Introduction
-This component is responsible for responding to animation triggers ran by the `TowerCombatTask` by choosing the appropriate animation for the tower, as well as playing the respective sounds for each tower animation. The animations are ran by an `AnimationRenderComponent` present in the class, through its `startAnimation` method, which takes the animation name as an input.
+This component is responsible for responding to animation triggers ran by the `TowerCombatTask` by choosing the appropriate animation for the tower, as well as playing the respective sounds for each tower animation. The animations are ran by an `AnimationRenderComponent` present in the class, through its `startAnimation` method, which takes the animation name as an input argument, i.e. `startAnimation(name)`
 
 The sound is played by the `ServiceLocator` class, which retrieves the sound through:
 
