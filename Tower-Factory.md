@@ -11,7 +11,7 @@ Entity tower = new Entity()
     .addComponent(new ColliderComponent())
 ```
 
-## Creating a WeaponTower using `createWeaponTower()`.
+## Creating a WeaponTower `createWeaponTower()`
 This function uses the base entity created by `createBaseTower` function mentioned above and adds the (here add the link to added tasks)`AITaskComponent`, `AnimationRenderComponent` and all other components required by the weaponTower entity.
 
 The `createWeaponTower()` function adds all different components required by the Tower entity. The `configs.weapon` file loads necessary attributes which serve as variable values for other components.
