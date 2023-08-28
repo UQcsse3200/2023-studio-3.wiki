@@ -3,7 +3,7 @@ This component is responsible for responding to animation triggers ran by the `T
 
 The `ServiceLocator` class retrieves the sound and stores in a variable specific to its name as follows:
 
-`Sound [SOUND-NAME]sound ServiceLocator.getResourceService().getAsset([PATH-TO-AUDIO-FILE], Sound.class);`
+`Sound [SOUND-NAME]sound = ServiceLocator.getResourceService().getAsset([PATH-TO-AUDIO-FILE], Sound.class);`
 
 Running `.play();` on the sound variable plays the corresponding sound.
 
