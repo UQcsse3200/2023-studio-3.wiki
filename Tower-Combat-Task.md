@@ -8,7 +8,7 @@ This is achieved by using an inbuilt function `physics.raycast()`.
 ## Changing State of Tower `updateTowerState()`
 This function implements a FSM(Finite State Machine) to check and change the current state of tower.
 
-There are 4 possible states that a weaponTower can acquire namely: `*IDLE*`
+There are 4 possible states that a weaponTower can acquire namely: 
 
 This task is responsible for detecting enemies in a straight path and calling for a firing state to launch projectiles at enemies. All weapon towers must have this task in their `AITaskComponent list`.
 
