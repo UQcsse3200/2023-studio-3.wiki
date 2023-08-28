@@ -16,3 +16,5 @@ To create multiple projectiles. Simply use the spawnMultiProjectile method in th
 // Example:
 spawnMultiProjectile(new Vector2(0, 10), ghostking, towardsMobs, 20, new Vector2(2f, 2f), 7);
 ```
+
+This function, spawnMultiProjectile, is dependent on the TrajectTask class, ProjectileFactory class and the spawnProjectile function that's located in the ForestGameArea class.
