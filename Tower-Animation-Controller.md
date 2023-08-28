@@ -18,4 +18,4 @@ entity.getEvents().addListener(FIRING, this::animateFiring);
 ```
 
 ## Animators: `animate[ANIMATION-NAME]()`
-![tower](https://github.com/UQcsse3200/2023-studio-3/assets/65392157/4a515832-4ea0-4138-8959-a099e59457df, height = 100)
+![tower](https://github.com/UQcsse3200/2023-studio-3/assets/65392157/4a515832-4ea0-4138-8959-a099e59457df)
