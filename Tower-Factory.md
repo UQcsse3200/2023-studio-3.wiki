@@ -40,3 +40,7 @@ wall
         .addComponent(new CostComponent(config.cost))
         .addComponent(new TextureRenderComponent("images/wall.png"));
 ```
+## UML diagram
+The following is the UML diagram for the TowerFactory class
+
+![Screenshot 2023-08-29 024305](https://github.com/UQcsse3200/2023-studio-3/assets/90083703/99420a2f-d606-4ec4-93fa-217fca4437f7)
