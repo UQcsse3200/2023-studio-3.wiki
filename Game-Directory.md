@@ -1,6 +1,6 @@
 # Entities
 **This page includes all the newly added entities in the game.**
-* [Added Entities](Added-Entities)
+* [Tower Factory](Tower-Factory)
 
 # Components
 * [New Game Components](New-Game-Components)
