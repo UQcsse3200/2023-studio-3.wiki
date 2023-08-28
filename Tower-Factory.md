@@ -14,8 +14,11 @@ Entity tower = new Entity()
 ## Creating a WeaponTower `createWeaponTower()`
 This function uses the base entity created by `createBaseTower` function mentioned above and adds the (here add the link to added tasks)`AITaskComponent`, `AnimationRenderComponent` and all other components required by the weaponTower entity.
 
-The AITaskComponent adds a new TowerCombatTask() to the tower entity. The TowerCombatTask changes state of the tower and also triggers events for animations to take place at different states of the tower. The animationRenderComponent is responsible for the idle, stowing, firing and deploying animations. Further down, other required components are added to the base entity created before. All the configurations required for the animations are mentioned in the `.atlas` file at `images/turret01.atlas`. This is added to the render component which further uses these configs to animate different states of the tower. 
+The AITaskComponent adds a new TowerCombatTask() to the tower entity. The TowerCombatTask changes state of the tower and also triggers events for animations to take place at different states of the tower. The animationRenderComponent is responsible for the idle, stowing, firing and deploying animations. All the configurations required for the animations are mentioned in the `.atlas` file at `images/turret01.atlas`. This is added to the render component which further uses these configs to animate different states of the tower. 
 
+The `CombatStatsComponent()` and `CostComponent()` load configs from the `configs.weapon` file. The values assigned in the config files override the already existing values in the `CostComponent()` and `CombatStatsComponent()`. More information on how config files work can be found at (Configuring Entities)[Coniguring-Entities].
+
+Finally, the `AITaskComponent()`, `AnimationRenderComponent()` `CombatStatsComponent()` and `CostComponent()` are added.
 For more information about how components work you can refer to the [Components](Components) page.
 
 ## Creating a wall `createWallTower`
