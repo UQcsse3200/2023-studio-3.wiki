@@ -19,7 +19,8 @@ There are 4 possible states that a `weaponTower` can acquire. Namely: *IDLE*, *D
 ```java
 owner.getEntity().getEvents().trigger("eventName");
 ```
-The events triggered are captured by event listeners declared in [Tower Animation Controller](Tower-Animation-Controller). After an event is triggered the state of tower is updated on the map using `update()`.
+The events triggered are captured by event listeners declared in [Tower Animation Controller](Tower-Animation-Controller).
+After an event is triggered the state of tower is updated on the map using `update()`.
 
 The following code snippet shows an example of how the FSM works when switching from *IDLE* state to *DEPLOY* state if an enemy is detected in the specified range.
 ```java
