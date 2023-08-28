@@ -1,9 +1,11 @@
 # Introduction
 This component is responsible for responding to animation triggers ran by the `TowerCombatTask` by choosing the appropriate animation for the tower, as well as playing the respective sounds for each tower animation. The animations are ran by the `AnimationRenderComponent` present in the class, through its `startAnimation` method, which takes the animation name as an input argument. i.e. `startAnimation(name);`
 
-The sound is played by the `ServiceLocator` class, which retrieves the sound through:
+The `ServiceLocator` class retrieves the sound and stores in a variable specific to its name as follows:
 
-`ServiceLocator.getResourceService().getAsset([PATH-TO-AUDIO-FILE], Sound.class);`
+`Sound [SOUND-NAME]sound ServiceLocator.getResourceService().getAsset([PATH-TO-AUDIO-FILE], Sound.class);`
+
+Running `.play();` on the sound variable plays the corresponding sound.
 
 
 ## Initializer: `create()`
