@@ -2,6 +2,7 @@
 Everything that exists in the game is an Entity. Entities on their own cannot do anything as much but act as containers in which components can be added which inevitably gives them their functionality and character.
 One of the main entities to be created in the game are Towers. In order to create tower entities and provide them with relevant components, a TowerFactory class has been implemented. The following part of this page explains how everything works in the TowerFactory class.
 
+## Base Tower function: `createBaseTower()`
 The function createBaseTower is in charge of assigning fundamental functional components such as the collider component, hitbox component, and Physics components that are identical for all entities.
 
 The `createWeaponTower()` function adds all different components required by the Tower entity. The `configs.weapon` file loads necessary attributes which serve as variable values for other components.
