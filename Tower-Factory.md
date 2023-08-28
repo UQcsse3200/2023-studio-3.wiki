@@ -15,6 +15,17 @@ Entity tower = new Entity()
 This function uses the base entity created by `createBaseTower` function mentioned above and adds the (here add the link to added tasks)`AITaskComponent`, `AnimationRenderComponent` and all other components required by the weaponTower entity.
 
 The AITaskComponent adds a new TowerCombatTask() to the tower entity. The TowerCombatTask changes state of the tower and also triggers events for animations to take place at different states of the tower. The animationRenderComponent is responsible for the idle, stowing, firing and deploying animations. All the configurations required for the animations are mentioned in the `.atlas` file at `images/turret01.atlas`. This is added to the render component which further uses these configs to animate different states of the tower. 
+The following code loads assets from the .atlas file and adds the required animations for the weaponTower:
+```java 
+AnimationRenderComponent animator =
+        new AnimationRenderComponent(
+                ServiceLocator.getResourceService()
+                        .getAsset("images/turret01.atlas", TextureAtlas.class));
+animator.addAnimation("idle", 0.3f, Animation.PlayMode.LOOP);
+animator.addAnimation("stow", 0.2f, Animation.PlayMode.NORMAL);
+animator.addAnimation("deploy", 0.2f, Animation.PlayMode.REVERSED);
+animator.addAnimation("firing", 0.1f, Animation.PlayMode.LOOP);
+```
 
 The `CombatStatsComponent()` and `CostComponent()` load configs from the `configs.weapon` file. The values assigned in the config files override the already existing values in the `CostComponent()` and `CombatStatsComponent()`. More information on how config files work can be found at (Configuring Entities)[Coniguring-Entities].
 
