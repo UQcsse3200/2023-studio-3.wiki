@@ -6,8 +6,15 @@ The sound is played by the `ServiceLocator` class, which retrieves the sound thr
 `ServiceLocator.getResourceService().getAsset([PATH-TO-AUDIO-FILE], Sound.class)`
 
 
-## Base Tower function: `createBaseTower()`
-The function createBaseTower is in charge of assigning fundamental functional components such as the collider component, hitbox component, and Physics components that are identical for all entities. This function creates a base entity that can be further given special components. All the required components can be added simply by `.addComponent()` method.
+## Initializer: `create()`
+This method configures the `AnimationRenderComponent animator` variable to refer to the `AnimationRenderComponent` present in the same entity as this component, by running ```java animator = this.entity.getComponent(AnimationRenderComponent.class);``` It then proceeds to add listeners for the tower's animation triggers as follows:
+```java
+entity.getEvents().addListener(IDLE, this::animateIdle);
+entity.getEvents().addListener(STOW, this::animateStow);
+entity.getEvents().addListener(DEPLOY, this::animateDeploy);
+entity.getEvents().addListener(FIRING, this::animateFiring);
+```
+
 
 An example of adding a `ColliderComponent()` to the `tower` entity.
 ```java 
