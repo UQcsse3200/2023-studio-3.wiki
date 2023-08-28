@@ -5,7 +5,7 @@
 # Components
 **All the newly added components for towers are mentioned below:**
 * [Cost Component](Cost-Component)
-* [Combat Stats Component](Combat-Stats-Component)
+* [Popup Menu Component](Popup-Menu-Component)
 
 # Config Files
 **This page includes all the newly added config files in the game.**
