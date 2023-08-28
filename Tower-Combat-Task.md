@@ -5,7 +5,7 @@ This task implements the AI for WeaponTower class and is responsible for changin
 This method detects obstacles in a straight line from the current position of the tower (`towerPosition` in our case) to the last position in its range to check for enemies (`maxRangePosition` for this instance) and returns `true` if an obstacle is detected and `false` otherwise.
 This is achieved by using an inbuilt function `physics.raycast()`.
 
-Following is an example of how `physics.raycast` can be used to detect enemies in a straight line:
+`physics.raycast` can be used to detect enemies in a straight line as follows:
 ```java
 if (physics.raycast(towerPosition, maxRangePosition, TARGET, hit)) {
     return true;
