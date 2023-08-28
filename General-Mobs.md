@@ -1,4 +1,4 @@
-General mobs are a type of entity which traverse across the grid, towards the towers. When they are in a certain range of the towers, they shoot projectiles to try and destroy the towers.
+General mobs are a type of NPC entity which traverse across the grid, towards the towers and following set lanes. When they are in a certain range of the towers, they shoot projectiles to try and destroy the towers.
 
 # Mob Base Entity Class
 TEXT HERE
