@@ -27,7 +27,7 @@ animator.addAnimation("deploy", 0.2f, Animation.PlayMode.REVERSED);
 animator.addAnimation("firing", 0.1f, Animation.PlayMode.LOOP);
 ```
 
-The `CombatStatsComponent()` and `CostComponent()` load configs from the `configs.weapon` file. The values assigned in the config files override the already existing values in the `CostComponent()` and `CombatStatsComponent()`. More information on how config files work can be found at (Configuring Entities)[Coniguring-Entities].
+The `CombatStatsComponent()` and `CostComponent()` load configs from the `configs.weapon` file. The values assigned in the config files override the already existing values in the `CostComponent()` and `CombatStatsComponent()`. There are 3 files implementing configurations for weaponTower and wallTower. More information on where and how these files work can be found at [Config files](Config-Files) page. To understand working of config files, please refer to [Configuring Entities](Configuring-Entities) page.
 
 Finally, the `AITaskComponent()`, `AnimationRenderComponent()` `CombatStatsComponent()` and `CostComponent()` are added.
 For more information about how components work you can refer to the [Components](Components) page.
