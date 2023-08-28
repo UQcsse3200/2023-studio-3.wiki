@@ -6,7 +6,7 @@
 **All the newly added components for towers are mentioned below:**
 * [Cost Component](Cost-Component)
 * [Popup Menu Component](Popup-Menu-Component)
-* [Tower Animation Controller](Tower Animation Controller)
+* [Tower Animation Controller](Tower-Animation-Controller)
 
 # Config Files
 **This page includes all the newly added config files in the game.**
