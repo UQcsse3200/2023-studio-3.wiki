@@ -24,6 +24,7 @@ The methods defined in this class are outlined as follows:
 * `getInactivePriority() -> int`: retrieve the current inactive priority to determine whether to start the shoot task or to continue not performing the action
 * `isTargetVisible() -> bool`: returns True if the target entity is directly visible by the mob and False otherwise
 
+## NPCFactory Class
 As noted, the class is added as a task to the `NPCFactory` class, in the `createBaseNPC(Entity target)` method. This creates a `new AIComponent()` and adds the task using `.addTask(new ShootTask(target, 10, 3f, 4f))`. This sets the initial parameters to be the target player entity, the priority to be 10, the viewDistance to be 3 and the maxChaseDistance to be 4.
 
 # Xeno Grunt Designs and Animations
