@@ -4,7 +4,7 @@
 
 # Components
 **All the newly added components for towers are mentioned below:**
-* [New Game Components](New-Game-Components)
+* [Cost Component](Const-Component)
 
 # Config Files
 **This page includes all the newly added config files in the game.**
