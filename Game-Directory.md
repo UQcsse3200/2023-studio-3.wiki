@@ -15,4 +15,3 @@
 # Tasks
 **New tasks that are to be handled by the AI are listed here.**
 * [Tower Combat Task](Tower-Combat-Task)
-* [Tower Idle Task](Tower-Idle-Task)
