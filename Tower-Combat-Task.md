@@ -1,5 +1,5 @@
 ## Introduction
-This task implements the AI for WeaponTower class and is responsible for changing the state of the tower. This includes triggering an event for idle state, detecting an enemy in a straight line, changing the state of the tower to deploying,going through Firing state and then changing back to idle going through stow state when the enemy is killed or if there are no enemies detected. The enemies are detected using the `isTargetVisible()` function and the state of the tower is changed using `updateTowerState()` function
+This task implements the AI for WeaponTower class and is responsible for changing the state of the tower. This includes triggering an event for idle state, detecting an enemy in a straight line, changing the state of the tower to deploying,going through Firing state and then changing back to idle going through stow state when the enemy is killed or if there are no enemies detected. The enemies are detected using the `isTargetVisible()` function and the state of the tower is changed using `updateTowerState()` function.
 
 ## Detecting Target `isTargetVisible()`
 This method detects obstacles in a straight line from the current given position(`towerPosition` in our case) to last position to check for enemies(`maxRangePosition` for this instance) and returns `True` if an obstacle is detected and `False` otherwise.
