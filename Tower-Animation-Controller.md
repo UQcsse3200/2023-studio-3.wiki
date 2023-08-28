@@ -3,7 +3,7 @@ This component is responsible for responding to animation triggers ran by the `T
 
 The sound is played by the `ServiceLocator` class, which retrieves the sound through:
 
-`ServiceLocator.getResourceService().getAsset([PATH-TO-SOUND], Sound.class)`
+`ServiceLocator.getResourceService().getAsset([PATH-TO-AUDIO-FILE], Sound.class)`
 
 
 ## Base Tower function: `createBaseTower()`
