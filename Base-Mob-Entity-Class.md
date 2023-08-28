@@ -1,1 +1,0 @@
-Base mob entity class wiki
