@@ -6,7 +6,7 @@ The sound is played by the `ServiceLocator` class, which retrieves the sound thr
 `ServiceLocator.getResourceService().getAsset([PATH-TO-AUDIO-FILE], Sound.class)`
 
 
-## Initializer: `create()`
+## Initializer: ### `create()`
 This method configures the `AnimationRenderComponent animator` variable to refer to the `AnimationRenderComponent` present in the same entity as this component, by running `animator = this.entity.getComponent(AnimationRenderComponent.class)` It then proceeds to add listeners for the tower's animation triggers as follows:
 ```java
 entity.getEvents().addListener(IDLE, this::animateIdle);
