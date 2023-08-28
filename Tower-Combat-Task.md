@@ -12,10 +12,10 @@ if (physics.raycast(towerPosition, maxRangePosition, TARGET, hit)) {
 }
 ```
 
-## Changing State of Tower `updateTowerState()`
-This function implements a FSM(Finite State Machine) to check and change the current state of tower.
+## Changing Tower State: `updateTowerState()`
+This function implements a FSM (Finite State Machine) to check and modify the current state of tower.
 
-There are 4 possible states that a weaponTower can acquire namely: *IDLE*, *DEPLOY*, *FIRING* and *STOW*. Each state has an animation attached which can be triggered by an event trigger with `eventName` as parameter.
+There are 4 possible states that a `weaponTower` can acquire. Namely: *IDLE*, *DEPLOY*, *FIRING* and *STOW*. Each state has an animation that can be triggered by an event trigger with `eventName` as parameter.
 ```java
 owner.getEntity().getEvents().trigger("eventName");
 ```
