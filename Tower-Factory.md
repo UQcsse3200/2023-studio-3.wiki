@@ -14,8 +14,7 @@ Entity tower = new Entity()
 ## Creating a WeaponTower `createWeaponTower()`
 This function uses the base entity created by `createBaseTower` function mentioned above and adds the (here add the link to added tasks)`AITaskComponent`, `AnimationRenderComponent` and all other components required by the weaponTower entity.
 
-The `createWeaponTower()` function adds all different components required by the Tower entity. The `configs.weapon` file loads necessary attributes which serve as variable values for other components.
+The AITaskComponent adds a new TowerCombatTask() to the tower entity. The TowerCombatTask changes state of the tower and also triggers events for animations to take place at different states of the tower. The animationRenderComponent is responsible for the idle, stowing, firing and deploying animations. Further down, other required components are added to the base entity created before. More information about how components work you can refer to the [Components](Components) page.
 
-The AITaskComponent assigns a list of tasks with their priority to the weapon tower. The animationRenderComponent is responsible for the idle, stowing, firing and deploying animations. Further down, other required components are added to the base entity created before. More information about how components work can be found at [Components](Components) page.
-
+# Creating a wall `createWallTower`
 The **Wall** tower is initialized using `createWallTower` function in a similar manner to `createWeaponTower`. Since wall towers are just obstruction in mobs path, only `CombatStats` and `CostComponent` are added.
