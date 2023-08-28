@@ -5,7 +5,7 @@ One of the main entities to be created in the game are Towers. In order to creat
 ## Base Tower function: `createBaseTower()`
 The function createBaseTower is in charge of assigning fundamental functional components such as the collider component, hitbox component, and Physics components that are identical for all entities. This function creates a base entity that can be further given special components. All the required components can be added simply by `.addComponent()` method.
 
-Here is an example that adds a new `ColliderComponent()` to the base Entity
+An example of adding a `ColliderComponent()` to the `tower` entity.
 ```java 
 Entity tower = new Entity()
     .addComponent(new ColliderComponent())
