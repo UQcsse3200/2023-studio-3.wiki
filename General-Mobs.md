@@ -3,6 +3,8 @@ General mobs are a type of NPC entity which traverse across the grid, towards th
 # Mob Base Entity Class
 TEXT HERE
 
+## UML Diagram
+
 # Mob Movement
 TEXT HERE
 
