@@ -5,6 +5,7 @@ This component is responsible for responding to animation triggers ran by the `T
 The animations are ran by an `AnimationRenderComponent` present in the class, through its `startAnimation` method, which takes the animation name as an input.
 
 The sound is played by the `ServiceLocator` class, which retrieves the sound through its
+
 `getResourceService().getAsset([PATH-TO-SOUND], Sound.class)` method.
 
 
