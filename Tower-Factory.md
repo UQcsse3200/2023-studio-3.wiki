@@ -8,7 +8,7 @@ The function createBaseTower is in charge of assigning fundamental functional co
 An example of adding a `ColliderComponent()` to the `tower` entity.
 ```java 
 Entity tower = new Entity()
-    .addComponent(new ColliderComponent())
+    .addComponent(new ColliderComponent());
 ```
 
 ## Creating a WeaponTower `createWeaponTower()`
