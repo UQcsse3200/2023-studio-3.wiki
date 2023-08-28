@@ -1,0 +1,26 @@
+# Introduction
+The game uses a currency system to enable the user to buy turrets and get upgrades. The Currency makes use of ServiceLocator to enable global access to the currency, this is done with the CurrencyService. CurrencyService is a service where you can get access to any currency that is implemented (as of Sprint 1 'Scrap').
+
+# Usage
+The main usage of currency would be buying an item, you can do this with the following:
+```java
+public class Inventory {
+
+    ArrayList<Item> inv = new ArrayList<>();
+
+    public Inventory() {}
+
+    public void buyItem(Item item) {
+        // Get the scrap from the Service Locator
+        Scrap scrap = ServiceLocator.getCurrencyService().getScrap();
+        // Check if you can buy price
+        if (scrap.canBuy(item.price())) {
+            // Decreases scrap count by price
+            scrap.modify(-item.price());
+        } else {
+            // Handle case cannot buy item
+        }
+    }
+}
+```
+where in the above you check if you can buy your item with `scrap.canBuy()` and modify the currency with `scrap.modify()`.
