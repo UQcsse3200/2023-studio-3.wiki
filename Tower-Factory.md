@@ -22,4 +22,10 @@ Finally, the `AITaskComponent()`, `AnimationRenderComponent()` `CombatStatsCompo
 For more information about how components work you can refer to the [Components](Components) page.
 
 ## Creating a wall `createWallTower`
-The **Wall** tower is initialized using `createWallTower` function in a similar manner to `createWeaponTower`. Since wall towers are just obstruction in mobs path, only `CombatStats` and `CostComponent` are added.
+The **Wall** tower is initialized using `createWallTower` function using the same base entity created using `createBaseTower`. Since the only functionality of wall tower is to obstruct the path of enemies, it does not require an `AnimationComponent` or an `AITaskComponent`. The only components added are mention in the code snippet below. These components follow the same functionality path as in `createWeaponTower`.
+```java
+wall
+        .addComponent(new CombatStatsComponent(config.health, config.baseAttack))
+        .addComponent(new CostComponent(config.cost))
+        .addComponent(new TextureRenderComponent("images/wall.png"));
+```
