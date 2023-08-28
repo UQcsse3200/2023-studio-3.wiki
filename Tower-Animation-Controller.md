@@ -26,4 +26,5 @@ void animateFiring();
 void animateStow();
 ```
 The same methods in their respective order would look like:
+
 ![tower](https://github.com/UQcsse3200/2023-studio-3/assets/65392157/8b5e2331-6d45-46a2-a5ec-e5cf15454927)
