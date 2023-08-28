@@ -14,7 +14,7 @@
   * [Components](Components)
   * [Configuring Entities](Configuring-Entities)
   * [Events](Event-System)
-  * [Projectile Mechanic](https://github.com/UQcsse3200/2023-studio-3/wiki/(Tower-and-Mob)-Projectile-Mechanic)
+  * [Projectile Mechanics](https://github.com/UQcsse3200/2023-studio-3/wiki/(Tower-and-Mob)-Projectile-Mechanics)
 </details>
 
 [Service Locator](Service-Locator)
