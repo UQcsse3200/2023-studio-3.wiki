@@ -5,6 +5,13 @@ This task implements the AI for WeaponTower class and is responsible for changin
 This method detects obstacles in a straight line from the current given position(`towerPosition` in our case) to last position to check for enemies(`maxRangePosition` for this instance) and returns `True` if an obstacle is detected and `False` otherwise.
 This is achieved by using an inbuilt function `physics.raycast()`.
 
+Following is an example of how `physics.raycast` can be used to detect enemies in a straight line:
+```java
+if (physics.raycast(towerPosition, maxRangePosition, TARGET, hit)) {
+    return true;
+}
+```
+
 ## Changing State of Tower `updateTowerState()`
 This function implements a FSM(Finite State Machine) to check and change the current state of tower.
 
@@ -14,7 +21,7 @@ owner.getEntity().getEvents().trigger("eventName");
 ```
 The events triggered are captured by event listeners declared in [Tower Animation Controller](Tower-Animation-Controller). After an event is triggered the state of tower is updated on the map using `update()`.
 
-The following code snippet shows an example of how the FSM works when switching from *IDLE* state to *DEPLOY* state.
+The following code snippet shows an example of how the FSM works when switching from *IDLE* state to *DEPLOY* state if an enemy is detected in the specified range.
 ```java
 switch (towerState) {
     case IDLE -> {
