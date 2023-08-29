@@ -1,7 +1,8 @@
 ## Introduction
 The game uses a currency system to enable the user to buy turrets and get upgrades. The Currency makes use of ServiceLocator to enable global access to the currency, this is done with the CurrencyService. CurrencyService is a service where you can get access to any currency that is implemented (as of Sprint 1 'Scrap').
 
-![UML-economy](https://github.com/UQcsse3200/2023-studio-3/assets/104761532/c2ee434c-9ff0-47d6-be55-7ce90efab1b8)
+![UML-economy](https://github.com/UQcsse3200/2023-studio-3/assets/104761532/9d68c32f-0bc9-4662-a726-b86e3ee588aa)
+
 This is the UML for the economy class. (Some components were not expanded and can be found in other areas of the wiki.
 
 ## Usage
@@ -28,7 +29,15 @@ public class Inventory {
 ```
 where in the above you check if you can buy your item with `scrap.canBuy()` and modify the currency with `scrap.modify()`.
 
-# Currency Display
+## Currency as a Service
+
+The current currency within the game can be called anywhere within the game using the following function:
+
+```java
+ServiceLocator.getCurrencyService().getScrap()
+```
+
+## Currency Display
 A label, currently placed on the left side of the screen, which shows the amount of currency owned. Can be updated using:
 ```java
 ServiceLocator.getCurrencyService().getCurrencyDisplay().updateScrapsStats()
@@ -47,3 +56,64 @@ The design of the currency amount display on the screen was created using a comb
 The design of the mining tower was done using a 35 pixel x 35 pixel guideline for the design of towers
 
 ![mine_tower](https://github.com/UQcsse3200/2023-studio-3/assets/105903852/a746cb68-f1a5-45e2-89db-41490fb49edc)
+
+## Currency Generation Tower
+
+The currency generation towers currently generates half of the scrap value per tower every 10 seconds. This is highly subject to change based on balance and scaling.
+
+The currency generation tower inherits the base tower class and is a Tower with health, and an income generation value (this can be changed using the IncomeTowerConfig file. 
+
+
+
+The tower calls upon the CurrencyTask which is responsible for the generation:
+
+```java
+public void updateCurrency() {
+        //logger.info("Updating currency");
+        ServiceLocator.getCurrencyService().getScrap().modify(currencyAmount/2);
+        ServiceLocator.getCurrencyService().getDisplay().updateScrapsStats(); // update currency display
+
+    }
+```
+
+The above function runs periodically due to the task service running based on time.
+```java
+@Override
+    public void update() {
+        if (timeSource.getTime() >= endTime) {
+            updateCurrency(); // update currency
+            endTime = timeSource.getTime() + (interval * 1000L); // reset end time
+        }
+    }
+```
+
+## Drop Component
+
+Enemies are meant to drop "scrap" entities which can be collected using the click of the cursor at the designated location. They currently add the amount worth of the scrap (100) to the entire scrap.
+
+> Currently this is hard-coded such that scraps display on screen initially and are not connected to mobs
+
+This class was implemented by creating a DropFactory which has the DropComponent, then using a touchDown function that was defined in DropInputComponent we can collect the object.
+
+```java
+ @Override
+    public boolean touchDown(int screenX, int screenY, int pointer, int button) {
+        Vector3 worldCoordinates = new Vector3((float)  screenX , (float) screenY, 0);
+        getCamera().unproject(worldCoordinates); // translate from screen to world coordinates
+        Vector2 cursorPosition = new Vector2(worldCoordinates.x, worldCoordinates.y);
+        Entity clickedEntity = entityService.getEntityAtPosition(cursorPosition.x, cursorPosition.y);
+        //logger.info("Clicked entity: " + clickedEntity);
+        if (clickedEntity != null && clickedEntity.getComponent(DropComponent.class) != null) {
+            ServiceLocator.getCurrencyService().getScrap()
+                    .modify(clickedEntity.getComponent(DropComponent.class).getValue());
+            // add the value of the drop to the scrap
+            EntityService.removeEntity(clickedEntity); // remove the entity from the game
+            //logger.info("Scrap amount: " + ServiceLocator.getCurrencyService().getScrap().getAmount());
+            ServiceLocator.getCurrencyService().getDisplay().updateScrapsStats(); // update the display
+            return true;
+        }
+        return false;
+    }
+```
+
+This function converts screen coordinates to map coordinates and checks if the entity at that coordinate is a scrap. If it is, the scrap will be destroyed and currency will be added.
