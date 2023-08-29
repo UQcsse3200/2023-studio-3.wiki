@@ -125,3 +125,6 @@ Mobs in the game spawn on the right side of the screen and move towards the play
 
 ## WanderTask
 Mob movement was implemented by repurposing the given `WanderTask`, rather than creating an entirely new class. A new private helper function `getDirection()` was created which returned a `GridPoint` at an equal y level to where the associated entity spawned, with the x coordinate being “0”, which is the leftmost column of the map. Thus, when the `GridPoint` was given to a `MovementTask` assigned to a mob, it would move directly to the left side of the map from the player’s perspective.
+
+## ForestGameArea
+The spawning of the mobs was taken care of within the `spawnXenoGrunts()` method in `ForestGameArea`. Minimum and maximum bounds are assigned for mob spawning, which constrain the mob to only spawn in the rightmost map column, however at random y levels. The `RandomUtils` class is utilised to accomplish this. Each mob is randomly assigned to a `GridPoint`, where the entity spawns at the beginning of the game.
