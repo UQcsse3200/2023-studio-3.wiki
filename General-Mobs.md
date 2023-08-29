@@ -31,4 +31,10 @@ The methods defined in this class are outlined as follows:
 As noted, the class is added as a task to the `NPCFactory` class, in the `createBaseNPC(Entity target)` method. This creates a `new AIComponent()` and adds the task using `.addTask(new ShootTask(target, 10, 3f, 4f))`. This sets the initial parameters to be the target player entity, the priority to be 10, the viewDistance to be 3 and the maxChaseDistance to be 4.
 
 # Xeno Grunt Designs and Animations
+The [Xeno Grunt](https://pixramen.itch.io/2d-action-platformer-sci-fi-enemy-xeno-grunt) is a basic enemy mobs which spawns in high volume down each lane, capable of shooting at the tower directly in front, or swinging at it once close enough.
+
+This is the first basic mob to be implemented, and as such has a very basic but diverse ability set, which serves as the basis for future mob implementations.
+
+
+## 
 TEXT HERE
