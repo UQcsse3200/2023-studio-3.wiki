@@ -25,4 +25,7 @@ this.message = "Shoot Task Activated " + target;
 When attempting to test the movement, since the `getDirection()` function was a private helper function, it was unable to be called and tested within a JUnit test. Consequently, the functionality of mob movement was verified visually.
 
 <img width="900" alt="Screenshot 2023-08-29 134638" src="https://github.com/UQcsse3200/2023-studio-3/assets/128758122/07c56ce1-b66e-4ed4-a583-2e8c356022a0">
- 
+
+As seen, the mobs move in a straight line toward the left side of the map. This matches the expected functionality of the `WanderTask`, where the target position is set by the `getDirection()` helper function. 
+
+Again, since the spawning of mobs was implemented within a private method, testing the spawning locations using JUnit testing did not seem to be plausible. Consequently, the functionality of randomly selecting a world tile to spawn in was verified by a simple print statement to standard output. There was an associated print statement for each mob which showed its spawning coordinates. When this print statement was executed, it could be confirmed that the Xeno mod was successfully spawning on the map.
