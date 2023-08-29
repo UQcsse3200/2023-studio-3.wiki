@@ -7,6 +7,10 @@ The `ServiceLocator` class retrieves the sound and stores in a variable specific
 
 Running `.play();` on the sound variable plays the corresponding sound.
 
+The following UML diagram gives a hierarchical overview of how TowerAnimationController links with other components and perform the required animations.
+
+![Screenshot 2023-08-29 125042](https://github.com/UQcsse3200/2023-studio-3/assets/90083703/285262ad-2146-49b5-ae9e-141ffa275416)
+
 
 ## Initializer: `create()`
 This method configures the `AnimationRenderComponent animator;` variable to refer to the `AnimationRenderComponent` present in the same entity as this component, by running `animator = this.entity.getComponent(AnimationRenderComponent.class);`
