@@ -23,5 +23,5 @@ this.message = "Shoot Task Activated " + target;
 
 # Mob Movement & Spawning
 When attempting to test the movement, since the `getDirection()` function was a private helper function, it was unable to be called and tested within a JUnit test. Consequently, the functionality of mob movement was verified visually.
-<img width="600" alt="Screenshot 2023-08-29 134638" src="https://github.com/UQcsse3200/2023-studio-3/assets/128758122/07c56ce1-b66e-4ed4-a583-2e8c356022a0">
+<img width="800" alt="Screenshot 2023-08-29 134638" src="https://github.com/UQcsse3200/2023-studio-3/assets/128758122/07c56ce1-b66e-4ed4-a583-2e8c356022a0">
  
