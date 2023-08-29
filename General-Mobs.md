@@ -5,10 +5,11 @@ The purpose of the class is to be a base structure for all mobs. It functions as
  
 The `BaseEnemyConfig` holds all relevant information to initialise an advanced `CombatStatsComponent` which is responsible for handling combat-related statistics including dealing and taking damage.  
 
-`BaseEnemyConfig config = configs.specialtyEnemy;
+```
+BaseEnemyConfig config = configs.specialtyEnemy;
 …
 ….addComponent(new CombatStatsComponent(conifg.fullHealth, config.baseAttack, config.drops, config.getCloseRangeAbilities, config.getLongRangeAbilities)…
-`
+```
 
 ## UML Diagram
 TEXT/FIGURE HERE
