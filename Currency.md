@@ -1,6 +1,9 @@
 ## Introduction
 The game uses a currency system to enable the user to buy turrets and get upgrades. The Currency makes use of ServiceLocator to enable global access to the currency, this is done with the CurrencyService. CurrencyService is a service where you can get access to any currency that is implemented (as of Sprint 1 'Scrap').
 
+![UML-economy](https://github.com/UQcsse3200/2023-studio-3/assets/104761532/c2ee434c-9ff0-47d6-be55-7ce90efab1b8)
+This is the UML for the economy class. (Some components were not expanded and can be found in other areas of the wiki.
+
 ## Usage
 The main usage of currency would be buying an item, you can do this with the following:
 ```java
