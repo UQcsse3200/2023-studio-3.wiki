@@ -25,3 +25,12 @@ public void update() {
   }
 }
 ```
+
+## Stop projectile movement: `update()`
+This method updates the movement of the projectile.
+```java
+public void stop() {
+  super.stop();
+  movementTask.stop();
+}
+```
