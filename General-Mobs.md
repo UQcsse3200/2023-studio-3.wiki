@@ -11,6 +11,8 @@ BaseEnemyConfig config = configs.specialtyEnemy;
 ….addComponent(new CombatStatsComponent(conifg.fullHealth, config.baseAttack, config.drops, config.getCloseRangeAbilities, config.getLongRangeAbilities)…
 ```
 
+specialtyEnemy is a predefined enemy type. This has minimal functionality and should only be used to define a Speciality Enemy and not be used as an enemy itself.
+
 ## UML Diagram
 TEXT/FIGURE HERE
 
