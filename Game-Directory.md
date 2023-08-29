@@ -17,3 +17,4 @@
 # Tasks
 **New tasks that are to be handled by the AI are listed here.**
 * [Tower Combat Task](Tower-Combat-Task)
+* [Traject Task](https://github.com/UQcsse3200/2023-studio-3/wiki/Traject-Task)
