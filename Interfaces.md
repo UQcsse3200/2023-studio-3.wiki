@@ -33,3 +33,7 @@ Functions and methods used to deploy these into the source code :
 
 ![image](https://github.com/UQcsse3200/2023-studio-3/assets/140939713/521dcd0f-8dc5-4b49-9daf-2945e843be3f)
 
+The final picture after colour-coordinating the options and background:
+![WhatsApp Image 2023-08-29 at 14 32 00](https://github.com/UQcsse3200/2023-studio-3/assets/140939713/50ae7961-3d75-417e-8ce4-1d46f41b3e3d)
+
+* The color used in the background is : #0x809930FF.
