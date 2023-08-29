@@ -120,5 +120,8 @@ As noted, the class is added as a task to the `NPCFactory` class, in the `create
 
 The `createXenoGrunt()` function in the NPCFactory class is responsible for creating new Xeno Grunt mobs. Currently, the Xeno Grunt is created with the `BaseEnemyConfig` configuration, which holds information about the Xeno Grunt's combat abilities and drops.
 
-# Mob Movement
-TEXT HERE
+# Mob Movement & Spawning
+Mobs in the game spawn on the right side of the screen and move towards the player’s defences in order to attack them. These mobs are capable of spawning in any of the game’s “lanes”, and will only attack towers within its associated lane. The specific lane each individual mob spawns in is random between game sessions.
+
+## WanderTask
+Mob movement was implemented by repurposing the given `WanderTask`, rather than creating an entirely new class. A new private helper function `getDirection()` was created which returned a `GridPoint` at an equal y level to where the associated entity spawned, with the x coordinate being “0”, which is the leftmost column of the map. Thus, when the `GridPoint` was given to a `MovementTask` assigned to a mob, it would move directly to the left side of the map from the player’s perspective.
