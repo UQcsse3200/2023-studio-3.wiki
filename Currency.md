@@ -30,3 +30,9 @@ A label, currently placed on the left side of the screen, which shows the amount
 ```java
 ServiceLocator.getCurrencyService().getCurrencyDisplay().updateScrapsStats()
 ```
+
+# Design
+
+The design of the currency, formally known as scrap, was sourced from a resource pack (https://beast-pixels.itch.io/crafting-materials).
+
+![scrap](https://github.com/UQcsse3200/2023-studio-3/assets/105903852/34d47074-d709-49a5-9692-0c7c3397ef56)
