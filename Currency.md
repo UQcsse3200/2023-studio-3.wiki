@@ -24,3 +24,9 @@ public class Inventory {
 }
 ```
 where in the above you check if you can buy your item with `scrap.canBuy()` and modify the currency with `scrap.modify()`.
+
+# Currency Display
+A label, currently placed on the left side of the screen, which shows the amount of currency owned. Can be updated using:
+```java
+ServiceLocator.getCurrencyService().getCurrencyDisplay().updateScrapsStats()
+```
