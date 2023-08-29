@@ -40,7 +40,11 @@ The other test implemented was to check that the state correctly changes based o
 To check the implementation of the selection of weapons and applying the correct damage, the change in health before and after attack was measured. All ghosts were initialised with abilities and the player would move to the target while the game is running, and the printed stats were checked.
 
 # Xeno Grunt Designs and Animations
-TEXT HERE
+Once the assets had been chosen, the existing ghost sprites were replaced with the new ones. The game was run with the new assets and all of the ghosts had become Xeno Grunts. From here, the testing was done by inspection. 
+
+If a visual issue was observed in the game loop, elements were changed in the asset folder until the issue was no longer present. Once familiar enough with how the assets were read, a new entity was made similar to the existing ghost entity. Testing for this new entity was also done by inspection, as the testing suite was not clear on how assets and animations should be tested. Initially it was found that the entity size was too large. Different values were changed in the .atlas file corresponding to the sprite coordinates, and it was found that by making the size of the sprites larger, the entity would be rendered smaller.
+
+Elements of the `XenoAnimationController` and `ForestGameArea` class were also changed to accommodate the new entity. Additions made here were initially very similar to the ghost entity, however more changes would be made later down the line. These changes included integration of other contributions made by the rest of the team, such as `BaseEnemyConfig`. The additions here were tested by inspection too, mostly using prints to the command line to verify expected behaviour.
 
 # Mob Interactions with Towers/Projectiles
 As the projectile shooting has not yet been incorporated with the mob entities, a print statement has been included which occurs whenever the `ShootTask` is initiated. This task prints to the terminal and is initiated in the `start()` function of the class. 
