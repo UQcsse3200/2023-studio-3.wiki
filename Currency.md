@@ -36,3 +36,11 @@ ServiceLocator.getCurrencyService().getCurrencyDisplay().updateScrapsStats()
 The design of the currency, formally known as scrap, was sourced from a resource pack (https://beast-pixels.itch.io/crafting-materials).
 
 ![scrap](https://github.com/UQcsse3200/2023-studio-3/assets/105903852/34d47074-d709-49a5-9692-0c7c3397ef56)
+
+The design of the currency amount display on the screen was created using a combination of the scrap image and a banner sourced from a resource pack (https://mounirtohami.itch.io/pixel-art-gui-elements)
+
+![scrapsUI](https://github.com/UQcsse3200/2023-studio-3/assets/105903852/dc034cd8-6926-4643-80e0-6b2b51185943)
+
+The design of the mining tower was done using a 35 pixel x 35 pixel guideline for the design of towers
+
+![mine_tower](https://github.com/UQcsse3200/2023-studio-3/assets/105903852/a746cb68-f1a5-45e2-89db-41490fb49edc)
