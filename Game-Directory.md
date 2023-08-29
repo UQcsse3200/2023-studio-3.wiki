@@ -1,6 +1,7 @@
 # Entities
 **The following pages describe how newly added entities work. (For the time-being there is just tower factory)**
 * [Tower Factory](Tower-Factory)
+* [Projectile Factory](Projectile-Factory)
 
 # Components
 **All the newly added components for towers are mentioned below:**
