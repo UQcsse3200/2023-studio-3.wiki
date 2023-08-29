@@ -1,9 +1,10 @@
 # Introduction
 This task implements the AI for WeaponTower class and is responsible for changing the state of the tower. This includes triggering an event for idle state, detecting an enemy in a straight line, changing the state of the tower to deploying,going through Firing state and then changing back to idle going through stow state when the enemy is killed or if there are no enemies detected. The enemies are detected using the `isTargetVisible()` method and the state of the tower is changed using `updateTowerState()` method.
 
-The events that are triggered within the `updateTowerState()` method are captured by the [Tower Animation Controller](Tower-Animation-Controller), leading to the subsequent animation of the towers. The provided UML diagram illustrates the instantiation of the TowerCombatTask and connections of the TowerAnimationController with other components to execute the necessary animations.
+The events that are triggered within the `updateTowerState()` method are captured by the [Tower Animation Controller](Tower-Animation-Controller), leading to the subsequent animation of the towers. The provided UML diagram illustrates the instantiation of the TowerCombatTask with methods to execute the necessary events.
 
-![Tower Graphics](https://github.com/UQcsse3200/2023-studio-3/assets/90083703/cb6f56f2-c4dc-4fa8-b5c9-7708c5f6680f)
+
+![Screenshot 2023-08-29 124730](https://github.com/UQcsse3200/2023-studio-3/assets/90083703/4ea8d8e8-4502-4e65-a3c3-1e6cc231335c)
 
 
 ## Detecting the target: `isTargetVisible()`
