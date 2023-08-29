@@ -1,7 +1,42 @@
 To test each task of the General Mobs feature, a mix of JUnit tests and other tests during gameplay have been implemented.
 
-# Mob Base Entity Class
-TEXT HERE
+# BaseEntityConfig
+## BaseEnemyConfig 
+As this acts as a container the only JUnit testing written was the initialisation of the class and the `idGeneration`. This was done by ensuring no exceptions were thrown, and the `toString` matches the expected entity created. Tests for this were written under `EnemyTest`.
+
+```java
+void idGeneration() {
+   BaseEnemyConfig enemy1 = new BaseEnemyConfig(drops, closeRange, longRange);
+
+
+   BaseEnemyConfig enemy2 = new BaseEnemyConfig(drops, closeRange, longRange);
+   assertNotEquals(enemy1.getId(), enemy2.getId());
+   assertEquals(enemy1.getId() + 1, enemy2.getId());
+}
+```
+
+## Weapon, Melee & PredefinedWeapons
+These are base implementations and do not have functionality, and therefore only initialisations is required to test for. This was done by hand by implementing `Melee` and `Weapon` in `PredefinedWeapons`. Predefined weapons are used on the Xeno enemy and were tested at runtime by adding some of the attributes to close and long-range abilities of the enemies. For further development, tests for these should be implemented.
+
+## CombatStatsComponent
+There were two JUnit tests made to test that the random function worked, ensuring that random long range and close range were selected if more than one was viable. 
+
+```java
+@Test
+void shouldBeRandom() {
+ CombatStatsComponent combat = new CombatStatsComponent(100, 20);
+ ArrayList<Integer> possible = new ArrayList<>(Arrays.asList(1, 2, 3, 4, 5));
+ ArrayList<Integer> dropped = new ArrayList<>();
+ for (int i = 0; i < 20; i++) {
+     dropped.add(combat.pickRandom(possible));
+ }
+ assertFalse(Arrays.stream(dropped.toArray()).allMatch(t -> t == dropped.get(0)));
+}
+```
+The other test implemented was to check that the state correctly changes based on the current health of the entity. Other testing for the weapon selection was done during runtime. This was conducted in hand with `TouchAttackComponent` that would correctly select a long range if there were no close range, and that objects were randomly selected. Writing the tests for these is possible however, complex and was avoided and tested by hand.
+
+## TouchAttackComponent
+To check the implementation of the selection of weapons and applying the correct damage, the change in health before and after attack was measured. All ghosts were initialised with abilities and the player would move to the target while the game is running, and the printed stats were checked.
 
 # Xeno Grunt Designs and Animations
 TEXT HERE
