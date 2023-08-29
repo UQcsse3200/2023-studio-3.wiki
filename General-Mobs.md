@@ -36,9 +36,6 @@ The death animation is read from xeno-grunt-death.png by xenoGruntDeath.atlas, a
 ## XenoAnimationController Class
 The `XenoAnimationController` class listens for the events relating to the Xeno Grunts ability set, and has been set up to play the relevant animation once detected.
 
-# Mob Movement
-TEXT HERE
-
 # Mob Interactions with Towers/Projectiles
 Later in the development of the game, mobs will shoot projectiles and attack tower entities. To begin to implement this feature, a `ShootTask` class was created, which will store all the relevant information for shooting projectiles. This task is assigned to all NPC entities in the `NPCFactory` class, under the `createBaseNPC()` function. The method detects when the player entity is within range, and is visible to the mob entity, and when it is, the shoot task is initiated. Each time the player moves into this range, the task is initiated. Currently, the implementation of the task can be seen by a print statement in the terminal. Upon integrating with the projectiles and towers, a projectile entity will be seen being shot from the mob towards a particular tower. 
 
@@ -62,3 +59,5 @@ As noted, the class is added as a task to the `NPCFactory` class, in the `create
 
 The `createXenoGrunt()` function in the NPCFactory class is responsible for creating new Xeno Grunt mobs. Currently, the Xeno Grunt is created with the `BaseEnemyConfig` configuration, which holds information about the Xeno Grunt's combat abilities and drops.
 
+# Mob Movement
+TEXT HERE
