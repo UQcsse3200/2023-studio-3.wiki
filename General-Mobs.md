@@ -46,6 +46,4 @@ Attack animations are read from the xeno-grunt-melee-attack.png and xeno-grunt-r
 
 The death animation is read from xeno-grunt-death.png by xenoGruntDeath.atlas, and has a 5 frame loop. This sprite sheet has been made up from the separate PNGs xeno-grunt-death-falling.png and xeno-grunt-death-grounded.png.
 ![xeno-grunt-death](https://github.com/UQcsse3200/2023-studio-3/assets/128758122/ec3bb3d3-8797-4741-b67f-1ae937919b81)
-![xeno-grunt-death-falling](https://github.com/UQcsse3200/2023-studio-3/assets/128758122/c1fc6ce3-691d-4894-bb6f-78623f035181)
-![xeno-grunt-death-grounded](https://github.com/UQcsse3200/2023-studio-3/assets/128758122/50d98453-0f0f-4d07-b237-b87a99e2f94d)
 
