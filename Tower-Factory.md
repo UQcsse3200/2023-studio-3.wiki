@@ -2,7 +2,7 @@
 Everything that exists in the game is an Entity. Entities on their own cannot do anything as much but act as containers in which components can be added which inevitably gives them their functionality and character.
 One of the main entities to be created in the game are Towers. In order to create tower entities and provide them with relevant components, a TowerFactory class has been implemented. The following part of this page explains how everything works in the TowerFactory class.
 
-The following UML diagram given provides a hierarchical overview of how `createBaseTower()` and `createWallTower()` methods relate to Entities and TowerFactory also showing how different components are inherited from the `createBaseEntity()` method.
+The following UML diagram provides a hierarchical overview of how `createBaseTower()` and `createWallTower()` methods relate to Entities and TowerFactory also showing how different components are inherited from the `createBaseEntity()` method.
 
 ![Screenshot 2023-08-29 024305](https://github.com/UQcsse3200/2023-studio-3/assets/90083703/99420a2f-d606-4ec4-93fa-217fca4437f7)
 
