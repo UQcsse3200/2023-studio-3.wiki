@@ -30,4 +30,12 @@ public class baseTowerConfigs {
 }
 ```
 
+## fireBallConfig
+This config file defines the basic variables for Projectile entities
+```java
+public class ProjectileConfig extends BaseEntityConfig {
+  public int health = 1;
+  public int baseAttack = 0;
+}
+
 For further information about how config files are handled, please refer to [Configuring Entities](Configuring-Entities).
