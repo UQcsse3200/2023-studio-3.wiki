@@ -31,7 +31,7 @@ animator.addAnimation("deploy", 0.2f, Animation.PlayMode.REVERSED);
 animator.addAnimation("firing", 0.25f, Animation.PlayMode.LOOP);
 ```
 
-The png file for created turret using this class:
+The image used for WeaponTowers/turrets:
 
 
 ![turret_deployed](https://github.com/UQcsse3200/2023-studio-3/assets/90083703/0c1331a8-b4bb-4dc3-8083-27587ed36a91)
