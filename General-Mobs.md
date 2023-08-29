@@ -1,7 +1,7 @@
 General mobs are a type of NPC entity which traverse across the grid, towards the towers and following set lanes. When they are in a certain range of the towers, they shoot projectiles to try and destroy the towers.
 
 # UML Diagram
-FIGURE HERE
+![370810139_1001547834381069_5651423304682729100_n](https://github.com/UQcsse3200/2023-studio-3/assets/128758122/fa23dcc7-1274-49bf-860e-e98840b5d3b3)
 
 # Mob Base Entity Class
 The purpose of the class is to be a base structure for all mobs. It functions as a container for relevant information to all mobs and provides a consistent base to build future specialised mobs from. It holds all enemy stats such as health, speed, base attack, and all abilities including long-range and close-range attacks. It lacks functionality aside from retrieving information of a specific enemy and is only to be used as a base structure, helping to streamline enemy construction.
