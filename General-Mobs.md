@@ -8,7 +8,7 @@ The purpose of the class is to be a base structure for all mobs. It functions as
  
 The `BaseEnemyConfig` holds all relevant information to initialise an advanced `CombatStatsComponent` which is responsible for handling combat-related statistics including dealing and taking damage.  
 
-```
+```java
 BaseEnemyConfig config = configs.specialtyEnemy;
 …
 ….addComponent(new CombatStatsComponent(conifg.fullHealth, config.baseAttack, config.drops, config.getCloseRangeAbilities, config.getLongRangeAbilities)…
@@ -19,7 +19,7 @@ specialtyEnemy is a predefined enemy type. This has minimal functionality and sh
 ## Weapon Interface
 The `Melee` and `Projectile` classes implement the `Weapon` interface. The purpose of this interface is to promise the implementation of necessary functions and values to classes which can be used to attack. This interface is primarily featured in `CombatStatsComponent`.
 
-```
+```java
 public Weapon getWeapon(Entity target) {
   ArrayList<Melee> withinRange = withinRange(target);
   if (withinRange.size() > 0) {
@@ -34,7 +34,7 @@ The type of weapon will depend on the distance from the target and therefore can
 ## Melee Class
 The `Melee` class is used to define an ability that will deal damage but requires a minimum distance from the target. It is implemented as a sibling to Projectiles where the `CombatStatsComponent` will call for a `Weapon` and return a `Melee` for close range or `Projectile` for long range. It is designed as a base to predefined `Melee` abilities and is used in `PredefinedWeapons` class. Its purpose is to store all relevant attributes required to attack a target.
 
-```
+```java
 Melee(int damage, int attackDamage, String element, int castTime, int cooldown)
  
 Melee sword= new Melee(10, 4, “fire”, 1, 1);
@@ -43,7 +43,7 @@ Melee sword= new Melee(10, 4, “fire”, 1, 1);
 ## PredefinedWeapons Class
 This class is responsible for the storage of all weapons. All weapons should be defined in this class and accessed later. It is purely a container for weapon storage and does not have any other functionality, nor should it be used as anything else. When Specific mobs are built from the `BaseEnemyConfig` they will only contain predefined weapons from this class.
 
-```
+```java
 public class PredefinedWeapons {
 	// Melee attacks
 	public static Melee sword = new Melee(10, 4, "fire", 1, 1);
@@ -54,7 +54,7 @@ public class PredefinedWeapons {
 ## CombatStatsComponent
 `CombatStatsComponent` was expanded upon to incorporate the abilities, close-range and long-range, that enemies have. There are two initialisers for this component including the original init and a new init which requires the drops, close range and long range of the entity. There were minimal changes, majority of alterations to this file were additions. The changes made include the addition of updating the state of the entity whenever health is updated.
 
-```
+```java
 public void changeState() {
 	if (this.health <= (this.fullHealth * 0.33)) {
     	…	
@@ -72,7 +72,7 @@ The additional methods are:
 `pickRandom()`, `withinRange()` and `longRangeAttack()` work together to return the appropriate weapon when `touchAttackComponent` requests a weapon. `getWeapon()` receives a target `Entity` which will be passed to `withinRange()`. The `withinRange()` function will measure the distance between this and the target Entity’s location. For each `closeRangeAttack`, if the target is within range, it is added to a list of possible `Melee` weapons to use and it returned to `getWeapon()`. If none are returned then a `Projectile` is provided to `touchAttackComponent`, else a `Melee` is selected at random.
 
 ## TouchAttackComponent
-```
+```java
 if (combatStats.getWeapon(target) != null) {
 	targetStats.hit(combatStats.getWeapon(target).getDamage());
 ```
