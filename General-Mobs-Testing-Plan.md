@@ -1,4 +1,4 @@
-To test each task of the General Mobs feature, a mix of Unit tests and other tests during Gameplay have been implemented.
+To test each task of the General Mobs feature, a mix of JUnit tests and other tests during gameplay have been implemented.
 
 # Mob Base Entity Class
 TEXT HERE
