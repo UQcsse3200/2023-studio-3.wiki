@@ -16,4 +16,7 @@ As the projectile shooting has not yet been incorporated with the mob entities, 
   }
 ```
 
-During gameplay, if the window is minimised and not on full-screen mode, these print statements can be seen whenever the player moves within range of the Xeno Mob Entity. In future work, the projectiles will be implemented with this class so that the mob shoots projectiles at a specified target.
+During gameplay, if the window is minimised and not on full-screen mode, these print statements can be seen whenever the player moves within range of the Xeno Mob Entity. In future work, the projectiles will be implemented with this class so that the mob shoots projectiles at a specified target. The expected print message is given below, where `target` is the Entity moving within range of the mob (in this case, the player).
+```
+this.message = "Shoot Task Activated " + target;
+```
