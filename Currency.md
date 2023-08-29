@@ -3,7 +3,7 @@ The game uses a currency system to enable the user to buy turrets and get upgrad
 
 ![UML-economy](https://github.com/UQcsse3200/2023-studio-3/assets/104761532/9d68c32f-0bc9-4662-a726-b86e3ee588aa)
 
-This is the UML for the economy class. (Some components were not expanded and can be found in other areas of the wiki.
+This is the UML for the work completed by Team 5 in sprint 1. (Some components were not expanded and can be found in other areas of the wiki.)
 
 ## Usage
 The main usage of currency would be buying an item, you can do this with the following:
