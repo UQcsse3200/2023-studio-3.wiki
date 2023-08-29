@@ -5,6 +5,7 @@ To test each task of the General Mobs feature, a mix of JUnit tests and other te
 As this acts as a container the only JUnit testing written was the initialisation of the class and the `idGeneration`. This was done by ensuring no exceptions were thrown, and the `toString` matches the expected entity created. Tests for this were written under `EnemyTest`.
 
 ```java
+@Test
 void idGeneration() {
    BaseEnemyConfig enemy1 = new BaseEnemyConfig(drops, closeRange, longRange);
 
