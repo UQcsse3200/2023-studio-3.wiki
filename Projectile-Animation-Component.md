@@ -1,0 +1,1 @@
+Animations of the projectiles implemented using Atlas
