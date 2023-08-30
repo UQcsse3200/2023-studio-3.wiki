@@ -9,7 +9,7 @@
 * [Popup Menu Component](Popup-Menu-Component)
 * [Tower Animation Controller](Tower-Animation-Controller)
 * [AOE Component](AOE-Component)
-* [Projectile Animation Controller](Projectile-Animation-Controller)
+* [Projectile Animation Component](Projectile-Animation-Component)
 
 # Config Files
 **This page includes all the newly added config files in the game.**
