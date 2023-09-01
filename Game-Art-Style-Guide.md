@@ -59,6 +59,10 @@ There is also a paid Boss asset by the same creator which would be a great addit
 
 <img src="https://img.itch.zone/aW1hZ2UvMjA3OTEwNi8xMjIzMDI2Mi5naWY=/347x500/sYy2G0.gif" width="400"/>
 
+Another boss asset (free) by penusbmic is the [Bringer of Death](https://clembod.itch.io/bringer-of-death-free)
+
+<img src="https://img.itch.zone/aW1hZ2UvOTgwNzM4LzU1NzQxNDkuZ2lm/347x500/cxj2I1.gif" width="400"/>
+
 There are other assets by the same creator available, feel free to peruse the [penusbmic catalog](https://penusbmic.itch.io/) and propose their use.
 
 ### Engineers
