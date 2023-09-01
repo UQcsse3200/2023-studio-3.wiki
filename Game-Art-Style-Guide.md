@@ -1,5 +1,7 @@
 ## The game art style that has been chosen for this game is a **Pixelated art style**.
 
+Please adhere to this Art Style guide, and if in doubt consult with the design committee.
+
 The assets chosen for use in the game going forward are detailed below. The titles are suggestions for which assets to be used for particular
 game elements, with the intention of keeping the game look and feel as coherent as possible. 
 
@@ -85,7 +87,15 @@ Examples
 <img src="https://img.itch.zone/aW1nLzEwNjMzNDI1LnBuZw==/347x500/daoaFm.png" width="200"/>
 
 
+## Resources/Currency
 
+The assets in the [48 Free Minerals Pixel Art Icons]I(https://free-game-assets.itch.io/48-free-minerals-pixel-art-icons-pack) pack will allow a choice of minerals/ores for use as in-game currency
+
+<img src="https://img.itch.zone/aW1hZ2UvODcyNTg4LzQ5MDYyODMuanBn/original/6XcbLq.jpg" width="400"/>
+
+---
+
+Please adhere to this Art Style guide, and if in doubt consult with the design committee.
 
 
 
