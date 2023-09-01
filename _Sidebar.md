@@ -2,6 +2,7 @@
 [Home](./)
 
 [Game Design Document](https://github.com/UQcsse3200/2023-studio-3/wiki/Game-Design-Document)
+
 [Studio Game Documentation](https://github.com/UQcsse3200/2023-studio-3/wiki/Game-Directory)
 
 ## Game Engine
