@@ -61,7 +61,7 @@ There is also a paid Boss asset by the same creator which would be a great addit
 
 Another boss asset (free) by penusbmic is the [Bringer of Death](https://clembod.itch.io/bringer-of-death-free)
 
-<img src="https://img.itch.zone/aW1hZ2UvOTgwNzM4LzU1NzQxNDkuZ2lm/347x500/cxj2I1.gif" width="400"/>
+<img src="https://img.itch.zone/aW1hZ2UvOTgwNzM4LzU1NzQxNDUuZ2lm/347x500/x2aGkk.gif" width="400"/>
 
 There are other assets by the same creator available, feel free to peruse the [penusbmic catalog](https://penusbmic.itch.io/) and propose their use.
 
@@ -81,8 +81,8 @@ All projectiles and explosion effects will need to be taken from the following p
 * [Explosions pack](https://ansimuz.itch.io/explosion-animations-pack)
 
 Examples
-<img src="https://img.itch.zone/aW1hZ2UvOTQxMTM5LzExNjkwNDQwLmdpZg==/347x500/ay2zEx.gif" width="300"/>
-<img src="https://img.itch.zone/aW1nLzEwNjMzNDI1LnBuZw==/347x500/daoaFm.png" width="300"/>
+<img src="https://img.itch.zone/aW1hZ2UvOTQxMTM5LzExNjkwNDQwLmdpZg==/347x500/ay2zEx.gif" width="200"/>
+<img src="https://img.itch.zone/aW1nLzEwNjMzNDI1LnBuZw==/347x500/daoaFm.png" width="200"/>
 
 
 
