@@ -5,6 +5,9 @@ game elements, with the intention of keeping the game look and feel as coherent 
 
 To discuss use of assets and propose changes, please contact the design committee on their Discord server channel.
 
+Some of these assets are PAID (but carry licenses that allow use in projects) and may have been paid for by individuals so please contact the named individuals for the assets. 
+The use of paid assets has been discussed with Guowei and we have approval for their use, though this will not be considered a 'contribution' to the project for assessment purposes (As with any design elements, this is a Software Engineering course. If in doubt, refer to the ECP as always).
+
 ## Backdrops
 
 The decision has been made to use the backdrops in the [Desolate Places pack](https://sim-kaart.itch.io/atmospheric-pixel-art-background-images-of-space-destinations), namely the Dusty Moon, Hidden Desert, Misty Rocks and possibly Cloudy Mountains. Some of these images may need adapting to create enough space for the map area.
@@ -27,24 +30,59 @@ This is a paid theme, which The-AhmadAA has paid for, please contact him for acc
 
 ## Tower Entities
 
-Defensive towers, passive defensive structures, and resource extraction towers (mines) will primarily be depicted using the following assets from the itch.io creator [penusbmic](https://penusbmic.itch.io/)
+Defensive towers, passive defensive structures, and resource extraction towers (mines) will primarily be depicted using the following assets from the itch.io creator [penusbmic](https://penusbmic.itch.io/)'s Sci-Fi series [pack 5](https://penusbmic.itch.io/sci-fi-character-pack-5) and [pack 6](https://penusbmic.itch.io/sci-fi-character-pack-6)
 
-Examples of the mobs are [Xeno Grunt](https://pixramen.itch.io/2d-action-platformer-sci-fi-enemy-xeno-grunt), [this character pack](https://penusbmic.itch.io/sci-fi-character-pack-11), and possibly [the astronaut from this pack](https://mattwalkden.itch.io/free-space-runner-pack) if we implement human engineers, which are a possible future feature.
+<img src="https://img.itch.zone/aW1hZ2UvNzQzMjI1LzQxNDE3NzIuZ2lm/347x500/ATLDl1.gif" width="200"/>
+<img src="https://img.itch.zone/aW1hZ2UvNzQzMjI1LzQxNDE3NzYuZ2lm/347x500/mjF2ez.gif" width="200"/>
+<img src="https://img.itch.zone/aW1hZ2UvNzQzMjI1LzQxNDE3NzUuZ2lm/347x500/r92lSB.gif" width="200"/>
+<img src="https://img.itch.zone/aW1nLzM5NTc3NjguZ2lm/original/iU5GnV.gif" width="200"/>
+<img src="https://img.itch.zone/aW1nLzM5NTc3NzIuZ2lm/original/r34xZe.gif" width="200"/>
+<img src="https://img.itch.zone/aW1nLzUyNzk4NjcuZ2lm/original/7vgV2r.gif" width="200"/>
 
-There are also complete asset packs such as [this Robot Warfare Pack](https://mattwalkden.itch.io/free-robot-warfare-pack) which provide projectiles and effects as well. We are still looking to produce main screen, menus, and HUD elements, look for further updates on this page for those.
+
+
 
 ## Mob art style
-For now, a base mob will be created which will be used across all planets which will have different colour variations. 
 
-## Tower art style
-The assets for the initial implementation of the towers will be [this turret on opengameart.org](https://opengameart.org/content/pixel-turret-animation), and selected assets from the [robot warfare pack](https://mattwalkden.itch.io/free-robot-warfare-pack)
+### Enemies
+As with towers, mobs and bosses will be mostly visualised using assets created by itch.io creator [penusbmic](https://penusbmic.itch.io/). Some examples of mob assets that are available for use are shown below, and are all part of the [Sci-Fi series](https://penusbmic.itch.io/mega-sci-fi-character-pack). The series has 12 character packs and each pack contains one free asset. Packs 5 and 6 contain assets which will be used for towers but that still means that there are 10 free assets available for use.
 
-## Game view
-A plants vs zombie type game view will be used. We suggest working with the backdrop pictured from the [Desolate Places pack](https://sim-kaart.itch.io/atmospheric-pixel-art-background-images-of-space-destinations) until a final decision is made or the backdrop is modified to more closely suit our needs.
+<img src="https://img.itch.zone/aW1nLzQyNzU0MTkuZ2lm/original/NQ6aX8.gif" width="200"/>
 
-![image](https://github.com/UQcsse3200/2023-studio-3/assets/111224176/f85102a6-c4bd-4295-adda-23d9d9d8f3ca)
+<img src="https://img.itch.zone/aW1nLzQ0NjgzODguZ2lm/original/3aPz7q.gif" width="200"/>
+
+<img src="https://img.itch.zone/aW1nLzQ1ODcwNjQuZ2lm/original/xY8gy5.gif" width="200"/>
+
+<img src="https://img.itch.zone/aW1nLzU2MzY1OTAuZ2lm/original/YnSYHM.gif" width="200"/>
+
+There is also a paid Boss asset by the same creator which would be a great addition to the game from the Dark Series called the [Tarnished Widow Boss](https://penusbmic.itch.io/the-dark-series-the-tarnished-widow-boss)
+
+<img src="https://img.itch.zone/aW1hZ2UvMjA3OTEwNi8xMjIzMDI2Mi5naWY=/347x500/sYy2G0.gif" width="400"/>
+
+There are other assets by the same creator available, feel free to peruse the [penusbmic catalog](https://penusbmic.itch.io/) and propose their use.
+
+### Engineers
+
+As of sprint 2, there are moves to include human 'Engineers' into the game. They may be visualised using this [Sci-Fi animated army squad asset pack](https://al-core.itch.io/sci-fi-animated-army-squad)
+
+<img src="https://img.itch.zone/aW1hZ2UvMTU4Mzk3Ny85MjU2MzMxLmdpZg==/347x500/x2OF47.gif" width="400"/>
+
+This is also a paid asset pack - **update to come regarding purchase of this asset pack or replacement wiht a free asset**
+
+## Projectiles and explosion effects
+
+All projectiles and explosion effects will need to be taken from the following packs:
+
+* [Projectile pack](https://bdragon1727.itch.io/fire-pixel-bullet-16x16)
+* [Explosions pack](https://ansimuz.itch.io/explosion-animations-pack)
+
+Examples
+<img src="https://img.itch.zone/aW1hZ2UvOTQxMTM5LzExNjkwNDQwLmdpZg==/347x500/ay2zEx.gif" width="300"/>
+<img src="https://img.itch.zone/aW1nLzEwNjMzNDI1LnBuZw==/347x500/daoaFm.png" width="300"/>
 
 
-## HUD
-1. Pop up shop will appear when button displaying gold is pressed
-2. Health and gold will always be displayed on screen
+
+
+
+
+
