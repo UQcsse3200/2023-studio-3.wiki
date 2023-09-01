@@ -1,5 +1,7 @@
 # Game Art Style Concepts and Influences
 
+## For guidelines and assets decided upon by the design committee for use in the game, refer to the [Game Art Style Guide](https://github.com/UQcsse3200/2023-studio-3/wiki/Game-Art-Style-Guide)
+
 ## Monsters (example)
 https://pixramen.itch.io/2d-action-platformer-sci-fi-enemy-xeno-grunt
 
