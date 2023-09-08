@@ -1,5 +1,5 @@
 # Entities
-**The following pages describe how newly added entities work. (For the time-being there is just tower factory)**
+**The following pages describe how newly added entities work.**
 * [Tower Factory](Tower-Factory)
 * [Projectile Factory](Projectile-Factory)
 
