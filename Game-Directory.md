@@ -19,6 +19,7 @@
 
 # Tasks
 **New tasks that are to be handled by the AI are listed here.**
+
 * [Towers: Tower Combat Task](Tower-Combat-Task)
 * [Projectiles: Traject Task](Traject-Task)
 * [Engineers: Engineer Combat Task](Engineer-Combat-Task)
