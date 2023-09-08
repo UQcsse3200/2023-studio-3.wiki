@@ -24,10 +24,8 @@
 * [Tower Combat Task](Tower-Combat-Task)
 
 
-
 **Projectiles**
 * [Traject Task](Traject-Task)
-
 
 
 **Engineers**
