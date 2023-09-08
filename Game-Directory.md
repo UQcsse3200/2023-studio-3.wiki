@@ -20,16 +20,14 @@
 # Tasks
 **New tasks that are to be handled by the AI are listed here.**
 
-**Towers**
-* [Tower Combat Task](Tower-Combat-Task)
-
-
-**Projectiles**
+**Projectiles (Team 1)**
 * [Traject Task](Traject-Task)
 
+**Towers (Team 2)**
+* [Tower Combat Task](Tower-Combat-Task)
 
-**Engineers**
-* [Engineers: Engineer Combat Task](Engineer-Combat-Task)
-* [Engineers: Human Movement Task](Human-Movement-Task)
-* [Engineers: Human Wander Task](Human-Wander-Task)
-* [Engineers: Human Wait Task](Human-Wait-Task)
+**Engineers (Team 2)**
+* [Engineer Combat Task](Engineer-Combat-Task)
+* [Human Movement Task](Human-Movement-Task)
+* [Human Wander Task](Human-Wander-Task)
+* [Human Wait Task](Human-Wait-Task)
