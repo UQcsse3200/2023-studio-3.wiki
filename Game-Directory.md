@@ -12,6 +12,7 @@
 * [AOE Component](AOE-Component)
 * [Projectile Animation Component](Projectile-Animation-Component)
 * [Tower Upgrader Component](Tower-Upgrader-Component)
+* [HumanAnimationController](HumanAnimationController)
 
 # Config Files
 **This page includes all the newly added config files in the game.**
