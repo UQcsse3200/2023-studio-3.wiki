@@ -31,7 +31,9 @@ The [HumanWanderTask](add link) gives the engineer entity in-game behaviour and 
 
 An engineer entity can be instantiated by the following syntax
 
-`Entity engineer = EngineerFactory.createEngineer();`
+```
+Entity engineer = EngineerFactory.createEngineer();
+```
 
 then spawned into the game area as with any other entity using the `spawnEntityAt` function.
 
