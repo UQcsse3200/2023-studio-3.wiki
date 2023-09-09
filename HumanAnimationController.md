@@ -14,7 +14,9 @@ The events being listened for are triggered in HumanWanderTask, EngineerCombatTa
 
 A HumanAnimationController can be added to an entity as a component after creation of the entity (this usually occurs in the `EngineerFactory.createEngineer()` function)
 
-` engineer.addComponent(new HumanAnimationController())`
+```
+engineer.addComponent(new HumanAnimationController())
+```
 
 ## Sequence Diagram
 
