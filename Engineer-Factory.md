@@ -1,4 +1,4 @@
-# Overview
+# Introduction
 
 In keeping with the Factory Design Pattern in LibGDX, an EngineerFactory class is used to create instances of 'Engineer' entities, and configure them
 with all the required components.
@@ -26,3 +26,22 @@ The subsequent `engineer` instance then has the following components added:
 * `AITaskComponent`, which has a `HumanWanderTask` added.
 
 The [HumanWanderTask](add link) gives the engineer entity in-game behaviour and state, and controls detection, movement, attacking, damage and death. This task has a set of subtasks which are triggered from within, which are the [HumanMovementTask], [HumanWaitTask], and [EngineerCombatTask](add link). These tasks are adapted from the existing Ghost tasks and TowerCombatTask and modified.
+
+## Usage
+
+An engineer entity can be instantiated by the following syntax
+
+`Entity engineer = EngineerFactory.createEngineer();`
+
+then spawned into the game area as with any other entity using the `spawnEntityAt` function.
+
+## Sequence diagram
+
+The following sequence diagram shows the interaction of the EngineerFactory class with the game engine and the Entity class
+
+***Insert Sequence diagram here***
+
+*** UML diagram
+
+The following UML diagram provides insight into the structure of the class and its super classes and interfaces.
+
