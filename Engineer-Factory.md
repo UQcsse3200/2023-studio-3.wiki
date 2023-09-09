@@ -43,7 +43,8 @@ The following sequence diagram shows the interaction of the EngineerFactory clas
 
 ***Insert Sequence diagram here***
 
-*** UML diagram
+## UML diagram
 
 The following UML diagram provides insight into the structure of the class and its super classes and interfaces.
 
+***Insert UML Diagram here***
