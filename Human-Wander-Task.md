@@ -1,6 +1,6 @@
 # Introduction 
 
-The HumanWanderTask is the primary logic added to the human entity AITaskComponent in the EngineerFactory. It manages the behaviour of the engineer entity, and includes the [HumanWaitTask](Human-Wait-Task), [HumanMovementTask](Human-Movement-Task) and [EngineerCombatTask](Engineer-Combat-Task) subtasks. All engineer movement, detection of mobs, attacking, taking damage, and death are managed through this task or its subtasks.
+The HumanWanderTask is the primary logic added to the human entity AITaskComponent in the [EngineerFactory](Engineer-Factory). It manages the behaviour of the engineer entity, and includes the [HumanWaitTask](Human-Wait-Task), [HumanMovementTask](Human-Movement-Task) and [EngineerCombatTask](Engineer-Combat-Task) subtasks. All engineer movement, detection of mobs, attacking, taking damage, and death are managed through this task or its subtasks.
 
 ## Usage
 
