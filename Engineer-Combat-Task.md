@@ -11,7 +11,7 @@ This task is instantiated by [HumanWanderTask](Human-Wander-Task) through the ``
 # Task Actions
 The following task actions are called based on the game area's current state inside the overridden ```update()``` method, which is handled by the task runner implemented in ```AITaskComponent```.
 ## Detecting Enemy Mobs: ```isTargetVisible()```
-This method is able to detect any mobs within 5 lanes of the Engineer on either end of the map.
+This method is used to detect any mobs within 5 lanes of the Engineer on either end of the map.
 
 To detect a mob in a certain lane, the inbuilt ```physics.raycast()``` method is used between two vector positions on the map to detect any entities within a certain layer.
 
@@ -19,16 +19,26 @@ If detected, the position of the enemy mob is stored in a list. After the detect
 
 ### Code:
 ```
-Vector2 position = owner.getEntity().getCenterPosition();
+public boolean isTargetVisible() {
+    Vector2 position = owner.getEntity().getCenterPosition();
 
-for (int i = 5; i > -5; i--) {
-    if (physics.raycast(position, new Vector2(position.x + maxRange, position.y + i), TARGET, hit)) {
-        hits.add(hit);
-        targets.add(new Vector2(position.x + maxRange, position.y + i));
+    for (int i = 5; i > -5; i--) {
+        if (physics.raycast(position, new Vector2(position.x + maxRange, position.y + i), TARGET, hit)) {
+            hits.add(hit);
+            targets.add(new Vector2(position.x + maxRange, position.y + i));
+        }
     }
+    return !hits.isEmpty();
 }
-return !hits.isEmpty();
 ```
+## Changing Engineer State: updateEngineerState()
+This method runs a state machine for the Engineer entity to enable switching between idle and firing states.
+
+If the Engineer is idle, i.e in the ```IDLE_RIGHT``` (Right facing) state, the state machine detects for any targets using the ```isTargetVisible()``` method. If a target is found, the state is updated to ```FIRING``` and the firing animation is played for the Engineer entity.
+
+If the Engineer is in the ```FIRING``` state, the state machine first detects whether all targets have been downed. If there is no remaining target, the state is switched back to ```IDLE_RIGHT``` with the corresponding animation.
+
+The ```STATE``` enum is used to store all possible 
 
 ## Helper Methods
 The following methods are used to optimize the primary methods and remove code redundancy.
