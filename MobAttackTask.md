@@ -1,7 +1,7 @@
 # Introduction
 
-# Usage
+## Usage
 
-# Methods
+## Methods
 
-# Sequence and UML Diagram
+## Sequence and UML Diagram
