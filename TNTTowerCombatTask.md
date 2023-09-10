@@ -77,3 +77,6 @@ Using Finite State Machines (FSMs) in the `TNTTowerCombatTask` class simplifies 
 
 ## Future Implementation 
 In the future, the EXPLODE state will feature more elaborate and visually impactful animations to make the explosion feel more realistic.
+
+##Test Plan 
+TNTTowerCombatTask has been tested according to [TNTTowerCombatTask Test Plan](TNTTowerCombatTask-Test-Plan)
