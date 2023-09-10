@@ -31,19 +31,3 @@ return !hits.isEmpty();
 ```
 ## Retrieving the closest target: ```fetchTarget()```
 This method is responsible for returning the nearest target's position from the list of detected targets. To implement this logic, it uses a placeholder integer to store the distance between the Engineer and Mob lanes, and iterates through the stored positions to find the one closest to the Engineer.
-### Code:
-```
-int lowest = 10;
-
-Vector2 nearest = new Vector2(owner.getEntity().getCenterPosition().x,
-        owner.getEntity().getCenterPosition().y);
-
-// Find the nearest target from the array of targets
-for (Vector2 tgt : targets){
-    if (Math.abs(tgt.y - nearest.y) < lowest) {
-        lowest = (int)Math.abs(tgt.y - nearest.y);
-        nearest = tgt;
-    }
-}
-return nearest;
-```
