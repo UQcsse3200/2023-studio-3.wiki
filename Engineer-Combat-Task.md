@@ -5,4 +5,4 @@ The EngineerCombatTask implements the entire shooting functionality of Engineers
 This task is instantiated by [HumanWanderTask](Human-Wander-Task) through the ```EngineerCombatTask(float maxRange)``` constructor, which takes the maximum shooting range of the Engineer entity as a parameter.
 
 # Task Actions
-The following task actions are called accordingly by the overridden ```update()``` method, which is handled by the task runner implemented in ```AITaskComponent```.
+The following task actions are called repeatedly by the overridden ```update()``` method, which is handled by the task runner implemented in ```AITaskComponent```.
