@@ -9,7 +9,7 @@ Responsibilities of this task include switching through multiple Engineer states
 This task is instantiated by [HumanWanderTask](Human-Wander-Task) through the ```EngineerCombatTask(float maxRange)``` constructor, which takes the maximum shooting range of the Engineer entity as a parameter.
 
 # Task Actions
-The following task actions are called based on the game area's current state inside the overridden ```update()``` method, which is handled by the task runner implemented in ```AITaskComponent```.
+The following task actions are called based on the game area's current state inside the overridden [```update()```](https://github.com/UQcsse3200/2023-studio-3/wiki/Engineer-Combat-Task#updating-the-engineercombattask-update) method, which is handled by the task runner implemented in ```AITaskComponent```.
 #### Primary Methods
 - [Detecting Enemy Mobs: ```isTargetVisible()```](https://github.com/UQcsse3200/2023-studio-3/wiki/Engineer-Combat-Task#detecting-enemy-mobs-istargetvisible)
 - [Changing Engineer State: updateEngineerState()](https://github.com/UQcsse3200/2023-studio-3/wiki/Engineer-Combat-Task#changing-engineer-state-updateengineerstate)
