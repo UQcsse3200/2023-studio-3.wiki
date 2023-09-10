@@ -1,6 +1,6 @@
-## TNTDamageComponent: Extended Overview
+## TNTDamageComponent Documentation
 
-### What It Is
+### Overview
 
 The `TNTDamageComponent` is a specialized game component designed to facilitate damage application and knock-back effects within a particular radius of an entity in a game world. It operates within the LibGDX framework and is specifically geared for games that require area-of-effect damage, often referred to as "splash" damage. This component uses underlying components such as `CombatStatsComponent` and `HitboxComponent` to execute its functionalities.
 
