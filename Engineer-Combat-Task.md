@@ -36,3 +36,5 @@ The following methods are used to optimize the primary methods and remove code r
 This method is responsible for returning the nearest target's position from the list of detected targets. To implement this logic, it uses a placeholder integer to store the distance between the Engineer and Mob lanes, and iterates through the stored positions to find the one closest to the Engineer.
 ### Getting the task priority: ```getPriority()```
 This method returns the task's priority, thus deciding if it should be run before any other game tasks or not. It returns the default priority (3) if any enemies are visible, otherwise 0.
+### Entering the combat state: ```combatState()```
+This method triggers a ```FIRING``` event, of a string value ```"firingSingleStart"```. This trigger runs the required firing animation in the Engineer entity that owns this task. The method also changes the Engineer's state to firing to enable the firing routine.
