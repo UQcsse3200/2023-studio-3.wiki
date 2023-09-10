@@ -37,4 +37,4 @@ This method is responsible for returning the nearest target's position from the 
 ### Getting the task priority: ```getPriority()```
 This method returns the task's priority, thus deciding if it should be run before any other game tasks or not. It returns the default priority (3) if any enemies are visible, otherwise 0.
 ### Entering the combat state: ```combatState()```
-This method triggers a ```FIRING``` event, of a string value ```"firingSingleStart"```. This trigger runs the required firing animation in the Engineer entity that owns this task. The method also changes the Engineer's state to firing to enable the firing routine.
+This method triggers a ```FIRING``` event, of a string value ```"firingSingleStart"```. This trigger runs the required firing animation in the Engineer entity that owns this task. The method also changes the Engineer's state to enable the firing routine.
