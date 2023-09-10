@@ -2,8 +2,6 @@
 # Documentation for `TNTTowerCombatTask` 
 
 
----
-
 ### `TNTTowerCombatTask` Class
 
 
