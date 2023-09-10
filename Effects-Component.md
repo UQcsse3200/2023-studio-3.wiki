@@ -1,4 +1,4 @@
-Component class in charge of the projectile effects.
+Component class in charge of the projectile effects for both single target projectiles and AOEs.
 
 ### Effects implemented in this class:
 * Burn: applies 5 ticks of damage from hosts' CombatStatsComponent over 5 seconds.
