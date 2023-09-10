@@ -100,7 +100,7 @@ This method starts the ```EngineerCombatTask```, stores the position of the 'own
 ### Stopping the EngineerCombatTask: ```stop()```
 This method executes the parent's stop method to stop the current task.
 ### Updating the EngineerCombatTask: ```update()```
-This method calls ```updateEngineerState()``` to change the Engineer's state every 1000 milliseconds (1 second).
+This method calls [```updateEngineerState()```](https://github.com/UQcsse3200/2023-studio-3/wiki/Engineer-Combat-Task#changing-engineer-state-updateengineerstate) to change the Engineer's state every 1000 milliseconds (1 second).
 ### Retrieving the closest target: ```fetchTarget()```
 This method is responsible for returning the nearest target's position from the list of detected targets. To implement this logic, it uses a placeholder integer to store the distance between the Engineer and Mob lanes, and iterates through the stored positions to find the one closest to the Engineer.
 ### Getting the task priority: ```getPriority()```
