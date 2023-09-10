@@ -35,6 +35,10 @@ Another entity that might use this is the specialized "TNT Tower" in a tower def
 ### Target Requirements
 
 The target entities must also have a `HitboxComponent` for the damage and knock-back effects to apply, as the `TNTDamageComponent` uses collision detection to identify which entities are within its effect radius. Without a `HitboxComponent`, the target entity won't be considered in the collision event, and thus no damage or effects will be applied to it.
+```java
+HitbocComponent hitbox = new HitboxComponent();
+target.addComponent(hitbox);
+```
 
 ### Customization
 
