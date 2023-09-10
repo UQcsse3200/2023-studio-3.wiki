@@ -41,6 +41,7 @@ If the Engineer is in the ```FIRING``` state, the state machine first detects wh
 The state machine also checks whether the Engineer has fired a certain number of rounds, defined by ```weaponCapacity```. Once this number is reached, the state machine will wait out exactly one update sequence (1 second in real time) to make it seem like the Engineer is reloading its weapon. Once this period is over, the ```shotsFired``` variable is reset to allow the engineer to fire consistently again.
 
 ### Code:
+```
 public void updateEngineerState() {
     // configure engineer state depending on target visibility
     switch (engineerState) {
@@ -80,6 +81,7 @@ public void updateEngineerState() {
         }
     }
 }
+```
 ## Helper Methods
 The following methods are used to optimize the primary methods and remove code redundancy.
 ### Retrieving the closest target: ```fetchTarget()```
