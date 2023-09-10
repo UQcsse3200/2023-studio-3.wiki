@@ -22,6 +22,3 @@ The 'isTargetVisible' method returns a Boolean value depending on whether the mo
 
 ### meleeOrProjectile()
 The `meleeOrProjectile` method uses a custom raycast method to find the closest target to the mob. Based on the distance to the target, the mob will choose a weapon to attack with. If the object does not have a `CombatStatsComponent`, then the function will return null. If it returns null when the mob is in state FIRING or DEPLOY, it will not fire and instead will STOW. If a suitable target is detected (tower or engineer), then the method will return a weapon (melee or projectile) the mob will use to attack the target.
-
-## Sequence and UML Diagram
-Insert diagrams here!
