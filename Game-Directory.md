@@ -29,6 +29,7 @@
 
 **Towers (Team 2)**
 * [Tower Combat Task](Tower-Combat-Task)
+* [TNT Animations](TNT-Animations)
 
 **Engineers (Team 2)**
 * [Engineer Combat Task](Engineer-Combat-Task)
