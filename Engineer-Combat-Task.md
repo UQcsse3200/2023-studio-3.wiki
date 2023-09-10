@@ -17,7 +17,7 @@ To detect a mob in a certain lane, the inbuilt ```physics.raycast()``` method is
 
 If detected, the position of the enemy mob is stored in a list. After the detection sequence finishes running, the method returns true or false depending on whether one or more targets have been found.
 
-The following code is used to implement this functionality.
+The following code is used to implement the above functionality:
 ```
 Vector2 position = owner.getEntity().getCenterPosition();
 
