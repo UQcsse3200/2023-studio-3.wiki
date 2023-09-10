@@ -34,3 +34,7 @@
 * [Human Wander Task](Human-Wander-Task)
 * [Human Wait Task](Human-Wait-Task)
 * [Scanner Task](Scanner-Task)
+
+# Services
+
+* [GameEndService](Game-End-Service)
