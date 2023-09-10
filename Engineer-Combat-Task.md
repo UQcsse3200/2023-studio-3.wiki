@@ -1,5 +1,5 @@
 # Introduction
-The EngineerCombatTask implements the entire shooting functionality of Engineers and enables them to detect and attack enemy mobs. It scans for mobs every second and takes a high priority if a mob is detected.
+The ```EngineerCombatTask``` implements the entire shooting functionality of Engineers and enables them to detect and attack enemy mobs. It scans for mobs every second and takes a high priority if a mob is detected.
 
 It is ran by the [HumanWanderTask](Human-Wander-Task) and works in coordination with [HumanWaitTask](Human-Wait-Task) and [HumanMovementTask](Human-Movement-Task) to give the Engineers a fighting chance as a last straw against enemies.
 
@@ -85,7 +85,7 @@ public void updateEngineerState() {
 ## Helper Methods
 The following methods are used to optimize the primary methods and remove code redundancy.
 ### Starting the EngineerCombatTask: ```start()```
-This method starts the EngineerCombatTask, stores the position of the 'owner' Engineer entity, and triggers the idle animation for the Engineer.
+This method starts the ```EngineerCombatTask```, stores the position of the 'owner' Engineer entity, and triggers the idle animation for the Engineer.
 ### Stopping the EngineerCombatTask: ```stop```
 This method executes the parent's stop method to stop the current task.
 ### Updating the EngineerCombatTask: ```update```
