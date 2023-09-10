@@ -11,7 +11,7 @@ This task is instantiated by [HumanWanderTask](Human-Wander-Task) through the ``
 # Task Actions
 The following task actions are called based on the game area's current state inside the overridden ```update()``` method, which is handled by the task runner implemented in ```AITaskComponent```.
 #### Primary Methods
-- [Detecting Enemy Mobs: ```isTargetVisible()```]
+- [Detecting Enemy Mobs: ```isTargetVisible()```](detecting-enemy-mobs-istargetvisible)
 - [Changing Engineer State: updateEngineerState()]
 #### Helper Methods
 - [Starting the EngineerCombatTask: ```start()```]
