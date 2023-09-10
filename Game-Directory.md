@@ -3,6 +3,7 @@
 * [Tower Factory](Tower-Factory)
 * [Projectile Factory](Projectile-Factory)
 * [Engineer Factory](Engineer-Factory)
+* [Gap Scanner Factory](Gap-Scanner-Factory)
 
 # Components
 **All the newly added components for towers are mentioned below:**
