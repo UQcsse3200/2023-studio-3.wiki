@@ -7,7 +7,7 @@ This task is instantiated by [HumanWanderTask](Human-Wander-Task) through the ``
 # Task Actions
 The following task actions are called based on the game area's current state inside the overridden ```update()``` method, which is handled by the task runner implemented in ```AITaskComponent```.
 ## Detecting Enemy Mobs: ```isTargetVisible()```
-This method is able to detect any mobs within 5 lanes of the Engineer on either end of the map. If detected, the position of the enemy mob is stored in a list. After the detection sequence finishes running, the method returns true or false depending on whether one or more targets have been found. The following code is used to implement this functionality.
+This method is able to detect any mobs within 5 lanes of the Engineer on either end of the map using the inbuilt ```physics.raycast()``` method. If detected, the position of the enemy mob is stored in a list. After the detection sequence finishes running, the method returns true or false depending on whether one or more targets have been found. The following code is used to implement this functionality.
 ```
 Vector2 position = owner.getEntity().getCenterPosition();
 
