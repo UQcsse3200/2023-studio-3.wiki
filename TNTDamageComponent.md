@@ -48,7 +48,19 @@ The component offers a high degree of customization:
 - `knockbackForce`: Set the magnitude of the knock-back effect.
 - `radius`: Define the radius within which the damage and knock-back effect will apply.
 
+### Functionality 
 
+#### Applying Damage and Knock-back
+- `applyTNTDamage` method scans nearby entities and checks whether they should be affected by the damage or knock-back. It fetches all nearby entities within a specific radius, excluding itself, and calls another method, `applyDamage`, for each eligible target.
+
+- `applyDamage` method handles the actual application of damage and knock-back based on the properties of the source and target entities. It performs several checks to make sure the affected entity fits within the defined `targetLayer` and that all the required components are available. If the target entity has a `CombatStatsComponent`, it applies the damage. If it has a `PhysicsComponent` and `knockbackForce` is set, it applies the knock-back effect.
+
+#### Overall Flow
+1. The component listens for a specific event ("TNTDamageStart").
+2. When triggered, it identifies all entities in the vicinity based on the specified radius.
+3. For each such entity, it applies damage and potentially a knock-back effect based on the entity's characteristics and the properties set in the `TNTDamageComponent`.
+  
+The code is designed to be plugged into an entity-component-system architecture, making it reusable and maintainable.
 
 ### Best Practices
 
@@ -59,6 +71,3 @@ The component offers a high degree of customization:
 ### Test Plan 
 
 TNTDamageComponent had been tested according to the [TNTDamageComponent Test Plan](TNTDamageComponent-Test-Plan)
-### Summary
-
-In summary, the `TNTDamageComponent` provides a robust and flexible way to manage splash damage and knock-back effects in a game. It is particularly well-suited for projectile and specialized towers. With careful configuration and the right complementary components, `TNTDamageComponent` can add a significant layer of complexity and engagement to a game.
