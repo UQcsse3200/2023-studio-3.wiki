@@ -54,7 +54,7 @@ The component offers a high degree of customization:
 
 ### Test Plan 
 
-TNTDamageComponent had been tested according to the [TNTDamageComponent](TNTDamageComponent-Test-Plan)
+TNTDamageComponent had been tested according to the [TNTDamageComponent Test Plan](TNTDamageComponent-Test-Plan)
 ### Summary
 
 In summary, the `TNTDamageComponent` provides a robust and flexible way to manage splash damage and knock-back effects in a game. It is particularly well-suited for projectile and specialized towers. With careful configuration and the right complementary components, `TNTDamageComponent` can add a significant layer of complexity and engagement to a game.
