@@ -33,3 +33,4 @@
 * [Human Movement Task](Human-Movement-Task)
 * [Human Wander Task](Human-Wander-Task)
 * [Human Wait Task](Human-Wait-Task)
+* [Scanner Task](Scanner-Task)
