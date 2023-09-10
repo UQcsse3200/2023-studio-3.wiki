@@ -10,6 +10,16 @@ This task is instantiated by [HumanWanderTask](Human-Wander-Task) through the ``
 
 # Task Actions
 The following task actions are called based on the game area's current state inside the overridden ```update()``` method, which is handled by the task runner implemented in ```AITaskComponent```.
+### Primary Methods
+- [Detecting Enemy Mobs: ```isTargetVisible()```]
+- [Changing Engineer State: updateEngineerState()]
+### Helper Methods
+- [Starting the EngineerCombatTask: ```start()```]
+- [Stopping the EngineerCombatTask: ```stop```]
+- [Updating the EngineerCombatTask: ```update```]
+- [Retrieving the closest target: ```fetchTarget()```]
+- [Getting the task priority: ```getPriority()```]
+- [Entering the combat state: ```combatState()```]
 ## Detecting Enemy Mobs: ```isTargetVisible()```
 This method is used to detect any mobs within 5 lanes of the Engineer on either end of the map.
 
