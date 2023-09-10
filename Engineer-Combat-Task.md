@@ -38,7 +38,6 @@ If the Engineer is idle, i.e in the ```IDLE_RIGHT``` (Right facing) state, the s
 
 If the Engineer is in the ```FIRING``` state, the state machine first detects whether all targets have been downed. If there is no remaining target, the state is switched back to ```IDLE_RIGHT``` with the corresponding animation.
 
-The ```STATE``` enum is used to store all possible 
 
 ## Helper Methods
 The following methods are used to optimize the primary methods and remove code redundancy.
