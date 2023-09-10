@@ -10,3 +10,5 @@ AITaskComponent ai= new AITaskComponent();
 player.addComponent(ai);
 player.getComponent(AITaskComponent.class).addTask(new SpawnWaveTask());
 ```
+
+## Testing
