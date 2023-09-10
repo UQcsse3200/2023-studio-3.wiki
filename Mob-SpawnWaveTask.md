@@ -11,4 +11,7 @@ player.addComponent(ai);
 player.getComponent(AITaskComponent.class).addTask(new SpawnWaveTask());
 ```
 
+## ForestGameArea
+The spawning of the mobs was taken care of within the `spawnXenoGrunts()` method in `ForestGameArea`. Minimum and maximum bounds are assigned for mob spawning, which constrain the mob to only spawn in the rightmost map column, however at random y levels. The `RandomUtils` class is utilised to accomplish this. Each mob is randomly assigned to a `GridPoint`, where the entity spawns at the beginning of the game.
+
 ## Testing
