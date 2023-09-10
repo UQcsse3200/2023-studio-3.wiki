@@ -2,9 +2,9 @@
 Everything that exists in the game is an Entity. Entities on their own cannot do anything as much but act as containers in which components can be added which inevitably gives them their functionality and character.
 One of the main entities to be created in the game are Towers. In order to create tower entities and provide them with relevant components, a TowerFactory class has been implemented. The following part of this page explains how everything works in the TowerFactory class.
 
-The following UML diagram provides a hierarchical overview of how `createBaseTower()` and `createWallTower()` methods function in TowerFactory, also showing how different components are inherited from the `createBaseTower()` method.
+The following UML diagram provides a hierarchical overview of how different towers are created in the TowerFactory.
 
-![Screenshot 2023-08-29 024305](https://github.com/UQcsse3200/2023-studio-3/assets/90083703/99420a2f-d606-4ec4-93fa-217fca4437f7)
+![Screenshot 2023-09-11 001857](https://github.com/UQcsse3200/2023-studio-3/assets/90083703/b5ac6184-ab16-400c-bc72-383b4be8b3a2)
 
 ## Base Tower function: `createBaseTower()`
 The function createBaseTower is in charge of assigning fundamental functional components such as the collider component, hitbox component, and Physics components that are identical for all entities. This function creates a base entity that can be further given special components. All the required components can be added simply by `.addComponent()` method.
