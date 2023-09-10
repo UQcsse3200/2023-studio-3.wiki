@@ -55,14 +55,23 @@ The png image used for walls:
 ![wallTower](https://github.com/UQcsse3200/2023-studio-3/assets/90083703/0b46f3f2-93a3-4119-83c3-a8c0ef3f5ed2)
 
 ## Further Tower Creation
-Using the `createBaseTower` method, further more complex and projectile-specific towers are created. These towers namely, `DroidTower`, `TNTTower`, `FireTower` and `StunTower` each inherit a different game mechanic and have different effects on mobs. While the `DroidTower`, `FireTower` and `StunTower` each have a different projectile, the `TNTTower` is a self-destroying tower that creates a huge AOE effect to mobs in a area. Further information on how the above mentioned towers function can be found below.
+Furthermore complex and unique towers are created using the `createBaseTower` method. All the newly made towers will have the same component structure but will differ in component values and have different properties.
 
 ## Droid Tower
 
-### Introduction
+The Droid Tower also called the slow shooting tower, fires slow projectiles. This tower, along with all the other towers contains the AITaskComponent which adds the DroidCombatTask. The DroidCombatTask performs in a similar fashion to the (Tower Combat Task)[Tower-Combat-Task], the only differences being different animation trigger phrases and different states in the finite state machine. Rest all functions in this combat task perform exactly the same.
+
+Furthemore, a new atlas file containing configurations for animation of this tower is added via the AnimationRenderComponent(). The Droid Tower 
 
 (TNT Tower)[TNT-Tower]
 
-(Fire Tower)[Fire-Tower]
+## Fire Tower
+The Fire Tower is named such because of its ability to shoot projectiles that leave a `burn` effect when hit. More about how the projectile side of things work, you can refer to the (mention the fire projectile page). This tower also implements the same component architecture. Differences from other towers include a different configuration file(for health, attack damage and cost of the tower), a separate combat Task for animation triggering and projectile spawning, and a different animationController (FireTowerAnimationController "maybe add the page reference to the controller"). All the different configurations from the config file are loaded using the `CombatStatsComponent` and the `CostComponent`. Similar to other towers, the `AiTaskComponent` loads the `FireTowerCombatTask` and handles switching the state of tower along with animation triggering. The animations triggered by the combat task are listened by the `AnimationRenderComponent` which performs the animations based on the triggers. All the animations, including the death animation, once performed in a sequential order look something like this:
 
-(Stun Tower)[Stun-Tower]
+![Fire Tower](https://github.com/UQcsse3200/2023-studio-3/assets/90083703/5f238e77-db92-41fb-b034-9a6e8792d438)
+
+## Stun Tower
+As the name suggests, the stun tower shoots a projectile that stuns the enemy when it hits. More about how the stun projectile work can be found at the (refer the page here) page. This tower also implements the same component structure. Different values for health, attack damage and cost are loaded from the config file. The AiTaskComponent for this tower implements the `StunTowerCombatTask`. This task behaves very similar to previously mention `FireTowerCombatTask` and changes the state of the tower using the finite state machine, implemented in the `updateTowerState` method, and triggers the animations for the tower. Identical as before, the `AnimationRenderComponent` listens for the triggered events and performs the required animations. Finally, all the animations performed in a sequential order look as below:
+
+![Stun Tower](https://github.com/UQcsse3200/2023-studio-3/assets/90083703/0041e801-de91-4f66-8070-6d1a3488b590)
+
