@@ -17,6 +17,9 @@ The following methods are used to optimize the primary methods and remove code r
 This method is responsible for returning the nearest target's position from the list of detected targets. To implement this logic, it uses a placeholder integer to store the distance between the Engineer and Mob lanes, and iterates through the stored positions to find the one closest to the Engineer.
 ### Getting the task priority: ```getPriority()```
 This method returns the task's priority, thus deciding if it should be run before any other game tasks or not. It returns the default priority (3) if any enemies are visible, otherwise 0.
+
+***
+
 ### Detecting Enemy Mobs: ```isTargetVisible()```
 This method is able to detect any mobs within 5 lanes of the Engineer on either end of the map.
 
@@ -24,7 +27,7 @@ To detect a mob in a certain lane, the inbuilt ```physics.raycast()``` method is
 
 If detected, the position of the enemy mob is stored in a list. After the detection sequence finishes running, the method returns true or false depending on whether one or more targets have been found.
 
-### Code:
+**Code:**
 ```
 Vector2 position = owner.getEntity().getCenterPosition();
 
