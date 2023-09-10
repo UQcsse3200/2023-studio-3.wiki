@@ -29,7 +29,7 @@ for (int i = 5; i > -5; i--) {
 }
 return !hits.isEmpty();
 ```
-## Helper Methods:
+## **Helper Methods:**
 The following methods are used to optimize the primary methods and remove code redundancy.
 ### Retrieving the closest target: ```fetchTarget()```
 This method is responsible for returning the nearest target's position from the list of detected targets. To implement this logic, it uses a placeholder integer to store the distance between the Engineer and Mob lanes, and iterates through the stored positions to find the one closest to the Engineer.
