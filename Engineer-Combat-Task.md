@@ -15,8 +15,8 @@ The following task actions are called based on the game area's current state ins
 - [Changing Engineer State: updateEngineerState()](https://github.com/UQcsse3200/2023-studio-3/wiki/Engineer-Combat-Task#changing-engineer-state-updateengineerstate)
 #### Helper Methods
 - [Starting the EngineerCombatTask: ```start()```](https://github.com/UQcsse3200/2023-studio-3/wiki/Engineer-Combat-Task#starting-the-engineercombattask-start)
-- [Stopping the EngineerCombatTask: ```stop```](https://github.com/UQcsse3200/2023-studio-3/wiki/Engineer-Combat-Task#stopping-the-engineercombattask-stop)
-- [Updating the EngineerCombatTask: ```update```](https://github.com/UQcsse3200/2023-studio-3/wiki/Engineer-Combat-Task#updating-the-engineercombattask-update)
+- [Stopping the EngineerCombatTask: ```stop()```](https://github.com/UQcsse3200/2023-studio-3/wiki/Engineer-Combat-Task#stopping-the-engineercombattask-stop)
+- [Updating the EngineerCombatTask: ```update()```](https://github.com/UQcsse3200/2023-studio-3/wiki/Engineer-Combat-Task#updating-the-engineercombattask-update)
 - [Retrieving the closest target: ```fetchTarget()```](https://github.com/UQcsse3200/2023-studio-3/wiki/Engineer-Combat-Task#retrieving-the-closest-target-fetchtarget)
 - [Getting the task priority: ```getPriority()```](https://github.com/UQcsse3200/2023-studio-3/wiki/Engineer-Combat-Task#getting-the-task-priority-getpriority)
 - [Entering the combat state: ```combatState()```](https://github.com/UQcsse3200/2023-studio-3/wiki/Engineer-Combat-Task#entering-the-combat-state-combatstate)
