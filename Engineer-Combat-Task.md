@@ -36,9 +36,50 @@ This method runs a state machine for the Engineer entity to enable switching bet
 
 If the Engineer is idle, i.e in the ```IDLE_RIGHT``` (Right facing) state, the state machine detects for any targets using the ```isTargetVisible()``` method. If a target is found, the state is updated to ```FIRING``` and the firing animation is played for the Engineer entity.
 
-If the Engineer is in the ```FIRING``` state, the state machine first detects whether all targets have been downed. If there is no remaining target, the state is switched back to ```IDLE_RIGHT``` with the corresponding animation.
+If the Engineer is in the ```FIRING``` state, the state machine first detects whether all targets have been downed. If there is no remaining target, the state is switched back to ```IDLE_RIGHT``` with the corresponding animation. If there are existing targets, the ```FIRING``` event is triggered to play the animation, and a new ```Projectile``` is created towards the enemy's direction.
 
+The state machine also checks whether the Engineer has fired a certain number of rounds, defined by ```weaponCapacity```. Once this number is reached, the state machine will wait out exactly one update sequence (1 second in real time) to make it seem like the Engineer is reloading its weapon. Once this period is over, the ```shotsFired``` variable is reset to allow the engineer to fire consistently again.
 
+### Code:
+public void updateEngineerState() {
+    // configure engineer state depending on target visibility
+    switch (engineerState) {
+        case IDLE_RIGHT -> {
+            // targets detected in idle mode - start deployment
+            if (isTargetVisible()) {
+                combatState();
+            }
+        }
+        case FIRING -> {
+            // targets gone - stop firing
+            if (!isTargetVisible()) {
+                owner.getEntity().getEvents().trigger(IDLE_RIGHT);
+                engineerState = STATE.IDLE_RIGHT;
+            } else {
+                if (shotsFired <= weaponCapacity) {
+                    owner.getEntity().getEvents().trigger(FIRING);
+                    // this might be changed to an event which gets triggered everytime the tower enters the firing state
+                    Entity newProjectile = ProjectileFactory.createEngineerBullet(PhysicsLayer.NPC,
+                            new Vector2(100, owner.getEntity().getPosition().y),
+                            new Vector2(4f, 4f));
+                    newProjectile.setScale(0.8f, 0.8f);
+                    newProjectile.setPosition((float) (owner.getEntity().getPosition().x + 0.3),
+                            (float) (owner.getEntity().getPosition().y + 0.15));
+                    ServiceLocator.getEntityService().register(newProjectile);
+                    shotsFired ++;
+                    reloadTime = timeSource.getTime();
+                } else {
+                    // engineer needs to reload
+                    if (reloadTime < timeSource.getTime()) {
+                        // engineer has reloaded
+                        shotsFired = 0;
+                        reloadTime = timeSource.getTime();
+                    }
+                }
+            }
+        }
+    }
+}
 ## Helper Methods
 The following methods are used to optimize the primary methods and remove code redundancy.
 ### Retrieving the closest target: ```fetchTarget()```
