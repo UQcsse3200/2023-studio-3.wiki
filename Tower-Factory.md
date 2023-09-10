@@ -55,9 +55,11 @@ The png image used for walls:
 ![wallTower](https://github.com/UQcsse3200/2023-studio-3/assets/90083703/0b46f3f2-93a3-4119-83c3-a8c0ef3f5ed2)
 
 ## Further Tower Creation
-Using the `createBaseTower` method, further more complex and projectile-specific towers are created. These towers namely, `DroidTower`, `TNTTower`, `FireTower` and `StunTower` each inherit a different game mechanic and have different effects on mobs. While the `DroidTower`, `FireTower` and `StunTower` each have a different projectile, the `TNTTower` is a self-destroying tower that creates a huge AOE effect to mobs in a area. Specific information about each tower can be found at their respective pages:
+Using the `createBaseTower` method, further more complex and projectile-specific towers are created. These towers namely, `DroidTower`, `TNTTower`, `FireTower` and `StunTower` each inherit a different game mechanic and have different effects on mobs. While the `DroidTower`, `FireTower` and `StunTower` each have a different projectile, the `TNTTower` is a self-destroying tower that creates a huge AOE effect to mobs in a area. Further information on how the above mentioned towers function can be found below.
 
-(Droid Tower)[Droid-Tower]
+## Droid Tower
+
+### Introduction
 
 (TNT Tower)[TNT-Tower]
 
