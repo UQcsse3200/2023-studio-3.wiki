@@ -1,6 +1,11 @@
 # Introduction
 The purpose of the class is to be a base structure for all mobs. It functions as a container for relevant information to all mobs and provides a consistent base to build future specialised mobs from. It holds all enemy stats such as health, speed, base attack, and all abilities including long-range and close-range attacks. It lacks functionality aside from retrieving information of a specific enemy and is only to be used as a base structure, helping to streamline enemy construction.
 
+## UML Diagram
+Below is a UML diagram containing the key functionalities of the general mobs base class and their associated components, interfaces, animation controllers and tasks.
+![image](https://github.com/UQcsse3200/2023-studio-3/assets/128758122/b8cfad4c-90f6-435c-97b0-35eae621cd25)
+
+
 ## BaseEnemyConfig
 The `BaseEnemyConfig` holds all relevant information to initialise an advanced `CombatStatsComponent` which is responsible for handling combat-related statistics including dealing and taking damage.  
 
