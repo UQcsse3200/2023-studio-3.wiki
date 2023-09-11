@@ -26,7 +26,7 @@ tntTowerEntity.addComponent(animator);
 #### General Event Listening Mechanism
 The `TNTAnimationController` listens for specific events like `"defaultStart"`, `"digStart"`, and `"explodeStart"`, triggered by `TNTCombatTask`. When such an event is triggered, the corresponding animation is initiated on the `TNTTower` entity.
 
-Here's how the controller listens for an event and triggers an animation:
+Here's how the controller listens for an event of executing an animation:
 
 ```java
 entity.getEvents().addListener("<EventName>", this::<MethodName>);
