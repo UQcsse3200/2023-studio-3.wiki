@@ -59,7 +59,7 @@ Furthermore complex and unique towers are created using the `createBaseTower` me
 
 ## Droid Tower
 
-The Droid Tower also called the slowing tower, fires projectiles that leave a slow effect on mobs when hit. This tower, along with all the other towers contains the AITaskComponent which adds the DroidCombatTask. The DroidCombatTask performs in a similar fashion to the (Tower Combat Task)[Tower-Combat-Task], the only differences being different animation trigger phrases and different states in the finite state machine. Since the Droid Tower showcases attack animations from both top and bottom, the following states have been included to depict full animations:
+The Droid Tower also called the slowing tower, fires projectiles that leave a slow effect on mobs when hit. This tower, along with all the other towers contains the AITaskComponent which adds the DroidCombatTask. The DroidCombatTask performs in a similar fashion to the [Tower Combat Task](Tower-Combat-Task), the only differences being different animation trigger phrases and different states in the finite state machine. Since the Droid Tower showcases attack animations from both top and bottom, the following states have been included to depict full animations:
 ```java
 AnimationRenderComponent animator =
         new AnimationRenderComponent(
@@ -82,7 +82,7 @@ Further down, the specific properties of the Droid Tower are added using the Com
 
 
 ## TNT Tower
-The TNT tower also adds a new mechanic to the game. since the nature of the tower includes hiding in the ground until enemies/mobs approach closer, this tower is impervious to damages caused by mob projectiles. When the mobs get sufficiently close, the tower explodes taking nearby mobs (or at least damaging them) along with it. This unique feature provides a offensive but expensive strategy to the player as once the tower explodes, it is deleted from the map and cannot be retrieved again. 
+The TNT tower also adds a new mechanic to the game. since the nature of the tower includes hiding in the ground until enemies/mobs approach closer, this tower is impervious to damages caused by mob projectiles. When the mobs get sufficiently close, the tower explodes taking nearby mobs (or at least damaging them) along with it. This unique feature provides a offensive but currency extensive strategy to the player as once the tower explodes, it is deleted from the map and only new instances of the tower can be added making the tower a one-time use. 
 
 The functioning of the TNT tower is very similar to other towers, starting with the base Entity created using the `createBaseTower` and adding relevant components further down. A new combat task, named TNTTowerCombatTask is made that handles all the state transitions and animation triggering via a finite state machine and is added using the AITaskComponent. Further down, the AnimationRenderComponent adds the required animations specifying the animation speed and animation type. When all the animations are played correctly, they appear something like this:
 
