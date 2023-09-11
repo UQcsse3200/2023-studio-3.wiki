@@ -11,6 +11,9 @@ xenoGrunt.addComponent(ai);
 xenoGrunt.getComponent(AITaskComponent.class).addTask(new MobWanderTask(wanderRange, waitTime));
 ```
 
+## Sequence Diagram
+![MobWanderTask_Sequence](https://github.com/UQcsse3200/2023-studio-3/assets/128758122/7246e427-7b0e-4587-bf40-12897d4f0398)
+
 ## Methods
 Below outlines the key methods of this class.
 
@@ -27,4 +30,3 @@ Once the animation has stopped, using the `AnimationRenderComponent isFinished()
 
 Finally the mob is disposed off and deleted from the game area with `owner.getEntity().setFlagForDelete(true)`.
 
-## Testing
