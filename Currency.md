@@ -1,5 +1,9 @@
 ## Introduction
-The game uses a currency system to enable the user to buy turrets and get upgrades. The Currency makes use of ServiceLocator to enable global access to the currency, this is done with the CurrencyService. CurrencyService is a service where you can get access to any currency that is implemented (as of Sprint 1 'Scrap').
+The game uses a currency system to enable the user to buy turrets and get upgrades. The Currency makes use of ServiceLocator to enable global access to the currency, this is done with the CurrencyService. CurrencyService is a service where you can get access to any currency that is implemented:
+- Scrap (as of Sprint 1).
+- Crystal (as of Sprint 2).
+
+The plan is for general mobs to drop the Scrap currency, while mob bosses drop the Crystal currency.
 
 ![UML-economy](https://github.com/UQcsse3200/2023-studio-3/assets/104761532/9d68c32f-0bc9-4662-a726-b86e3ee588aa)
 
@@ -8,12 +12,6 @@ This is the UML for the work completed by Team 5 in sprint 1. (Some components w
 ## Usage
 The main usage of currency would be buying an item, you can do this with the following:
 ```java
-public class Inventory {
-
-    ArrayList<Item> inv = new ArrayList<>();
-
-    public Inventory() {}
-
     public void buyItem(Item item) {
         // Get the scrap from the Service Locator
         Scrap scrap = ServiceLocator.getCurrencyService().getScrap();
@@ -25,7 +23,7 @@ public class Inventory {
             // Handle case cannot buy item
         }
     }
-}
+
 ```
 where in the above you check if you can buy your item with `scrap.canBuy()` and modify the currency with `scrap.modify()`.
 
@@ -35,12 +33,14 @@ The current currency within the game can be called anywhere within the game usin
 
 ```java
 ServiceLocator.getCurrencyService().getScrap()
+ServiceLocator.getCurrencyService().getCrystal()
 ```
 
 ## Currency Display
 A label, currently placed on the left side of the screen, which shows the amount of currency owned. Can be updated using:
 ```java
 ServiceLocator.getCurrencyService().getCurrencyDisplay().updateScrapsStats()
+ServiceLocator.getCurrencyService().getCurrencyDisplay().updateCrystalsStats()
 ```
 
 ## Design
