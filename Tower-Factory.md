@@ -89,7 +89,7 @@ The functioning of the TNT tower is very similar to other towers, starting with 
 
 ![TNT Tower](https://github.com/UQcsse3200/2023-studio-3/assets/90083703/cc3dc4e0-81db-4a9f-ba56-dd4f03e0efb6)
 
-Further down, tower specific stats are loaded using CombatStatsComponent and CostComponent from the config file. In addition to all other components a new (TNT Damage Component)[TNT-Damage-Component] is added that deals with the infliction of damage on the mobs. At the end all other required components along with instantiated (AnimationRender and AITaskComponent) are added.
+Further down, tower specific stats are loaded using CombatStatsComponent and CostComponent from the config file. In addition to all other components a new (TNT Damage Component)[TNTDamageComponent] is added that deals with the infliction of damage on the mobs. At the end all other required components along with instantiated (AnimationRender and AITaskComponent) are added.
 
 
 ## Fire Tower
