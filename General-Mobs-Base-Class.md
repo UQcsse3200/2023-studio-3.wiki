@@ -109,5 +109,3 @@ Some notable changes have been made in the `PhysicsEngine`, which are outlined b
 
 ### raycastGetHit()
 This function will cast a straight line from one point to another and will return the `Fixture` of the first hit in the provided physics layer.
-
-## Testing
