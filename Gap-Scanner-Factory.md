@@ -24,4 +24,8 @@ The logical flow of GapScanner and ScannerTask are illustrated in the following 
 
 ## UML Diagram
 
-The class structure of the GapScanner Factory and ScannerTask is shown in the following UML diagram
+The c
+
+lass structure of the GapScanner Factory and ScannerTask is shown in the following UML diagram
+
+![GapScannerFactory UML](https://github.com/UQcsse3200/2023-studio-3/assets/111224176/0d8f1853-b74d-4ca8-ac10-3def5842128c)
