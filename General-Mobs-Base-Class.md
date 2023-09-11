@@ -96,7 +96,7 @@ new AITaskComponent()
 ```
 
 ### createXenoGrunt
-The `createXenoGrunt()` method has been modified to better suit the behaviour of the Xeno Grunts. The hitbox of the Xeno Grunt has been adjusted to be much smaller, meaning there are fewer collisions. This method first creates a base NPC, using `createBaseNPC()`, before adding specific functionality related to the Xeno Grunt.
+The `createXenoGrunt()` method has been modified to better suit the behaviour of the Xeno Grunts. The hitbox of the Xeno Grunt has been adjusted to be much smaller, meaning there are fewer collisions. This method first creates a base NPC, using `createBaseNPC()`, before adding specific functionality related to the Xeno Grunt. Additionally, the size of the hitbox has been changed to (.3, .5), which was determined by testing a range of different values and observing their effect on the game.
 
 ```java
 xenoGrunt.getComponent(HitboxComponent.class)
