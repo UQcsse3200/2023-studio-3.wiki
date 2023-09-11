@@ -8,6 +8,9 @@ Responsibilities of this task include switching through multiple Engineer states
 ## Usage
 This task is instantiated by [HumanWanderTask](Human-Wander-Task) through the ```EngineerCombatTask(float maxRange)``` constructor, which takes the maximum shooting range of the Engineer entity as a parameter.
 
+## UML
+The UML for this class has been detailed in the [HumanWanderTask's](Human-Wander-Task) wiki page.
+
 # Task Actions
 The following task actions are called based on the game area's current state inside the overridden [```update()```](https://github.com/UQcsse3200/2023-studio-3/wiki/Engineer-Combat-Task#updating-the-engineercombattask-update) method, which is handled by the task runner implemented in ```AITaskComponent```.
 #### Primary Methods
