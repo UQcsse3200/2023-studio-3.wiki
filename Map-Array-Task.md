@@ -128,4 +128,4 @@ public class Array {
 }
 ```
 
-This code allows you to create a grid-based map and place and retrieve objects/entities on specific tiles.
+This code allows to create a grid-based map and place and retrieve objects/entities on specific tiles.
