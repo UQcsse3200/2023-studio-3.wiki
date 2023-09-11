@@ -20,5 +20,5 @@ player.getComponent(AITaskComponent.class).addTask(new SpawnWaveTask());
 ## Sequence Diagram
 ![SpawnWaveTask_Sequence](https://github.com/UQcsse3200/2023-studio-3/assets/128758122/ce53f9d8-a575-4b49-bfa7-48519eaf6a8e)
 
-## Testing
-Testing of this task has been completed in `SpawnWaveTaskTest`. This test class contains one method: `shouldTriggerSpawning()`. A mock `GameTime` class is instantiated which returns 11000 when `getTime()` is called on it. This is 11000 milliseconds, or 11 seconds of game time. This value was chosen since it is greater than 10 seconds. Then, when `update()` is called on the created entity, the `EventListener` callback is verified to ensure the mob spawn event is triggered, since more than 10 seconds has passed.
+## Test Plan
+Testing of this task has been completed as JUnit tests in `SpawnWaveTaskTest`. This test class contains one method: `shouldTriggerSpawning()`. A mock `GameTime` class is instantiated which returns 11000 when `getTime()` is called on it. This is 11000 milliseconds, or 11 seconds of game time. This value was chosen since it is greater than 10 seconds. Then, when `update()` is called on the created entity, the `EventListener` callback is verified to ensure the mob spawn event is triggered, since more than 10 seconds has passed.
