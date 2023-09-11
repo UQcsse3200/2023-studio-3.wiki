@@ -74,7 +74,7 @@ animator.addAnimation(DEATH_ANIM,DROID_SPEED, Animation.PlayMode.NORMAL);
 animator.addAnimation(GO_UP,DROID_SPEED, Animation.PlayMode.NORMAL);
 animator.addAnimation(GO_DOWN,DROID_SPEED, Animation.PlayMode.NORMAL);
 ```
-The `DOWN` and `UP` animations handle the up and down movement of turret of Droid tower. This allows implementation of a unique strategy that can be effective against variety of mobs. Furthemore, `shoot` animations handle the firing animation once the turret enters respective up/down state. Complete animations executed in a sequential order look something like the following:
+The `DOWN` and `UP` animations handle the up and down movement of turret of Droid tower. All the animations for Droid tower are handled by [Droid Animation Controller](DroidAnimationController). This allows implementation of a unique strategy that can be effective against variety of mobs. Furthemore, `shoot` animations handle the firing animation once the turret enters respective up/down state. Complete animations executed in a sequential order look something like the following:
 
 ![Droid Tower](https://github.com/UQcsse3200/2023-studio-3/assets/90083703/4e20e3b3-cae7-4208-ba65-4111ccb0fe35)
 
@@ -84,7 +84,7 @@ Further down, the specific properties of the Droid Tower are added using the Com
 ## TNT Tower
 The TNT tower also adds a new mechanic to the game. since the nature of the tower includes hiding in the ground until enemies/mobs approach closer, this tower is impervious to damages caused by mob projectiles. When the mobs get sufficiently close, the tower explodes taking nearby mobs (or at least damaging them) along with it. This unique feature provides a offensive but currency extensive strategy to the player as once the tower explodes, it is deleted from the map and only new instances of the tower can be added making the tower a one-time use. 
 
-The functioning of the TNT tower is very similar to other towers, starting with the base Entity created using the `createBaseTower` and adding relevant components further down. A new combat task, named TNTTowerCombatTask is made that handles all the state transitions and animation triggering via a finite state machine and is added using the AITaskComponent. Further down, the AnimationRenderComponent adds the required animations specifying the animation speed and animation type. When all the animations are played correctly, they appear something like this:
+The functioning of the TNT tower is very similar to other towers, starting with the base Entity created using the `createBaseTower` and adding relevant components further down. A new combat task, named [TNT Tower CombatTask](TNTTowerCombatTask) is made that handles all the state transitions and animation triggering via a finite state machine and is added using the AITaskComponent. Further down, the AnimationRenderComponent adds the required animations specifying the animation speed and animation type which are executed by [TNT Animation Controller](TNTAnimationController). When all the animations are played in the correct order, they appear something like:
 
 
 ![TNT Tower](https://github.com/UQcsse3200/2023-studio-3/assets/90083703/cc3dc4e0-81db-4a9f-ba56-dd4f03e0efb6)
