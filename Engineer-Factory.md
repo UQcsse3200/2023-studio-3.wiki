@@ -41,10 +41,11 @@ then spawned into the game area as with any other entity using the `spawnEntityA
 
 The following sequence diagram shows the interaction of the EngineerFactory class with the game engine and the Entity class
 
-![](https://github.com/UQcsse3200/2023-studio-3/blob/main/source/wiki/team-2/EngineerFactory%20Sequence%20Diagram.png)
+![EngineerFactoryGapScannerFactorySequenceDiagram](https://github.com/UQcsse3200/2023-studio-3/assets/111224176/08b87029-5f96-46b5-a17d-44a84775dc97)
+
 
 ## UML diagram
 
 The following UML diagram provides insight into the structure of the class and its super classes and interfaces.
 
-![](https://github.com/UQcsse3200/2023-studio-3/blob/main/source/wiki/team-2/EngineerFactory%20UML.png)
+![EngineerFactoryUML](https://github.com/UQcsse3200/2023-studio-3/assets/111224176/932611dd-6b26-4e19-a97e-e1fcd95ac62d)
