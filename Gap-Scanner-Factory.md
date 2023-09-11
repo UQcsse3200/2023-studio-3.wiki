@@ -20,6 +20,8 @@ spawnEntityAt(scanner, <position>, true, true);
 
 The logical flow of GapScanner and ScannerTask are illustrated in the following sequence diagram
 
+![](https://github.com/UQcsse3200/2023-studio-3/blob/main/source/wiki/team-2/EngineerFactory%20and%20GapScannerFactory%20Sequence%20Diagram.png)
+
 ## UML Diagram
 
 The class structure of the GapScanner Factory and ScannerTask is shown in the following UML diagram
