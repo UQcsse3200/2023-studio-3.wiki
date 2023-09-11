@@ -66,5 +66,5 @@ void <MethodName>() {
 
 ## Test Plan
 
-Please refer to the `[TNTAnimationController Test Plan](TNTAnimationController-Test-Plan)` for detailed test cases and methodologies.
+Please refer to the [TNTAnimationController Test Plan](TNTAnimationController-Test-Plan) for detailed test cases and methodologies.
 
