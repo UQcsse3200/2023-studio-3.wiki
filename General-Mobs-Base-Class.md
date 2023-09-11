@@ -4,8 +4,7 @@ The purpose of the class is to be a base structure for all mobs. It functions as
 ## UML Diagram
 Below is a UML diagram containing the key functionalities of the general mobs base class and their associated components, interfaces, animation controllers and tasks.
 
-![image](https://github.com/UQcsse3200/2023-studio-3/assets/128758122/b8cfad4c-90f6-435c-97b0-35eae621cd25)
-
+![Sprint2_UML](https://github.com/UQcsse3200/2023-studio-3/assets/128758122/34c22ded-a684-4836-8659-add00dd58178)
 
 ## BaseEnemyConfig
 The `BaseEnemyConfig` holds all relevant information to initialise an advanced `CombatStatsComponent` which is responsible for handling combat-related statistics including dealing and taking damage.  
