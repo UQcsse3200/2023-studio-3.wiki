@@ -17,4 +17,5 @@ player.addComponent(ai);
 player.getComponent(AITaskComponent.class).addTask(new SpawnWaveTask());
 ```
 
-## Testing
+## Sequence Diagram
+![SpawnWaveTask_Sequence](https://github.com/UQcsse3200/2023-studio-3/assets/128758122/ce53f9d8-a575-4b49-bfa7-48519eaf6a8e)
