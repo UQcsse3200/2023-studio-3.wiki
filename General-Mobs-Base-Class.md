@@ -114,8 +114,8 @@ This function will cast a straight line from one point to another and will retur
 Tests for the NPCFactory, to ensure the Xeno Grunts are being created correctly, can be found in `NPCFactoryTest`. Below is an example test, which ensures the Xeno is not null.
 
 ```java
-    @Test
-    public void testCreateXenoGruntNotNull() {
-        assertNotNull(xenoGrunt, "Xeno Grunt should not be null");
-    }
+@Test
+public void testCreateXenoGruntNotNull() {
+    assertNotNull(xenoGrunt, "Xeno Grunt should not be null");
+}
 ```
