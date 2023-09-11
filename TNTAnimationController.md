@@ -68,6 +68,3 @@ void <MethodName>() {
 
 Please refer to the `[TNTAnimationController Test Plan](TNTAnimationController-Test-Plan)` for detailed test cases and methodologies.
 
-## Summary
-
-`TNTAnimationController` provides a robust way to control animations for `TNTTower` entities in the game. By responding to event triggers from `TNTCombatTask`, it ensures that the animation stays in sync with the game logic, enhancing the user experience.
