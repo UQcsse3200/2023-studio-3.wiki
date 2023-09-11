@@ -11,6 +11,9 @@ xenoGrunt.addComponent(ai);
 xenoGrunt.getComponent(AITaskComponent.class).addTask(new MobAttackTask(priority, maxRange));
 ```
 
+## Sequence Diagram
+![MobAttackTask_Sequence](https://github.com/UQcsse3200/2023-studio-3/assets/128758122/e3cf8ae7-4cc3-42e7-ae93-d375a9cb9ac0)
+
 ## Methods
 Below explains the key methods found in this task that implement the functionality of detecting targets and performing the attack action.
 
