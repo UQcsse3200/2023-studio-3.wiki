@@ -64,6 +64,8 @@ State Descriptions
 - **Behavior**: In this state, the tower is flagged for deletion.
 - **Transition**: After flagging, the tower is effectively removed from the game world, completing its lifecycle.
 
+NOTE: All the events triggered in this class were captured by event listeners in [TNTAnimationController](TNTAnimationController)
+
 ---
 ## Identifying the Target: `isTargetVisible()`
 
