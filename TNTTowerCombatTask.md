@@ -24,6 +24,9 @@ AITaskComponent aiTaskComponent = new AITaskComponent();
 
 // Add the TNTTowerCombatTask to the AiTaskComponent
 aiTaskComponent.addTask(new TNTTowerCombatTask(10, 5.0f));
+
+//Add AiTaskComponent to TNT entity
+tnt.addComponent(aiTaskComponent);
 ```
 
 
