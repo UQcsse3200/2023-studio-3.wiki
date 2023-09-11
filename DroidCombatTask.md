@@ -81,4 +81,4 @@ Refer to [TNTTowerCombatTask](TNTTowerCombatTask) for a detailed explanation.
 Refer to [TNTTowerCombatTask](TNTTowerCombatTask)
 
 ### Test Plan 
-TNTTowerCombatTask has been tested according to [DroidCombatTask Test Plan](DroidCombatTask-Test-Plan)
+DroidCombatTask has been tested according to [DroidCombatTask Test Plan](DroidCombatTask-Test-Plan)
