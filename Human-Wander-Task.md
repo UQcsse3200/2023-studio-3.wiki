@@ -22,8 +22,10 @@ engineer.getComponent(AITaskComponent.class).addTask(new HumanWanderTask(COMBAT_
 
 The following sequence diagram shows an example lifecycle of HumanWanderTask and its subtasks
 
-![](https://github.com/UQcsse3200/2023-studio-3/blob/main/source/wiki/team-2/HumanWanderTask%20Sequence%20Diagram.png)
+![HumanWanderTaskSequenceDiagram](https://github.com/UQcsse3200/2023-studio-3/assets/111224176/6055ff17-6a97-4fc1-8967-6b1abb89869c)
 
 ## UML Diagram
 
 The following UML Diagram shows the Class structure of HumanWanderTask and its subtasks.
+
+![EngineerFactoryUML](https://github.com/UQcsse3200/2023-studio-3/assets/111224176/a1ab60e9-6b8d-42b8-89d7-f21cf00e43d6)
