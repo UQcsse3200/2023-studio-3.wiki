@@ -80,3 +80,5 @@ Refer to [TNTTowerCombatTask](TNTTowerCombatTask) for a detailed explanation.
 ### Why Finite State Machine?
 Refer to [TNTTowerCombatTask](TNTTowerCombatTask)
 
+### Test Plan 
+TNTTowerCombatTask has been tested according to [DroidCombatTask Test Plan](DroidCombatTask-Test-Plan)
