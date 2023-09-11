@@ -102,3 +102,8 @@ The stun tower, as its name suggests, fires a projectile that induces stun upon 
 
 ![Stun Tower](https://github.com/UQcsse3200/2023-studio-3/assets/90083703/0041e801-de91-4f66-8070-6d1a3488b590)
 
+## Sequential Diagrams
+
+The following sequential UML diagram explains the life cycle of the TNT tower.
+
+![sequential diagram for TNT Tower](https://github.com/UQcsse3200/2023-studio-3/assets/90083703/7119bd54-c0cc-46d5-ab30-9938d511836a)
