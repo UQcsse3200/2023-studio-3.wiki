@@ -46,6 +46,3 @@ This function now takes into consideration:
 * If a weapon is returned to attack the target
 
 If there is no target returned to attack the target this indicates that either the mob cannot attack, or the target is immune (they don’t have `CombatStatsComponent`) and can’t take damage.
-
-
-## Testing
