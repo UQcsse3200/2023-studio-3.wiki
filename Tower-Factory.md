@@ -86,6 +86,7 @@ The TNT tower also adds a new mechanic to the game. since the nature of the towe
 
 The functioning of the TNT tower is very similar to other towers, starting with the base Entity created using the `createBaseTower` and adding relevant components further down. A new combat task, named TNTTowerCombatTask is made that handles all the state transitions and animation triggering via a finite state machine and is added using the AITaskComponent. Further down, the AnimationRenderComponent adds the required animations specifying the animation speed and animation type. When all the animations are played correctly, they appear something like this:
 
+![Stun Tower](https://github.com/UQcsse3200/2023-studio-3/assets/90083703/98903213-55aa-4dcf-89c0-bf91adab9379)
 
 Further down, tower specific stats are loaded using CombatStatsComponent and CostComponent from the config file. At the end all other required components along with instantiated (AnimationRender and AITaskComponent) are added.
 
