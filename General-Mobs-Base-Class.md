@@ -86,10 +86,19 @@ public void changeState() {
 ```
 
 ## NPCFactory
+The `NPCFactory` is used to create the different kinds of non-playable character entities. This includes the general mobs, such as the Xeno Grunt.
 
 ### createBaseNPC
+The `createBaseNPC()` method has been edited to add the two `AIComponent` tasks. These are shown in the code snippet below, which comes after a new NPC entity is created.
+
+```java
+new AITaskComponent()
+            .addTask(new MobWanderTask(new Vector2(2f, 2f), 2f))
+            .addTask(new MobAttackTask(2, 40));
+```
 
 ### createXenoGrunt
+The `createXenoGrunt()` method has been modified to better suit the behaviour of the Xeno Grunts. The hitbox of the Xeno Grunt has been adjusted to be much smaller, meaning there are fewer collisions. This method first creates a base NPC, using `createBaseNPC()`, before adding specific functionality related to the Xeno Grunt.
 
 ## PhysicsEngine
 Some notable changes have been made in the `PhysicsEngine`, which are outlined below.
