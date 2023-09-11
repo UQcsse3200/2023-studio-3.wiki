@@ -33,9 +33,3 @@ This function, `fillInvisibleTiles`, is responsible for filling the lane layer w
 ## Usage Example
 
 Invisible lanes are often created within specific methods, such as the `createForestDemoTiles` method mentioned in the provided code. The `fillInvisibleTiles` function is used within this context to populate these lanes with transparent tiles.
-
-## Conclusion
-
-The Lanes Task is a critical element in game development for defining specific areas within a game terrain without visible elements. Game developers utilize this task to create structured gameplay zones, establish paths for game entities, and organize various aspects of gameplay. Understanding and effectively implementing the Lanes Task can significantly enhance the quality and complexity of game worlds and level design.
-
-By following the guidelines and examples provided in this section, developers can integrate invisible lanes seamlessly into their game projects, leading to more engaging and dynamic gameplay experiences.
