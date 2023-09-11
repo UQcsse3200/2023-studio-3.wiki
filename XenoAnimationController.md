@@ -35,5 +35,3 @@ The death animation is read from xeno-grunt-death.png by xenoGruntDeath.atlas, a
 
 ## XenoAnimationController Class
 The `XenoAnimationController` class listens for the events relating to the Xeno Grunts ability set, and has been set up to play the relevant animation once detected.
-
-## Testing
