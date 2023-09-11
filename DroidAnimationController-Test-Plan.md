@@ -53,7 +53,7 @@ The main aim of these tests is to ensure that `DroidAnimationController` correct
 1. Trigger the "goUpStart" event on the entity.
 2. Verify that the `AnimationRenderComponent`'s `getCurrentAnimation` method returns "goUp".
 
-... *The same procedure will be applied for the rest of the events*
+... *The same testing procedure will be applied for the rest of the events*
 
 ## Assumptions
 
