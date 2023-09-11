@@ -50,10 +50,13 @@ public class PredefinedWeapons {
 ```
 
 ## TouchAttackComponent
-```java
-if (combatStats.getWeapon(target) != null) {
-	targetStats.hit(combatStats.getWeapon(target).getDamage());
-```
+Below notes the changes that have been made to `TouchAttackComponent`.
+
+### onCollisionStart()
+This was changed to a public function to be accessed from MobAttackTask.
+
+### chooseWeapon()
+This method is used to select a weapon to attack the target at the provided `Fixture`. It will return a `Weapon` if there the entity has a long range or close-range ability that can be used against the target.
 
 
 ## CombatStatsComponent
@@ -81,5 +84,11 @@ public void changeState() {
 ### createBaseNPC
 
 ### createXenoGrunt
+
+## PhysicsEngine
+Some notable changes have been made in the `PhysicsEngine`, which are outlined below.
+
+### raycastGetHit()
+This function will cast a straight line from one point to another and will return the `Fixture` of the first hit in the provided physics layer.
 
 ## Testing
