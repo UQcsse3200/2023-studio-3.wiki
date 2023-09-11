@@ -14,6 +14,7 @@ droidTowerEntity.addComponent(animationController);
 Additionally, an `AnimationRenderComponent` is required for the controller to function. Here's how to add it:
 
 ```java
+private static final String DROID_ATLAS = "images/towers/DroidTower.atlas";
 TextureAtlas textureAtlas = ServiceLocator.getResourceService().getAsset(DROID_ATLAS, TextureAtlas.class);
 AnimationRenderComponent animator = new AnimationRenderComponent(textureAtlas);
 droidTowerEntity.addComponent(animator);
