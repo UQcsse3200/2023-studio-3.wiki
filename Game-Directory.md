@@ -30,6 +30,7 @@
 **Towers (Team 2)**
 * [Tower Combat Task](Tower-Combat-Task)
 * [TNTTowerCombatTask](TNTTowerCombatTask)
+* [TNTAnimationController](TNTAnimationController)
 
 **Engineers (Team 2)**
 * [Engineer Combat Task](Engineer-Combat-Task)
