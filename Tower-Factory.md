@@ -74,7 +74,7 @@ animator.addAnimation(DEATH_ANIM,DROID_SPEED, Animation.PlayMode.NORMAL);
 animator.addAnimation(GO_UP,DROID_SPEED, Animation.PlayMode.NORMAL);
 animator.addAnimation(GO_DOWN,DROID_SPEED, Animation.PlayMode.NORMAL);
 ```
-The `DOWN` and `UP` animations handle the up and down movement of turret of Droid tower. All the animations for Droid tower are handled by [Droid Animation Controller](DroidAnimationController). This allows implementation of a unique strategy that can be effective against variety of mobs. Furthemore, `shoot` animations handle the firing animation once the turret enters respective up/down state. Complete animations executed in a sequential order look something like the following:
+The `DOWN` and `UP` animations handle the up and down movement of turret of Droid tower. All the triggered animations by the [Droid Combat Task](DroidCombatTask) are animated by [Droid Animation Controller](DroidAnimationController). This allows implementation of a unique strategy that can be effective against variety of mobs. Furthemore, `shoot` animations handle the firing animation once the turret enters respective up/down state. Complete animations executed in a sequential order look something like the following:
 
 ![Droid Tower](https://github.com/UQcsse3200/2023-studio-3/assets/90083703/4e20e3b3-cae7-4208-ba65-4111ccb0fe35)
 
