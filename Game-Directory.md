@@ -42,11 +42,3 @@
 
 * [GameEndService](Game-End-Service)
 
-
-**Maps (Team 3)**
-*[Grid Adjustment Task](Grid-Adjustment-Task)
-*[Lanes Adjustment Task](Lanes-Adjustment-Task)
-*[Placeholders Task](Placeholders-Task)
-*[Map Array Task](Map-Array-Task)
-*[New Levels Task](New-Levels-Task)
-## *[New background added](New-background-added)
