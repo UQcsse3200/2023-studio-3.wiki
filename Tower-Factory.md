@@ -59,7 +59,16 @@ Furthermore complex and unique towers are created using the `createBaseTower` me
 
 ## Droid Tower
 
-The Droid Tower also called the slow shooting tower, fires slow projectiles. This tower, along with all the other towers contains the AITaskComponent which adds the DroidCombatTask. The DroidCombatTask performs in a similar fashion to the (Tower Combat Task)[Tower-Combat-Task], the only differences being different animation trigger phrases and different states in the finite state machine. Rest all functions in this combat task perform exactly the same.
+The Droid Tower also called the slowing tower, fires projectiles that leave a slow effect on mobs when hit. This tower, along with all the other towers contains the AITaskComponent which adds the DroidCombatTask. The DroidCombatTask performs in a similar fashion to the (Tower Combat Task)[Tower-Combat-Task], the only differences being different animation trigger phrases and different states in the finite state machine. Since the Droid Tower showcases attack animations from both top and bottom, the following states have been included to depict full animations.
+```java
+        animator.addAnimation(IDLE_ANIM, DROID_SPEED, Animation.PlayMode.NORMAL);
+        animator.addAnimation(SHOOT_UP,DROID_SPEED, Animation.PlayMode.NORMAL);
+        animator.addAnimation(SHOOT_DOWN,DROID_SPEED, Animation.PlayMode.NORMAL);
+        animator.addAnimation(WALK_ANIM,DROID_SPEED, Animation.PlayMode.NORMAL);
+        animator.addAnimation(DEATH_ANIM,DROID_SPEED, Animation.PlayMode.NORMAL);
+        animator.addAnimation(GO_UP,DROID_SPEED, Animation.PlayMode.NORMAL);
+        animator.addAnimation(GO_DOWN,DROID_SPEED, Animation.PlayMode.NORMAL);
+```
 
 Furthemore, a new atlas file containing configurations for animation of this tower is added via the AnimationRenderComponent(). The Droid Tower 
 
