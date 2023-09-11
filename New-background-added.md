@@ -46,5 +46,5 @@ private TiledMap createForestDemoTiles(GridPoint2 tileSize, TextureRegion grass)
 }
 ```
 
-This code creates a background layer and a grass layer for your game using the LibGDX framework. The background is chosen based on the `selectedLevel`, and a default background is used for other levels or planets. The grass layer is filled with tiles using the `fillTiles` method.
+This code creates a background layer and a grass layer for the game using the LibGDX. The background is chosen based on the `selectedLevel`, and a default background is used for other levels or planets. The grass layer is filled with tiles using the `fillTiles` method.
 
