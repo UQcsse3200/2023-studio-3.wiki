@@ -12,7 +12,8 @@ xenoGrunt.getComponent(AITaskComponent.class).addTask(new MobWanderTask(wanderRa
 ```
 
 ## Sequence Diagram
-![MobWanderTask_Sequence](https://github.com/UQcsse3200/2023-studio-3/assets/128758122/7246e427-7b0e-4587-bf40-12897d4f0398)
+![MobWanderTask_Sequence](https://github.com/UQcsse3200/2023-studio-3/assets/128758122/52da1d43-a3bd-40da-adde-10c20e5b3943)
+
 
 ## Methods
 Below outlines the key methods of this class.
