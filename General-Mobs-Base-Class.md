@@ -49,7 +49,6 @@ This class is responsible for the storage of all weapons. All weapons should be 
 
 ```java
 public class PredefinedWeapons {
-	// Melee attacks
 	public static Melee sword = new Melee(10, 4, "fire", 1, 1);
 	public static Melee punch = new Melee(3, 1, "air", 1, 1);
 …
@@ -99,6 +98,12 @@ new AITaskComponent()
 
 ### createXenoGrunt
 The `createXenoGrunt()` method has been modified to better suit the behaviour of the Xeno Grunts. The hitbox of the Xeno Grunt has been adjusted to be much smaller, meaning there are fewer collisions. This method first creates a base NPC, using `createBaseNPC()`, before adding specific functionality related to the Xeno Grunt.
+
+```java
+xenoGrunt.getComponent(HitboxComponent.class)
+            .setAsBoxAligned(new Vector2(.3f, .5f), 
+            PhysicsComponent.AlignX.RIGHT, PhysicsComponent.AlignY.BOTTOM)
+```
 
 ## PhysicsEngine
 Some notable changes have been made in the `PhysicsEngine`, which are outlined below.
