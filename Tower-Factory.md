@@ -59,20 +59,36 @@ Furthermore complex and unique towers are created using the `createBaseTower` me
 
 ## Droid Tower
 
-The Droid Tower also called the slowing tower, fires projectiles that leave a slow effect on mobs when hit. This tower, along with all the other towers contains the AITaskComponent which adds the DroidCombatTask. The DroidCombatTask performs in a similar fashion to the (Tower Combat Task)[Tower-Combat-Task], the only differences being different animation trigger phrases and different states in the finite state machine. Since the Droid Tower showcases attack animations from both top and bottom, the following states have been included to depict full animations.
+The Droid Tower also called the slowing tower, fires projectiles that leave a slow effect on mobs when hit. This tower, along with all the other towers contains the AITaskComponent which adds the DroidCombatTask. The DroidCombatTask performs in a similar fashion to the (Tower Combat Task)[Tower-Combat-Task], the only differences being different animation trigger phrases and different states in the finite state machine. Since the Droid Tower showcases attack animations from both top and bottom, the following states have been included to depict full animations:
 ```java
-        animator.addAnimation(IDLE_ANIM, DROID_SPEED, Animation.PlayMode.NORMAL);
-        animator.addAnimation(SHOOT_UP,DROID_SPEED, Animation.PlayMode.NORMAL);
-        animator.addAnimation(SHOOT_DOWN,DROID_SPEED, Animation.PlayMode.NORMAL);
-        animator.addAnimation(WALK_ANIM,DROID_SPEED, Animation.PlayMode.NORMAL);
-        animator.addAnimation(DEATH_ANIM,DROID_SPEED, Animation.PlayMode.NORMAL);
-        animator.addAnimation(GO_UP,DROID_SPEED, Animation.PlayMode.NORMAL);
-        animator.addAnimation(GO_DOWN,DROID_SPEED, Animation.PlayMode.NORMAL);
+AnimationRenderComponent animator =
+        new AnimationRenderComponent(
+                ServiceLocator.getResourceService()
+                        .getAsset(DROID_ATLAS, TextureAtlas.class));
+
+animator.addAnimation(IDLE_ANIM, DROID_SPEED, Animation.PlayMode.NORMAL);
+animator.addAnimation(SHOOT_UP,DROID_SPEED, Animation.PlayMode.NORMAL);
+animator.addAnimation(SHOOT_DOWN,DROID_SPEED, Animation.PlayMode.NORMAL);
+animator.addAnimation(WALK_ANIM,DROID_SPEED, Animation.PlayMode.NORMAL);
+animator.addAnimation(DEATH_ANIM,DROID_SPEED, Animation.PlayMode.NORMAL);
+animator.addAnimation(GO_UP,DROID_SPEED, Animation.PlayMode.NORMAL);
+animator.addAnimation(GO_DOWN,DROID_SPEED, Animation.PlayMode.NORMAL);
 ```
+The `DOWN` and `UP` animations handle the up and down movement of turret of Droid tower. This allows implementation of a unique strategy that can be effective against variety of mobs. Furthemore, `shoot` animations handle the firing animation once the turret enters respective up/down state. Complete animations executed in a sequential order look something like the following:
 
-Furthemore, a new atlas file containing configurations for animation of this tower is added via the AnimationRenderComponent(). The Droid Tower 
+![Droid Tower](https://github.com/UQcsse3200/2023-studio-3/assets/90083703/4e20e3b3-cae7-4208-ba65-4111ccb0fe35)
 
-(TNT Tower)[TNT-Tower]
+Further down, the specific properties of the Droid Tower are added using the CombatStatsComponent and CostComponent which retrieve values from the config file.
+
+
+## TNT Tower
+The TNT tower also adds a new mechanic to the game. since the nature of the tower includes hiding in the ground until enemies/mobs approach closer, this tower is impervious to damages caused by mob projectiles. When the mobs get sufficiently close, the tower explodes taking nearby mobs (or at least damaging them) along with it. This unique feature provides a offensive but expensive strategy to the player as once the tower explodes, it is deleted from the map and cannot be retrieved again. 
+
+The functioning of the TNT tower is very similar to other towers, starting with the base Entity created using the `createBaseTower` and adding relevant components further down. A new combat task, named TNTTowerCombatTask is made that handles all the state transitions and animation triggering via a finite state machine and is added using the AITaskComponent. Further down, the AnimationRenderComponent adds the required animations specifying the animation speed and animation type. When all the animations are played correctly, they appear something like this:
+
+
+Further down, tower specific stats are loaded using CombatStatsComponent and CostComponent from the config file. At the end all other required components along with instantiated (AnimationRender and AITaskComponent) are added.
+
 
 ## Fire Tower
 The Fire Tower derives its name from its unique ability to launch projectiles that leave a lingering "burn" effect upon impact. For a deeper understanding of the fire projectile mechanics, please refer to the (mention the fire projectile page). This tower adheres to the same component architecture as other towers. Differences from other towers include a different configuration file(for health, attack damage and cost of the tower), a different combat Task for animation triggering and projectile spawning, and a different animationController (FireTowerAnimationController "maybe add the page reference to the controller"). All the different configurations from the config file are loaded using the `CombatStatsComponent` and the `CostComponent`. Similar to other towers, the `AiTaskComponent` adds `FireTowerCombatTask` and handles switching states of the tower along with triggering animations. The animations triggered by the combat task are observed by the `AnimationRenderComponent` which performs the animations based on the triggers. When performed sequentially, these animations, including the death animation, create the following visual sequence:
