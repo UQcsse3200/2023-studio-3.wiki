@@ -74,6 +74,8 @@ Variables to be taken into consideration:
 - **Description**: This state is activated when the tower's health drops to zero.
 - **Behavior**: Flags the tower for deletion once the death animation is finished.
 
+NOTE: All the events triggered in this class are captured by event listeners in [DroidAnimationController](DroidAnimationController)
+
 ### Identifying the Target: `isTargetVisible()`
 Refer to [TNTTowerCombatTask](TNTTowerCombatTask) for a detailed explanation.
 
