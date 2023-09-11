@@ -52,6 +52,7 @@
   <summary>Game Screens and Areas</summary>
 
   * [Game Screens](Game-Screens)
+    * [Level Select Screen](Level-Select-Screens)
   * [Game Area](Game-Areas)
 </details>
 
