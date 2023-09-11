@@ -32,6 +32,7 @@
 * [TNTTowerCombatTask](TNTTowerCombatTask)
 * [TNTAnimationController](TNTAnimationController)
 * [DroidCombatTask](DroidCombatTask)
+* [DroidAnimationController](DroidAnimationController)
 
 **Engineers (Team 2)**
 * [Engineer Combat Task](Engineer-Combat-Task)
