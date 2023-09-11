@@ -38,6 +38,8 @@ ServiceLocator.getCurrencyService().getCrystal()
 
 ## Currency Display
 A label, currently placed on the left side of the screen, which shows the amount of currency owned. Can be updated using:
+
+> Once currency has been updated, using the modify function or similar, this update stats function should be called to update the UI counter
 ```java
 ServiceLocator.getCurrencyService().getCurrencyDisplay().updateScrapsStats()
 ServiceLocator.getCurrencyService().getCurrencyDisplay().updateCrystalsStats()
