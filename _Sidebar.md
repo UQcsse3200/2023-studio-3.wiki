@@ -53,6 +53,7 @@
 
   * [Game Screens](Game-Screens)
     * [Level Select Screen](Level-Select-Screens)
+    * [Losing Screen](LosingScreen)
   * [Game Area](Game-Areas)
 </details>
 
