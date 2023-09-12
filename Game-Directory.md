@@ -11,7 +11,6 @@
 * [Effects Component](Effects-Component)
 * [Popup Menu Component](Popup-Menu-Component)
 * [Tower Animation Controller](Tower-Animation-Controller)
-* [AOE Component](AOE-Component)
 * [Projectile Animation Component](Projectile-Animation-Component)
 * [Tower Upgrader Component](Tower-Upgrader-Component)
 * [Human Animation Controller](HumanAnimationController)
