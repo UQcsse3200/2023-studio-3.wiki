@@ -6,32 +6,39 @@ The Losing-Screen provides the user a menu for when a lose-game event has been t
 After clicking one of the planet events above you will load into a turret select screen, eventually taking you to the main game. 
 
 # Development
-The lose screen is set when a lose-event occurs. As a lose-event was not implemented during implementation, a lose button was constructed using 'class MainGameLoseDisplay()' which listens for a a click and creates a 'lose' event.
+The lose screen is set when a lose-event occurs. As a lose-event was not implemented during implementation, a lose button was constructed using 'class MainGameLoseDisplay' which listens for a a click and creates a 'lose' event.
 `addActors()` method:
 ```java
 private void addActors() {
-        table = new Table();
-        table.top().right();
-        table.setFillParent(true);
+    table = new Table();
+    table.top().right();
+    table.setFillParent(true);
 
-        TextButton mainMenuBtn = new TextButton("Lose", skin);
+    TextButton mainMenuBtn = new TextButton("Lose", skin);
 
-        // Triggers an event when the button is pressed.
-        mainMenuBtn.addListener(
-                new ChangeListener() {
-                    @Override
-                    public void changed(ChangeEvent changeEvent, Actor actor) {
-                        logger.debug("Lose button clicked");
-                        entity.getEvents().trigger("lose");
-                    }
-                });
+    // Triggers an event when the button is pressed.
+    mainMenuBtn.addListener(
+            new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent changeEvent, Actor actor) {
+                    logger.debug("Lose button clicked");
+                    entity.getEvents().trigger("lose");
+                }
+            });
 
-        table.add(mainMenuBtn).padTop(-100).padBottom(-500);
+    table.add(mainMenuBtn).padTop(-100).padBottom(-500);
 
-        stage.addActor(table);
-    }
+    stage.addActor(table);
+}
 ```
-where the $7^{\text{th}}$ parameter controls the which frame to spawn. Here `timeCounter` is the amount of time that the user has been on the screen.
+From this, an 'onLose()' method is made in 'class MainGameActions' which switches the screen to the Lose-Screen if the 'lose' event is triggered.
+'onLose() method:'
+```java
+private void onLose() {
+    logger.info("Losing");
+    game.setScreen(GdxGame.ScreenType.LOSING_SCREEN);
+}
+```
 
 # Changing level
 The level is changed [here](https://github.com/UQcsse3200/2023-studio-3/blob/456a6d730a8472af1312954d6eafe8b07ad1bc2e/source/core/src/main/com/csse3200/game/screens/LevelSelectScreen.java#L102C62-L102C62). Each specific planet has an attached `id` to it, which can be used to set the screen to a certain level.
