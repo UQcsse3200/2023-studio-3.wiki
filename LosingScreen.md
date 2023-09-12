@@ -41,6 +41,8 @@ Due to the state of UI, it cannot be directly JUNIT/mockito tested. Here is a te
 - [x] Background appears
 - [x] Display text correctly displays and animates
 - [x] Buttons appear in correct positions 
-- [x] When clicking each button, they go to their allocated locations
+- [x] When clicking Play Again, screen switches to Main Game
+- [x] When clicking Back to Main Menu, screen switches to Main Menu
+- [x] When clicking Exit Game, game exits
 
 3 manual tests were conducted and there were no bugs.
