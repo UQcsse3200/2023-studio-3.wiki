@@ -23,3 +23,14 @@ where the $7^{\text{th}}$ parameter controls the which frame to spawn. Here `tim
 
 # Changing level
 The level is changed [here](https://github.com/UQcsse3200/2023-studio-3/blob/456a6d730a8472af1312954d6eafe8b07ad1bc2e/source/core/src/main/com/csse3200/game/screens/LevelSelectScreen.java#L102C62-L102C62). Each specific planet has an attached `id` to it, which can be used to set the screen to a certain level.
+
+## Test Plan
+Due to the state of UI, it cannot be directly JUNIT/mockito tested. Here is a test plan for the screen.
+- [ ] Background appears
+- [ ] Display text correctly displays and animates
+- [ ] Planets appear in the correct position 
+- [ ] Planets spin at the correct speed
+- [ ] When hovering a planet, the planet is highlighted with a blue indicator
+- [ ] When clicking a planet, screen correctly changes to the turret selection screen.
+
+> 3 manual tests were conducted and a crash bug was found when clicking a planet, this is due to a resolution issue. See (#149)
