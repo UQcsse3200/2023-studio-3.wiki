@@ -44,7 +44,7 @@ The ```EngineerCombatTask``` class is a crucial component of the game mechanics,
 4. Update game physics.
 5. Verify the event call.
 
-#### Test Case 3: `testUpdateTowerStateWithTargetNotInRange`
+#### Test Case 3: `testIdleAfterMobKilled`
 
 **Objective**: To verify that the Engineer switches back to the IDLE_RIGHT state after a mob isn't visible anymore.
 
