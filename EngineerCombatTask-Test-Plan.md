@@ -34,7 +34,7 @@ The ```EngineerCombatTask``` class is a crucial component of the game mechanics,
 
 #### Test Case 2: `testFiringEvent`
 
-**Objective**: To confirm that the Engineer enters the FIRING state when detecting one or more enemies.
+**Objective**: To confirm that the Engineer enters the `FIRING` state when detecting one or more enemies.
 
 **Steps**:
 
@@ -46,7 +46,7 @@ The ```EngineerCombatTask``` class is a crucial component of the game mechanics,
 
 #### Test Case 3: `testIdleAfterMobKilled`
 
-**Objective**: To verify that the Engineer switches back to the IDLE_RIGHT state after a mob isn't visible anymore.
+**Objective**: To verify that the Engineer switches back to the `IDLE_RIGHT` state after a mob isn't visible anymore.
 
 **Steps**:
 
@@ -59,7 +59,7 @@ The ```EngineerCombatTask``` class is a crucial component of the game mechanics,
 
 #### Test Case 4: `testProjectileFired`
 
-**Objective**: To verify that the Engineer spawns a projectile entity during the FIRING state.
+**Objective**: To verify that the Engineer spawns a projectile entity during the `FIRING` state.
 
 **Steps**:
 
