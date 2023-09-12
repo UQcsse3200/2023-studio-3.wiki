@@ -33,4 +33,4 @@ Due to the state of UI, it cannot be directly JUNIT/mockito tested. Here is a te
 - [ ] When hovering a planet, the planet is highlighted with a blue indicator
 - [ ] When clicking a planet, screen correctly changes to the turret selection screen.
 
-> 3 manual tests were conducted and a crash bug was found when clicking a planet, this is due to a resolution issue. See (#149)
+3 manual tests were conducted and a crash bug was found when clicking a planet, this is due to a resolution issue. See (Issue #149)
