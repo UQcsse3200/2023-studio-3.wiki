@@ -7,5 +7,6 @@ Due to the state of UI, it cannot be directly JUNIT/mockito tested. Here is a te
 - [x] Clicking a turret in the list of turrets picked correctly removes turret from list.
 - [x] Clicking a turret in the list when it exceeds the maximum correctly displays message.
 - [x] Clicking a turret in the list when it exceeds the maximum correctly stops turrets from being added to the list.
+- [x] Clicking continue takes you to the main game screen
 
 The test was manually conducted 3 times, all tests passed (for a single resolution) but a resolution bug was found (See issue #149)
