@@ -3,6 +3,8 @@
 The function `createBaseProjectile()` is responsible for assigning the base components for all projectiles within game. The components added for base projectiles are `PhysicsComponent()`, `PhysicsMovementComponent()`, `hitBoxComponent()` and an AI component `TrajectTask()` which focuses on the direction of the projectile.
 <img width="408" alt="image" src="https://github.com/UQcsse3200/2023-studio-3/assets/121275444/03ba098a-3a65-49ba-832f-69a2a0249842">
 
+![BaseProjectile UML](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/52498d95-5596-430e-b8a6-aa405837053b)
+
 
 ## Creating a FireBall Projectile `createFireBall()`
 
