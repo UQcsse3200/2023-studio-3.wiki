@@ -4,7 +4,8 @@ The function `createBaseProjectile()` is responsible for assigning the base comp
 <img width="408" alt="image" src="https://github.com/UQcsse3200/2023-studio-3/assets/121275444/03ba098a-3a65-49ba-832f-69a2a0249842">
 
 ![BaseProjectile UML](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/52498d95-5596-430e-b8a6-aa405837053b)
-![ProjectileAnimationContollerUML.pdf](https://github.com/UQcsse3200/2023-studio-3/files/12582230/ProjectileAnimationContollerUML.pdf)
+
+![ProjectileAnimationController](https://github.com/UQcsse3200/2023-studio-3/assets/140469892/941bb858-8ebd-4284-839a-6df4d13edf99)
 
 
 ## Creating a FireBall Projectile `createFireBall()`
