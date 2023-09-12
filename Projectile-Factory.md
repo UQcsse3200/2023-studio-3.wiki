@@ -24,7 +24,27 @@ The image used for Projectiles within game:
 
 This function builds upon `createBaseProjectile()` and creates a projectile with a green design and rolling animation.
 
-Image used within game
-![enimiesBall2](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/c963c142-1661-4325-8c3b-48e0adc91b67)
+```Java
+public static Entity createMobBall(short targetLayer, Vector2 destination, Vector2 speed) {
+    Entity projectile = createBaseProjectile(targetLayer, destination, speed);
+
+    AnimationRenderComponent animator = 
+      new AnimationRenderComponent(
+        ServiceLocator.getResourceService()
+          .getAsset("images/projectiles/mobProjectile.atlas", TextureAtlas.class));
+
+      animator.addAnimation("rotate", 0.15f, Animation.PlayMode.LOOP);
+
+    projectile
+        .addComponent(animator)
+        .addComponent(new MobProjectileAnimationController());
+
+    projectile
+        .getComponent(AnimationRenderComponent.class).scaleEntity();
+
+    return projectile;
+  }
+```
+Image used within game ![enimiesBall2](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/c963c142-1661-4325-8c3b-48e0adc91b67)
 
 
