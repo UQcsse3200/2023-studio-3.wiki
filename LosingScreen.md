@@ -1,8 +1,6 @@
 # Introduction
 The Losing-Screen provides the user a menu for when a lose-game event has been triggered, which is when the engineer count drops to 0. You have the option of exiting the game, going back to main menu, or starting again.
-<div>
-<img src='https://github.com/UQcsse3200/2023-studio-3/assets/89724672/f355f8d3-0ecc-40f7-b762-e7308ab7eaf9' width='1000' >
-</div>
+![image (1)](https://github.com/UQcsse3200/2023-studio-3/assets/105903852/93f053af-f650-47ce-9786-08affa0d2840)
 
 # Development
 The lose screen is set when a lose-event occurs. As a lose-event was not implemented during implementation, a lose button was constructed using 'class MainGameLoseDisplay' which listens for a a click and creates a 'lose' event.
