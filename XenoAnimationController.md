@@ -10,8 +10,16 @@ The `animateRun()` function is called when a `wanderStart` event occurs. This ev
 ### animateHurt()
 The `animateHurt()` function is called whenever the xeno drops below the 60% threshold in health, and exists to indicate to the player that the entity is weakened. Its functionality in game is yet to be realised.
 
-### animateMelee1(), animateMelee2() and animateShoot()
-`animateMelee1()`, `animateMelee2()` and `animateShoot()` all correspond to their respective events, and are triggered within the `MobAttackTask` class. Currently only `animateMelee1()` triggers, however an element of randomness will be implemented to pick one of these animations at random.
+### animateMelee and animateShoot()
+`animateMelee()`, and `animateShoot()` both correspond to their respective events, and are triggered within the `MobAttackTask` class. 'animateShoot()' when called will begin the shoot animation. 'animateMelee()' will trigger one of the 2 melee animation, and is determined by a random number generated within the function. Basically, a random number (either 0 or 1) will determine if animation 1 or 2 is triggered.
+~~~        
+        int randAnim = rand.nextInt(2);
+        if (randAnim == 1) {
+            animator.startAnimation("xeno_melee_1");
+        } else {
+            animator.startAnimation("xeno_melee_2");
+        }
+~~~
 
 ### animateDie()
 `animateDie()` will play the death animation, and is only called once within the `WanderTask` class, which is currently where a mob is determined to be dead.
@@ -33,5 +41,14 @@ Attack animations are read from the xeno-grunt-melee-attack.png and xeno-grunt-r
 The death animation is read from xeno-grunt-death.png by xenoGruntDeath.atlas, and has a 5 frame loop. This sprite sheet has been made up from the separate PNGs xeno-grunt-death-falling.png and xeno-grunt-death-grounded.png.
 ![xeno-grunt-death](https://github.com/UQcsse3200/2023-studio-3/assets/128758122/ec3bb3d3-8797-4741-b67f-1ae937919b81)
 
-## XenoAnimationController Class
-The `XenoAnimationController` class listens for the events relating to the Xeno Grunts ability set, and has been set up to play the relevant animation once detected.
+## Testing
+Currently, testing for XenoAnimationController is performed by XenoAnimationControllerTest. This class includes the 'testAnimateWander()', 'testAnimateHurt()', 'testAnimateMelee1()' and 'testAnimateDie()' functions, each of which is triggers an event of their respective type, then gets the currently running animation from the animation controller to verify correct behavior.
+Given the random aspect implemented for the melee animations, the test has been changed to catch the case where either animation is chosen. This has the unfortunate consequence of teasting a single animation each time the test is run.
+~~~
+    public void testAnimateMelee1() {
+        xenoGrunt.getEvents().trigger("meleeStart");
+        assert(Objects.equals(xenoGrunt.getComponent(AnimationRenderComponent.class).getCurrentAnimation(), "xeno_melee_1")
+                || Objects.equals(xenoGrunt.getComponent(AnimationRenderComponent.class).getCurrentAnimation(), "xeno_melee_2"));
+    }
+~~~ 
+Testing for the creation of a xeno grunt is executed withing the NPCFactoryTest class.
