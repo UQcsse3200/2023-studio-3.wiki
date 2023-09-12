@@ -33,3 +33,16 @@ The following UML diagram shows the class structure of the service
 ![GameEndServiceUML](https://github.com/UQcsse3200/2023-studio-3/assets/111224176/a9ace20d-a3cf-460d-9a4f-ad7720ba3549)
 
 
+## Test Plan
+
+Due to the integration of a UI display component into the GameEndService, JUnit testing was attempted but not successful. In its place, the following 
+manual testing was carried out during the running of a game instance:
+
+* The engineer count was at the default (5 at the time) at game start, and displayed as such in the UI component. 
+* The engineer count was observed to decrement when an engineer entity was killed
+* The engineer count dropping to zero successfully triggered the end game screen
+* The inclusion of a line to set the engineer count to a value other than the default (20 was the test case used) was reflected in the UI
+* The non-default value decremented all the way to zero before the end game screen was triggered
+* The inclusion of a line to set the engineer count to a value below zero or above 999 did not update the engineer count.
+
+This was felt to sufficiently cover the testing of this GameEndService due to the simplicity of its operation. 
