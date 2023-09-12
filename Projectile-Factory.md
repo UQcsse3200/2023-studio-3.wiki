@@ -8,12 +8,12 @@ The function `createBaseProjectile()` is responsible for assigning the base comp
 ![ProjectileAnimationController](https://github.com/UQcsse3200/2023-studio-3/assets/140469892/941bb858-8ebd-4284-839a-6df4d13edf99)
 
 
-## Creating a FireBall Projectile `createFireBall()`
+## Creating a Fireball Projectile `createFireBall()`
 
 This function will build upon the `createBaseProjectile()` and adds more specific components for the fireball. It will add `TouchAttackComponent()` and `CombatStatsComponent()`. Then it will also set the speed depending on the parameter by accessing `PhysicsMovementComponent()` and the `.setSpeed()` function. Within the `TouchAttackComponent()`, there is an optional knockback parameter which accepts a float and determines how far enemies will be knocked back. Another parameter is the disposeOnHit, which accepts a boolean that determines whether the projectile will disappear on contact.
 <img width="545" alt="image" src="https://github.com/UQcsse3200/2023-studio-3/assets/121275444/6954f708-b2b4-453e-9aec-ceec99671b00">
 
-## Creating an effect Projectile `createEffectProjectile()`
+## Creating an Effect Projectile `createEffectProjectile()`
 
 This function builds upon `createBaseProjectile()` and creates a projectile that applies an effect from the [Effects Component](Effects-Component) class to the target entity and creates animations for the projectile.
 
@@ -46,7 +46,16 @@ public static Entity createMobBall(short targetLayer, Vector2 destination, Vecto
 ```
 Image used within game ![enimiesBall2](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/c963c142-1661-4325-8c3b-48e0adc91b67)
 
+## Creating a Pierce Fireball Projectile `createPierceFireBall()`
 
+Pierce fireball builds upon `createBaseProjectile()` and creates a fireball that does damage to its target but won't self destruct on impact.
+```Java
+public static Entity createPierceFireBall(short targetLayer, Vector2 destination, Vector2 speed) {
+    Entity fireBall = createPierceBallAnim(targetLayer, destination, speed);
+    fireBall.getComponent(TouchAttackComponent.class).setDisposeOnHit(false);
+    fireBall.getComponent(TouchAttackComponent.class).setKnockBack(0f);
 
-
+    return fireBall;
+  }
+```
 
