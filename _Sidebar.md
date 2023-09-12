@@ -54,6 +54,7 @@
   * [Game Screens](Game-Screens)
     * [Level Select Screen](Level-Select-Screens)
     * [Losing Screen](LosingScreen)
+    * [Turret Selection Screen](Turret-Selection-Screen)
   * [Game Area](Game-Areas)
 </details>
 
