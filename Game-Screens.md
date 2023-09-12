@@ -44,3 +44,7 @@ Then, register the new screen in `GDXGame.java` by adding `NEW_SCREEN` to `Scree
     game.setScreen(screenType);
   }
 ```
+
+# Screens UML Structure
+> We are only expanding the classes we worked on in sprint 2 here
+![spritn2 drawio](https://github.com/UQcsse3200/2023-studio-3/assets/104761532/485cad37-5cb9-48ea-b219-e489b72215c6)
