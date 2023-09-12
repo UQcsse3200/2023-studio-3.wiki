@@ -47,4 +47,7 @@ public static Entity createMobBall(short targetLayer, Vector2 destination, Vecto
 ```
 Image used within game ![enimiesBall2](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/c963c142-1661-4325-8c3b-48e0adc91b67)
 
+[ProjectileAnimationContollerUML.pdf](https://github.com/UQcsse3200/2023-studio-3/files/12582224/ProjectileAnimationContollerUML.pdf)
+
+
 
