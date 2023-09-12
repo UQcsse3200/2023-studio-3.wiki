@@ -1,3 +1,54 @@
+# Introduction
+The turret selection screen allows the user to pick 5 turrets from a list of all turrets. (The 5 turret maximum is highly subject to change)
+![image](https://github.com/UQcsse3200/2023-studio-3/assets/104761532/1cd6e2f3-8205-4548-a7cc-6b7143993a71)
+
+The user is given information on what each turret does.
+
+# Development
+The story screen uses a basic screen model that includes:
+- show()
+- render()
+- resize()
+- dispose()
+
+```java
+                // Create a TextButton for the turret name
+                TextButton turretButton = new TextButton(turret.getTowerName(), skin);
+                turretButton.addListener(new ClickListener() {
+                    @Override
+                    public void clicked(InputEvent event, float x, float y) {
+                        logger.info(String.valueOf(selectedTurrets.size()));
+                        if (selectedTurrets.size() > MAX_SELECTED_TURRETS) {
+                            message.setText("You can only select up to 5 turrets.");
+                        } else {
+                            message.setText("Select your turrets");
+                        }
+                        if (selectedTurrets.contains(turret)) {
+                            // Turret is already selected, unselect it
+                            selectedTurrets.remove(turret);
+                            // You can also change the button appearance to indicate unselection
+                            logger.info(selectedTurrets.toString());
+                            turretsPicked.setText("Turrets picked: " + selectedTurrets.toString());
+                        } else if (selectedTurrets.size() == MAX_SELECTED_TURRETS) {
+                            // Turret is not selected, but the max number of turrets has been reached
+                            message.setText("You can only select up to 5 turrets.");
+                        } else if (selectedTurrets.size() < MAX_SELECTED_TURRETS) {
+                            // Turret is not selected, select it
+                            selectedTurrets.add(turret);
+                            turretsPicked.setText("Turrets picked: " + selectedTurrets.toString());
+                            logger.info(selectedTurrets.toString());
+                        }
+                        else {
+                            // Turret is not selected, select it
+                            selectedTurrets.add(turret);
+                            turretsPicked.setText("Turrets picked: " + selectedTurrets.toString());
+                            //logger.info(selectedTurrets.toString());
+
+    }
+```
+This the main code that handles looping through the enumerate and adding the description, image and tower name.
+
+
 ## Test Plan
 Due to the state of UI, it cannot be directly JUNIT/mockito tested. Here is a test plan for the screen:
 - [x] Background appears.
