@@ -56,6 +56,19 @@ public static Entity createPierceFireBall(short targetLayer, Vector2 destination
     fireBall.getComponent(TouchAttackComponent.class).setKnockBack(0f);
 
     return fireBall;
-  }
+}
+
+public static Entity createPierceBallAnim(short targetLayer, Vector2 destination, Vector2 speed) {
+    Entity projectile = createBaseProjectile(targetLayer, destination, speed);
+
+    AnimationRenderComponent animator = new AnimationRenderComponent(ServiceLocator.getResourceService()
+                                        .getAsset("images/projectiles/pierce_anim.atlas", TextureAtlas.class));
+    animator.addAnimation(START_ANIM, 0.05f, Animation.PlayMode.LOOP);
+    projectile
+            .addComponent(animator)
+            .addComponent(new PierceProjectileAnimationController());
+
+    return projectile;
+}
 ```
 
