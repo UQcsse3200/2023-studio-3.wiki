@@ -20,4 +20,11 @@ This function builds upon `createBaseProjectile()` and creates a projectile that
 The image used for Projectiles within game:
 ![projectile](https://github.com/UQcsse3200/2023-studio-3/assets/121275444/13e833b0-d7d7-42f1-9ad8-fa372b076b7a)
 
+## Creating a Mob Ball Projectile `createMobBall()`
+
+This function builds upon `createBaseProjectile()` and creates a projectile with a green design and rolling animation.
+
+Image used within game
+![enimiesBall2](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/c963c142-1661-4325-8c3b-48e0adc91b67)
+
 
