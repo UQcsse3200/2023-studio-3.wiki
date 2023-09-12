@@ -11,10 +11,11 @@ The function `createBaseProjectile()` is responsible for assigning the base comp
 This function will build upon the `createBaseProjectile()` and adds more specific components for the fireball. It will add `TouchAttackComponent()` and `CombatStatsComponent()`. Then it will also set the speed depending on the parameter by accessing `PhysicsMovementComponent()` and the `.setSpeed()` function. Within the `TouchAttackComponent()`, there is an optional knockback parameter which accepts a float and determines how far enemies will be knocked back. Another parameter is the disposeOnHit, which accepts a boolean that determines whether the projectile will disappear on contact.
 <img width="545" alt="image" src="https://github.com/UQcsse3200/2023-studio-3/assets/121275444/6954f708-b2b4-453e-9aec-ceec99671b00">
 
-## Creating an AOE Projectile `createAOEFireBal()`
+## Creating an effect Projectile `createEffectProjectile()`
 
-This function builds upon `createFireBall()`. It will add only one new component which is the `AoeComponent()` which takes in one parameter and sets the size of the Aoe. The aoe projectile will after colliding with an enemy, explode and deal damage to enemies around it. 
-<img width="496" alt="image" src="https://github.com/UQcsse3200/2023-studio-3/assets/121275444/a980e0d5-70fc-4ade-9dbc-045436ca3f71">
+This function builds upon `createBaseProjectile()` and creates a projectile that applies an effect from the [Effects Component](Effects-Component) class to the target entity and creates animations for the projectile.
+
+<img width="450" alt="image" src="https://github.com/UQcsse3200/2023-studio-3/assets/88090962/35f2fc77-cc21-446f-ad86-2b212755c15e">
 
 The image used for Projectiles within game:
 ![projectile](https://github.com/UQcsse3200/2023-studio-3/assets/121275444/13e833b0-d7d7-42f1-9ad8-fa372b076b7a)
