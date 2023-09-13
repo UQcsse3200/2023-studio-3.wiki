@@ -3,6 +3,8 @@
 
 This page explains the code related to a grid-based map using Java. The code consists of classes for managing tiles and a grid of tiles.
 
+![image](https://github.com/UQcsse3200/2023-studio-3/assets/140365709/aed2ef02-f3c5-4e32-b35f-096fede662a0)
+
 ## Tile Class
 
 The `Tile` class represents a single tile on the map and contains the following properties and methods:
