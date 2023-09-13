@@ -3,6 +3,8 @@
 This page discusses a grid-related task in game development using Java and the LibGDX. It involves creating a grid, filling invisible tiles, and rendering a TiledMap.
 
 ## Code Explanation
+![image](https://github.com/UQcsse3200/2023-studio-3/assets/140365709/aed2ef02-f3c5-4e32-b35f-096fede662a0)
+
 
 The provided code snippet appears to be part of a larger game development project. Let's break down the key elements and their purpose:
 
