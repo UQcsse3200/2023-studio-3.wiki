@@ -4,6 +4,7 @@ This page discusses a grid-related task in game development using Java and the L
 
 ## Code Explanation
 
+![image](https://github.com/UQcsse3200/2023-studio-3/assets/140365709/e2274299-7987-48ea-a287-595adbeaf102)
 
 
 The provided code snippet appears to be part of a larger game development project. Let's break down the key elements and their purpose:
