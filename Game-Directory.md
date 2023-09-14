@@ -8,7 +8,7 @@
 # Components
 **All the newly added components for towers are mentioned below:**
 * [Cost Component](Cost-Component)
-* [Effects Component](Effects-Component)
+* [Effects Component and Collision Mechanics](Effects-Component-and-Collision-Mechanics)
 * [Popup Menu Component](Popup-Menu-Component)
 * [Tower Animation Controller](Tower-Animation-Controller)
 * [Projectile Animation Component](Projectile-Animation-Component)
