@@ -1,4 +1,6 @@
-Component class in charge of the projectile effects for both single target projectiles and AOEs.
+## Overview
+
+Component class in charge of the projectile effects for both single target projectiles and AOEs. The effects can be used in conjunction with different collision mechanics
 
 ### Effects implemented in this class:
 * Fire ball: Deals damage to target based on hosts' CombatStatsComponent.
