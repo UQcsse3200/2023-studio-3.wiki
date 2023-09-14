@@ -11,7 +11,7 @@
 * [Effects Component and Collision Mechanics](Effects-Component-and-Collision-Mechanics)
 * [Popup Menu Component](Popup-Menu-Component)
 * [Tower Animation Controller](Tower-Animation-Controller)
-* [Projectile Animation Component](Projectile-Animation-Component)
+* [Projectile Animation Controller](Projectile-Animation-Controller)
 * [Tower Upgrader Component](Tower-Upgrader-Component)
 * [Human Animation Controller](HumanAnimationController)
 * [TNTDamageComponent](TNTDamageComponent)
