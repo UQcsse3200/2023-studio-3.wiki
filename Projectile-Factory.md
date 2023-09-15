@@ -31,6 +31,8 @@ Image for Burn effect:
 ![burn4](https://github.com/UQcsse3200/2023-studio-3/assets/140469892/1bc81e21-9261-42b4-96d7-8b56db03b059)
 
 Image for Slow effect:
+![snow_ball4](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/91807284-6af2-45d2-9fc6-d5bc77e81929)
+
 
 ## Creating a Mob Ball Projectile `createMobBall()`
 
