@@ -24,8 +24,7 @@ The mob king entity are also able to implement the combination of effects and co
 General mob entities are also able to use specific effect components when the game is progressing to a new level. This is assumed as levels will continue to get harder so mobs will become more powerful. 
 
 ## Customisation
-**Effect Projectile**![projectilestun4](https://github.com/UQcsse3200/2023-studio-3/assets/140469892/c94ddb9d-913b-4e7c-95b7-1b23db8e992d)![burn4](https://github.com/UQcsse3200/2023-studio-3/assets/140469892/dbcf7f4a-e328-4a4a-886d-595109af6b13) 
-![snow_ball4](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/1cb78d6e-0bef-4bde-bf33-7dea54f9fa1d)
+**Effect Projectile**![projectilestun4](https://github.com/UQcsse3200/2023-studio-3/assets/140469892/c94ddb9d-913b-4e7c-95b7-1b23db8e992d)![burn4](https://github.com/UQcsse3200/2023-studio-3/assets/140469892/dbcf7f4a-e328-4a4a-886d-595109af6b13)![snow_ball4](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/1cb78d6e-0bef-4bde-bf33-7dea54f9fa1d)
 
 
 There are 5 degrees of customisation:
