@@ -10,11 +10,12 @@
 **All the newly added components for towers are mentioned below:**
 * [Cost Component](Cost-Component)
 * [Effects Component and Collision Mechanics](Effects-Component-and-Collision-Mechanics)
-* [Popup Menu Component](Popup-Menu-Component)
-* [Tower Animation Controller](Tower-Animation-Controller)
-* [Projectile Animation Controller](Projectile-Animation-Controller)
-* [Tower Upgrader Component](Tower-Upgrader-Component)
 * [Human Animation Controller](HumanAnimationController)
+* [Mob Boss Animation Controller](Mob-Boss-Animation-Controller)
+* [Popup Menu Component](Popup-Menu-Component)
+* [Projectile Animation Controller](Projectile-Animation-Controller)
+* [Tower Animation Controller](Tower-Animation-Controller)
+* [Tower Upgrader Component](Tower-Upgrader-Component)
 * [TNTDamageComponent](TNTDamageComponent)
 
 # Config Files
