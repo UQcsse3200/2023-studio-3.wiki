@@ -18,6 +18,11 @@
 * [Tower Upgrader Component](Tower-Upgrader-Component)
 * [TNTDamageComponent](TNTDamageComponent)
 
+#Mobs New Files
+Change this section if better suited elsewhere.
+* [General Mobs Base Class](General-Mobs-Base-Class)
+* [Xeno Animation Controller](XenoAnimationController)
+
 # Config Files
 **This page includes all the newly added config files in the game.**
 * [Config Files](Config-Files).
@@ -54,7 +59,6 @@
 * [Mob Wander Task](MobWanderTask)
 * [Mob Attack Task](MobAttackTask)
 * [Mob Spawn Waves Task](Mob-SpawnWaveTask)
-* [Xeno Animation Controller](XenoAnimationController)
 
 # Services
 
