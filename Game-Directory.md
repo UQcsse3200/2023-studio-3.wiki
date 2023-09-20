@@ -52,6 +52,7 @@
 
 **Mobs (Team 4)**
 * [Mob Wander Task](MobWanderTask)
+* [Mob Attack Task](MobAttackTask)
 
 # Services
 
