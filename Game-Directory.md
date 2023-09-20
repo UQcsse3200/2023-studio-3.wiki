@@ -51,7 +51,7 @@
 * [New background added](New-background-added)
 
 **Mobs (Team 4)**
-* [Mob Wander Task] (MobWanderTask)
+* [Mob Wander Task](MobWanderTask)
 
 # Services
 
