@@ -19,7 +19,7 @@
 * [TNTDamageComponent](TNTDamageComponent)
 
 # Mobs New Files
-**Change this section if better suited elsewhere.
+**Change this section if better suited elsewhere.**
 * [General Mobs Base Class](General-Mobs-Base-Class)
 * [Xeno Animation Controller](XenoAnimationController)
 
