@@ -1,1 +1,9 @@
-wiki for waveclass
+# Introduction
+
+## UML Diagram
+
+## entitiesToWave()
+
+## getSize()
+
+## getMobs()
