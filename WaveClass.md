@@ -2,8 +2,10 @@
 
 ## UML Diagram
 
-## entitiesToWave()
+## Methods
 
-## getSize()
+### entitiesToWave()
 
-## getMobs()
+### getSize()
+
+### getMobs()
