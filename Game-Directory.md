@@ -38,6 +38,9 @@
 * [DemonBossTask](Demon-Boss-Task)
 * [PatrickTask](Patrick-Task)
 * [IceBabyTask](Ice-Baby-Task)
+* [Deflecting Component](Deflecting-Component)
+* [Dodging Component](Dodging-Component)
+* [Split Moblings](Split-Moblings)
 
 **Towers (Team 2)**
 * [Tower Combat Task](Tower-Combat-Task)
