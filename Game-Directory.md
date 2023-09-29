@@ -17,6 +17,9 @@
 * [Tower Animation Controller](Tower-Animation-Controller)
 * [Tower Upgrader Component](Tower-Upgrader-Component)
 * [TNTDamageComponent](TNTDamageComponent)
+* [Deflecting Component](Deflecting-Component)
+* [Dodging Component](Dodging-Component)
+* [Split Moblings](Split-Moblings)
 
 # Mobs New Files
 **Change this section if better suited elsewhere.**
@@ -38,9 +41,6 @@
 * [DemonBossTask](Demon-Boss-Task)
 * [PatrickTask](Patrick-Task)
 * [IceBabyTask](Ice-Baby-Task)
-* [Deflecting Component](Deflecting-Component)
-* [Dodging Component](Dodging-Component)
-* [Split Moblings](Split-Moblings)
 
 **Towers (Team 2)**
 * [Tower Combat Task](Tower-Combat-Task)
