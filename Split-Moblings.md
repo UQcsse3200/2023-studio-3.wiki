@@ -17,8 +17,8 @@ mob.addComponent(splitMoblingsComponent);
 ## Configuration
 This component allows flexible configuration of the spawned mobs, but not so much of the original entity itself.
 * `amount`: Specifies the amount of mobs to be spawned after the original entity is dead and disposed of. Must be >= 0.
-* `scale`: Scales the split moblings horizontal and vertical size based on this float value and the **current entity's size** (_parent entity's size_x * scale_, _parent entity's size_y * scale_). If not provided, the scale is assumed to be 0.75f.
-* `scaleX` && `scaleY`: Similiar to `scale` but allows more flexibility to the horizontal and vertical sizing of the moblings.
+* `scale`: Scales the split moblings horizontal and vertical size based on this float value and the **current entity's size** ( _parent entity's size_x * scale_, _parent entity's size_y * scale_ ). If not provided, the scale is assumed to be 0.75f.
+* `scaleX` and `scaleY`: Similar to `scale` but allows more flexibility to the horizontal and vertical sizing of the moblings.
 
 ## Requirements
 * This component actually duplicates the specified entity to the desired amount, copying all of the water slime's base stats (health and attack) with its respective tasks and components. Furthermore, the Entity should also be also able to die since the `dieStart` event needs to be invoked in order for the component to function properly. As such it is vital that the entity has a `CombatStatsComponent` with the **base configurations with health that is > 0**. 
@@ -46,7 +46,7 @@ The `withinBounds` helper method prevents mobs from spawning out of map bounds. 
 ## Best Practices
 1. Ensure that the amount specified is greater than 0 for the `SplitMoblings` component to work.
 2. Recommended for the base entity that triggers _dieStart_ event to be a water slime. If this changes, change the `NPCFactory` method in this component class accordingly.
-3. At the current time of this documentation (29/09/2023), there are no checks for the scale parameters for the constructors. Ensure these are **valid ** scales (>0) and at appropriate amounts (< 3 recommended).
+3. At the current time of this documentation (29/09/2023), there are no checks for the scale parameters for the constructors. Ensure these are **valid** scales (>0) and at appropriate amounts (< 3 recommended).
 
 ## Testing
 Visual testing has concluded that the mobs do spawn moblings at specified amounts on death. JUnit has confirmed the locations of these moblings do match a circular fashion with correct amounts. The prevention of these spawns from map edge bounds were also tested through JUnit test cases.
