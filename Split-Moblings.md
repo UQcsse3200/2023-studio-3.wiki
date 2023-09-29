@@ -16,7 +16,7 @@ mob.addComponent(splitMoblingsComponent);
 
 ## Configuration
 This component allows flexible configuration of the spawned mobs, but not so much of the original entity itself.
-* `amount`: Specifies the amount of mobs to be spawned after the original entity is dead and disposed of. Must be >= 0.
+* `amount`: Specifies the amount of mobs to be spawned after the original entity is dead and disposed of. _Must be >= 0_.
 * `scale`: Scales the split moblings horizontal and vertical size based on this float value and the **current entity's size** ( _parent entity's size_x * scale_, _parent entity's size_y * scale_ ). If not provided, the scale is assumed to be 0.75f.
 * `scaleX` and `scaleY`: Similar to `scale` but allows more flexibility to the horizontal and vertical sizing of the moblings.
 
