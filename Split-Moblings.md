@@ -21,7 +21,7 @@ This component allows flexible configuration of the spawned mobs, but not so muc
 * `scaleX` and `scaleY`: Similar to `scale` but allows more flexibility to the horizontal and vertical sizing of the moblings.
 
 ## Requirements
-* This component actually duplicates the specified entity to the desired amount, copying all of the water slime's base stats (health and attack) with its respective tasks and components. Furthermore, the Entity should also be also able to die since the `dieStart` event needs to be invoked in order for the component to function properly. As such it is vital that the entity has a `CombatStatsComponent` with the **base configurations with health that is > 0**. 
+* This component actually duplicates the specified entity to the desired amount, copying all of the water slime's base stats (health and attack) with its respective tasks and components. Furthermore, the Entity should also be also able to die since the `dieStart` event needs to be invoked in order for the component to function properly. As such it is vital that the entity has a `CombatStatsComponent` with the **base configurations with health that is _> 0_**. 
 * This component should also have a self-disposing mechanism so that the specified entity may be disposed of when the additional mobs are spawned. One such way is to rely on the existing `MobWanderTask` that detects if the mob `isDead()`, and consequently sets the entity's deletion flag to **true**. However, this dispose on death funtionality is completely up to you.
 
 ## Functionality
