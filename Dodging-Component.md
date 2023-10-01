@@ -59,6 +59,7 @@ setVerticalAngleDirection(mobPos.y > 3.5 ? mobPos.y - 15 : mobPos.y + 15);
 ```
 
 > In the time of writing this documentation, vertical half map size is 3.5. **Please change this accordingly if the map / lane sizes changes.**
+
 As seen, the vertical target direction of the PhysicsMovementComponent is altered by 15 accordingly. **This is what makes the mobs go upward or downward.**
 
 Please note: This _dodging based on map location_ tend to make dodging mobs migrate to the middle of the map. Further extensions of this component could include a random direction identifier, encouraging sporadic dodging mechanisms instead of predictable patterns emerging.
