@@ -93,7 +93,7 @@ The default range detection is 0.25f and is deemed to be an appropriate value fo
 
 ## Testing
 Visually, the mob with the `MobDodgeTask` and `DodgingComponent` dodges the incoming projectile appropriately based on its respective position on the map.
-JUnit confirmed the existence of this component when added and the number of invocations for the event to be triggered based on the specified distance of raycast.
+JUnit confirmed the existence of this component when added and the number of invocations for the event to be triggered based on the specified distance of the two entities' locations.
 
   
 
