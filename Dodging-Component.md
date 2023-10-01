@@ -47,7 +47,7 @@ The `mobPos` is a Vector2 value retrieved from the **center position** of the mo
 ### Offset accomodation - _Triple raycast_
 The reason for raycasting based on the `upperYMaxRangePos` and the `lowerYMaxRangePos` is to accomodate for the collider sizes of the mob and projectile entity with respect to the raycast. If this is not accomplished, the raycast from the center position of the mob entity may not be able to detect the projectile entity, **even if the entity ends up colliding with the projectile due to collider sizes.** 
 
-> This Y_OFFSET_MOB_DETECTION for the triple raycasting is initialised to be 0.35f.
+> This `Y_OFFSET_MOB_DETECTION` for the triple raycasting is initialised to be 0.35f -> _Can be altered if desired_.
 
 The mob's vertical direction of dodge depends on its respective location on the map. If the mob is at the upper half quadrant, the mob will dodge downwards.
 ```java
