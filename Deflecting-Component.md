@@ -4,7 +4,7 @@ The `DeflectingComponent` is a component that may be added to any `Entity` type 
 > However, its implementation and configuration were flexibly created such that **any entity may implement this feature.** E.g. A wall entity deflecting mobs/mob balls.
 
 ## Usage
-To use the `DeflectingComponent`, simply initialize the component with the desired target and damaging layers, and maximum deflect amount. Finally, and add it to the specified game entity.
+To use the `DeflectingComponent`, simply initialize the component with the desired target and damaging layers, and maximum deflect amount. Finally, add it to the specified game entity.
 
 ```java
 Entity entity = NPCFactory.createMeleeBaseNPC();
