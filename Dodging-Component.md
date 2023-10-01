@@ -40,8 +40,23 @@ This proximity detection is constructed through creating a `Vector2` max range b
         || physics.raycast(mobPos, lowerYMaxRangePos, targetLayer, hit);
   }
 ```
+The `mobPos` is a Vector2 value retrieved from the **center position** of the mob entity.
+
+The reason for raycasting based on the `upperYMaxRangePos` and the `lowerYMaxRangePos` is to accomodate for the collider sizes of the mob and projectile entity with respect to the raycast. If this is not accomplished, the raycast from the center position of the mob entity may not be able to detect the projectile entity, **even if the entity ends up colliding with the projectile due to collider sizes.** 
+
+> This Y_OFFSET_MOB_DETECTION for the triple raycasting is initialised to be 0.35f.
+
+The mob's vertical direction of dodge depends on its respective location on the map. If the mob is at the upper half quadrant, the mob will dodge downwards.
+```java
+setVerticalAngleDirection(mobPos.y > 3.5 ? mobPos.y - 15 : mobPos.y + 15);
+```
+
+> In the time of writing this documentation, vertical half map size is 3.5. **Please change this accordingly if the map / lane sizes changes.**
+
+> Please note: This _dodging based on map location_ tend to make dodging mobs migrate to the middle of the map. Further extensions of this component could include a random direction identifier, encouraging sporadic dodging mechanisms instead of predictable patterns emerging.
 
 ## Best Practices
+Map boundaries
 
 ## Testing
 
