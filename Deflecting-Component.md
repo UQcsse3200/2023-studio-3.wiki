@@ -52,11 +52,23 @@ projectile.setFlagForDelete(false);
 ```
 A `resetHealth()` method will also be called upon event activation, that simply resets the health of the mob entity to full health to ensure that it doesn't die when it can still deflect.
 
-> Component will keep decrementing the deflect component every time a collision happens. When it reaches 0 or below, **the component will be disabled.**
+> Component will keep decrementing the `deflectLimitAmount` every time a collision happens. When it reaches 0 or below, **the component will be disabled.**
+> Projectile's deletion flag is set to false no matter its initial self-disposing configuration. This is to ensure the deflection occurs in each frame. However, the projectile may still be disposed of when it hits the damaging layer, with its `disposeOnHit` attribtue defined in the `TouchAttackComponent`.
 
 ## Best Practices
-Any other tasks will be disposed of. That means that if the projectile depends on tasks other than the `TrajectTask` for its full functionality, these will be ignored. However, the projectile's components will still be in full effect after the deflection. Thus, components like `SplitFireWorksComponent` and `RicochetComponent` will still apply here. But if these componets depend on certain configurations, conflicts may occur. Thus, further modifications to these components may be required. 
+* Any other tasks the projectile possessed (or target entity) will be disposed of. As a result, if the projectile's functionality depends on tasks other than the `TrajectTask`, it will be ignored.
+* However, the projectile's components will still be in full effect after the deletion. Thus, components like `SplitFireWorksComponent` and `RicochetComponent` will still apply. If these components depends on certain configurations that will affect its functionality, certain conflicts may arise. i.e. `RicochetComponent` only bounces off certain target layers like mob entities. Thus, further modifications to these components, or self, may be required.
 
 ## Testing
+The deflection of projectiles has been confirmed visually, with its the projectile damaging towers instead of mobs. 
+JUnit test cases has confirmed these things:
+1. Component's existence when added to entity.
+2. Projectile is not disposed of on collision despite its initial configuration of the `TouchAttackComponent`'s `disposeOnHit` being set to true. 
+3. `deflectProj` logic invoked upon `collisionStart` event.
+  * For one time.
+  * For multiple amount of times.
+4. Reverse image scale.
+5. Health remains the same when component is enabled.
+6. Reverse effects of all aforementioned logic when component is disabled. _i.e. deflectLimitAmount reaches 0._  
 
 
