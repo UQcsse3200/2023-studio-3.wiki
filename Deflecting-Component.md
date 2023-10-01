@@ -17,8 +17,7 @@ entity.addComponent(deflectComponent);
 As established, the component was originally made for mob entities deflecting projectiles. However, the design made it suitable for any entity to utilize this component with the right layers and configurations provided.
 * `targetLayer`: The incoming target layer to determine if said entity should be deflected. **All other layers will be ignored** for this component's functionality. i.e. if target layer is PhysicsLayer.PROJECTILE, only projectiles will be deflected.
 * `dmgLayer`: This reverts the damaging target layer of the deflected entity. i.e. If the value is PhysicsLayer.TOWER, the deflected projectile will now target towers instead of its original target.
-* `deflectLimitAmount`: This specifies the **maximum number of deflections** to occur before the indefinite disabling of this component.
-> Please note that there are no validation checks for this amount. Thus, if the _amount < 0_ is permitted but the component will simply be indefinitely disabled. 
+* `deflectLimitAmount`: This specifies the **maximum number of deflections** to occur before the indefinite disabling of this component. > Please note that there are no validation checks for this amount. Thus, if the _amount < 0_ is permitted but the component will simply be indefinitely disabled. 
 
 ## Requirements
 Please ensure these requirements are fulfilled for the `DeflectingComponent` so that its intended functionality may be in full effect.
@@ -64,9 +63,7 @@ The deflection of projectiles has been confirmed visually, with its the projecti
 JUnit test cases has confirmed these things:
 1. Component's existence when added to entity.
 2. Projectile is not disposed of on collision despite its initial configuration of the `TouchAttackComponent`'s `disposeOnHit` being set to true. 
-3. `deflectProj` logic invoked upon `collisionStart` event.
-  * For one time.
-  * For multiple amount of times.
+3. `deflectProj` logic invoked upon `collisionStart` event. * For one time. * For multiple amount of times.
 4. Reverse image scale.
 5. Health remains the same when component is enabled.
 6. Reverse effects of all aforementioned logic when component is disabled. _i.e. deflectLimitAmount reaches 0._  
