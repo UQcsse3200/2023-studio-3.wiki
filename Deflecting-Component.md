@@ -36,6 +36,9 @@ projectile.getComponent(AITaskComponent.class).disposeAll();
 
 // Obtain current direction of projectile
 Vector2 direction = projectile.getComponent(PhysicsMovementComponent.class).getTarget();
+
+projectile.getComponent(AITaskComponent.class)
+        .addTask(new TrajectTask(new Vector2(-direction.x, direction.y)));
 ```
 Component will also change the projectile's scale-x to negative for the a reverse visual image and alter the damaging layer of its `TouchAttackComponent` to the initialised configuration.
 ```java
@@ -44,7 +47,8 @@ projectile.getComponent(TouchAttackComponent.class)
         .setTargetLayer(dmgLayer);
 entity.getEvents().trigger("shootStart");
 
-// Make sure projectile is not deleted in the next frame. projectile.setFlagForDelete(false);
+// Make sure projectile is not deleted in the next frame. 
+projectile.setFlagForDelete(false);
 ```
 A `resetHealth()` method will also be called upon event activation, that simply resets the health of the mob entity to full health to ensure that it doesn't die when it can still deflect.
 
