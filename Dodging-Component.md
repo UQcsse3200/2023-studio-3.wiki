@@ -83,7 +83,7 @@ If this component was to be used outside of dodging mobs, please make another re
 
 ## Best Practices
 ### Map boundaries
-Please ensure map boundaries with appropriate collision layers are put in place for the respective mob entity. As such, the mob entity should not be able to go of map bounds due to its dodging mechanisms. _Does not particularly apply for the current mechanism but more so for the direction-randomiser extension.
+Please ensure map boundaries with appropriate collision layers are put in place for the respective mob entity. As such, the mob entity should not be able to go of map bounds due to its dodging mechanisms. _Does not particularly apply for the current mechanism but more so for the direction-randomiser extension._
 ### Speed
 If dodge speed is to be initialised normally, ensure it is an appropriate value - especially in coherence with the range detection variable. For instance, setting the dodge speed to be a very low value with a low detection could make the mob still collide with the projectile, ultimately rendering the component useless. 
 > **The speed should always be > 0f**.
