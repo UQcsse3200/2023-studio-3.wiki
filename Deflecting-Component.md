@@ -18,6 +18,7 @@ As established, the component was originally made for mob entities deflecting pr
 * `targetLayer`: The incoming target layer to determine if said entity should be deflected. **All other layers will be ignored** for this component's functionality. i.e. if target layer is PhysicsLayer.PROJECTILE, only projectiles will be deflected.
 * `dmgLayer`: This reverts the damaging target layer of the deflected entity. i.e. If the value is PhysicsLayer.TOWER, the deflected projectile will now target towers instead of its original target.
 * `deflectLimitAmount`: This specifies the **maximum number of deflections** to occur before the indefinite disabling of this component.
+> Please note that there are no validation checks for this amount. Thus, if the _amount < 0_ is permitted but the component will simply be indefinitely disabled. 
 
 ## Requirements
 Projectile needs to be moving at a specified direction with a definite x-value.
