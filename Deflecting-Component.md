@@ -61,7 +61,7 @@ A `resetHealth()` method will also be called upon event activation, that simply 
 
 ## Testing
 The deflection of projectiles has been confirmed visually, with its the projectile damaging towers instead of mobs. 
-JUnit test cases has confirmed these things:
+JUnit testing has confirmed these cases:
 1. Component's existence when added to entity.
 2. Projectile is not disposed of on collision despite its initial configuration of the `TouchAttackComponent`'s `disposeOnHit` being set to true. 
 3. `deflectProj` logic invoked upon `collisionStart` event. 
