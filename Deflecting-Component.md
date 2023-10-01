@@ -8,7 +8,8 @@ To use the `DeflectingComponent`, simply initialize the component with the desir
 ```java
 Entity entity = NPCFactory.createMeleeBaseNPC();
 int maxDeflectAmount = 10;
-DeflectingComponent deflectComponent = new DeflectingComponent(PhysicsLayer.PROJECTILE, PhysicsLayer.TOWER, maxDeflectAmount);
+DeflectingComponent deflectComponent = new DeflectingComponent(
+  PhysicsLayer.PROJECTILE, PhysicsLayer.TOWER, maxDeflectAmount);
 entity.addComponent(deflectComponent);
 ```
 
