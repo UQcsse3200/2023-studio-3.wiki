@@ -22,7 +22,7 @@ This component allows flexibility in configuration of the dodging mechanism, wit
 
 ## Requirements
 1. `MobDodgeTask` to be added to the AITaskComponent with a higher priority level than the other `MobWanderTask`.
-2. Although this component utilises the `MobDodgeTask`, the component should still have a `MobWanderTask` with a lower priority level. The direction of this task should have a constant horizontal velocity. 
+2. Although this component utilises the `MobDodgeTask`, the component should still have a `MobWanderTask` with a lower priority level. _The direction of this task should have an existing horizontal velocity that is > 0f._
 
 ## Functionality
 ### Logic
