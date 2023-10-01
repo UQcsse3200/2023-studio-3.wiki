@@ -1,3 +1,5 @@
+**Individual wiki pages have been created for each of the classes defined below, which go into more detail on how they should be used and the testing plan for each.**
+
 General mobs are a type of NPC entity which traverse across the grid, towards the towers and following set lanes. When they are in a certain range of the towers, they shoot projectiles to try and destroy the towers.
 
 # UML Diagram
