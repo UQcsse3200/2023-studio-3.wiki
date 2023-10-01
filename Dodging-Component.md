@@ -43,7 +43,7 @@ This proximity detection is constructed through creating a `Vector2` max range b
   }
 ```
 The `mobPos` is a Vector2 value retrieved from the **center position** of the mob entity.
-The `hit` variable is a `RaycastHit` variable. For more info, confer ([the docs] (https://uqcsse3200.github.io/2023-studio-3/com/csse3200/game/physics/raycast/RaycastHit.html)).
+The `hit` variable is a `RaycastHit` variable. For more info, confer [[the documentation|https://uqcsse3200.github.io/2023-studio-3/com/csse3200/game/physics/raycast/RaycastHit.html]].
 
 ### Offset accomodation - _Triple raycast_
 The reason for raycasting based on the `upperYMaxRangePos` and the `lowerYMaxRangePos` is to accomodate for the collider sizes of the mob and projectile entity with respect to the raycast. If this is not accomplished, the raycast from the center position of the mob entity may not be able to detect the projectile entity, **even if the entity ends up colliding with the projectile due to collider sizes.** 
