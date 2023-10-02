@@ -36,6 +36,7 @@ The background texture is determined by the selected game level, which is fetche
 ```java
 int selectedLevel = GameLevelData.getSelectedLevel();
 ```
+Read Also [Game Level Data](GameLevelData)
 
 This texture is then loaded during the `loadAsset()` function and used for rendering as:
 ```java
