@@ -6,6 +6,7 @@
 * [Gap Scanner Factory](Gap-Scanner-Factory)
 * [Mob Boss Factory](Mob-Boss-Factory)
 * [NPC Factory](NPC-Factory)
+* [Pause Menu Factory](Pause-Menu-Factory)
 
 # Components
 **All the newly added components for towers are mentioned below:**
