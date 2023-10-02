@@ -68,7 +68,7 @@ The `update()` and `changeState(DemonState state)` methods manage the Demon Boss
   
 ##### DEATH
 - **Description**: This state is activated when the Demon Boss's health drops to zero.
-- **Behavior**: Flags Demon Boss for deletion once the death animation is finished and spawns [Slimey Boy](https://github.com/UQcsse3200/2023-studio-3/wiki/Mob-Boss-Factory#slimey-boy).
+- **Behavior**: Flags Demon Boss for deletion once the death animation is finished and spawns [Slimey Boy](Mob-Boss-Factory#slimey-boy).
 
 ##### Constants and variables to be taken into consideration:
 ```java
