@@ -25,4 +25,5 @@ TowerType[] defaultTowers = {
 
 Each of the buttons in `UIElementsDisplay` has an associated listener. When a button is clicked, the towerType is toggled in `CurrencyService`. Any subsequent mouse clicks on unoccupied tiles in the map area will cause an attempt at instantiating the selected tower. If the tile is not occupied by a mob, tower or engineer, and if the scrap balance is sufficient, a new tower entity will be created and registered with the `EntityService`, resulting in the tower spawning at the selected location. The cost of the tower is then decremented from the balance, and the currency display is updated to suit.
 
+![build_menu](https://github.com/UQcsse3200/2023-studio-3/assets/111224176/7efed445-581e-4965-9bb1-38109cb71c58)
 
