@@ -14,7 +14,7 @@
 * [Effects Component and Collision Mechanics](Effects-Component-and-Collision-Mechanics)
 * [Human Animation Controller](HumanAnimationController)
 * [Mobs Animation Controller](Mobs-Animation-Controller)
-* [Popup Menu Component](Popup-Menu-Component)
+* [Popup Menu Input Component](Popup-Menu-Input-Component)
 * [Projectile Animation Controller](Projectile-Animation-Controller)
 * [Tower Animation Controller](Tower-Animation-Controller)
 * [Tower Upgrader Component](Tower-Upgrader-Component)
