@@ -60,7 +60,7 @@
 **UI (Team 2)**
 
 
-**Maps (Team 3)**
+**Maps (Team 2)**
 * [Grid Task](Grid-Task)
 * [TerrainFactory](TerrainFactory)
 * [Map Array Task](Map-Array-Task)
