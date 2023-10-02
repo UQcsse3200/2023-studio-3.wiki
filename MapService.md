@@ -35,6 +35,10 @@ In the above code, `renderer` refers to an instance created using `RenderFactory
 
    Here, `x` and `y` denote the coordinates you wish to inspect.
 
+## Test Plan
+
+MapService is tested according to [MapServiceTest](MapServiceTest)
+
 ## **Conclusion**
 
 The `MapService` class is an embodiment of design efficiency, offering a streamlined approach to interacting with the game's grid functionalities. Whether you're looking to fetch the grid's dimensions, inspect a particular cell, or even interface with the terrain, `MapService` is your go-to utility.
