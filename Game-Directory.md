@@ -67,7 +67,7 @@
 * [Background Image](Background-Image)
 
 **UI (Team 3)**
-* [UI](Exit Button-BG Music-Button Sound Effects)                                           
+* [UI](ExitButton-BGMusic-ButtonSoundEffects)                                           
 
 
 **Mobs (Team 4)**
