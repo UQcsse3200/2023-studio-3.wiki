@@ -52,6 +52,10 @@ private void fillInvisibleTiles(TiledMapTileLayer layer, GridPoint2 mapSize, Tex
 
 This function populates the tile layer with `TerrainTile` instances using the provided `terrain` texture region.
 
+## Test Plan 
+
+TerrainFactory has been tested according to [TerrainFactoryTest](TerrainFactoryTest)
+
 ## Conclusion
 
 The construction and rendering of game terrains are central to defining the game world's structure and visuals. This mechanism provides game developers the flexibility to devise multiple terrains, including invisible lanes or paths, to guide gameplay and entity movement. Integrating such systems can significantly improve gameplay mechanics and the player's overall experience.
