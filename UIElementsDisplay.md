@@ -10,14 +10,14 @@ In order to position the respective buttons, `buttonTable` is added to the top-r
 
 Further down, all the user selected towers are added to the tower select ui. A list containing default towers is created, which is used in the case no towers are selected by the user in the tower select screen. If the user selects towers of their choice in the tower select screen, the selected towers are stored in a list and used to create text buttons for each tower using the following code:
 
-```
+```java
 Array<TowerType> towers = new Array<>();
 for (TowerType tower : ServiceLocator.getTowerTypes()) {
     towers.add(tower);
 }
 ```
 Moreover, each tower button is created using names of towers retrieved from the list formed earlier by the following code. The same format code is run for all different towers in the `towers` list.
-```
+```java
 TextButton tower1 = new TextButton(towers.get(0).getTowerName(), skin);
 ```
 After each button is created, listeners are added for all buttons which trigger necessary events like currency deduction and spawning of the towers in the selected tile. 
