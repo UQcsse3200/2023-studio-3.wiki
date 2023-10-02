@@ -1,5 +1,5 @@
-# Adding a Universal Exit Button and Sound Effects (MainMenu.java):
-## Introduction:
+ **Adding a Universal Exit Button and Sound Effects (MainMenu.java):**
+**Introduction**
 
 In the realm of game development, user interfaces are a critical element in shaping the player's experience. The MainMenu.java file is pivotal in presenting the main menu to players upon launching the game. In an effort to enhance user interaction and overall gameplay immersion, embark on the journey of adding a universal exit button and sound effects for all buttons.
 
@@ -9,7 +9,7 @@ This guide outlines the steps to implement these enhancements within the MainMen
 
 
 
-## Adding Sound Effects:
+**Adding Sound Effects:**
 ```java
  import com.badlogic.gdx.audio.Sound;
 
@@ -68,7 +68,7 @@ stage.draw();
 ```
 These lines set the input processor to the stage, allowing it to handle button clicks.
 The act method is called to update the stage's actors, and the draw method is called to render the stage.
-## Resizing:
+** Resizing**
 
 
 ```java
@@ -78,7 +78,7 @@ public void resize(int width, int height) {
 ```
 
 This method is responsible for resizing the stage's viewport when the screen dimensions change to ensure proper scaling of UI elements.
-## Conclusion:
+ **Conclusion:**
 
 The MainMenu.java file plays a crucial role in shaping the player's experience, as it serves as the gateway to the game. The addition of a universal exit button and sound effects for all buttons significantly enhances the user interface and overall gameplay immersion.
 
