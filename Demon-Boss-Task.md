@@ -1,4 +1,3 @@
-## DemonBossTask Class
 ### Overview
 The `DemonBossTask` class is responsible for executing the AI logic for the Demon Boss entity within the game. This class handles the actions that the Demon Boss executes within the game. The class is designed to be added to an AiTaskComponent, which should be attached to a Demon Boss entity.
 
