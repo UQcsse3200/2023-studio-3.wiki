@@ -1,5 +1,5 @@
 ## Overview
-The `PatrickAnimationController` is a specialized game component designed to manage and trigger animations for the Patrick Boss entity. This class listens to a variety of events that correspond to different states of the Patrick Boss such as walking, attacking, and dying. The actual triggering of these events is managed by [Patrick Task](Patrick-Task)
+The `PatrickAnimationController` is a specialized game component designed to manage and trigger animations for the Patrick Boss entity. This class listens to a variety of events that correspond to different states of the Patrick Boss such as walking, attacking, and dying. The actual triggering of these events is managed by [Patrick Task](Patrick-Task).
 
 ## How To Use It
 To make use of the `PatrickAnimationController`, you must first attach this component to a Patrick Boss entity. Below is a Java code snippet demonstrating this process:
