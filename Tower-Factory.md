@@ -103,7 +103,7 @@ The stun tower, as its name suggests, fires a projectile that induces stun upon 
 ![Stun Tower](https://github.com/UQcsse3200/2023-studio-3/assets/90083703/0041e801-de91-4f66-8070-6d1a3488b590)
 
 ## Fireworks Tower
-The fireworks tower fires a projectile that splits on contact with its target. It was chosen that the projectile would split into 3 smaller projectiles upon contact. Further details regarding the functionality of the split fireworks projectile can be found on the [Projectile Factory](Projectile Factory) page.
+The fireworks tower fires a projectile that splits on contact with its target. It was chosen that the projectile would split into 3 smaller projectiles upon contact. Further details regarding the functionality of the split fireworks projectile can be found on the [Projectile Factory](https://github.com/UQcsse3200/2023-studio-3/wiki/Projectile-Factory) page.
 
 ## Pierce Tower
 
