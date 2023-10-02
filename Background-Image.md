@@ -16,16 +16,26 @@
         case 1:
             background = ServiceLocator.getResourceService().getAsset("images/ice_bg.png", Texture.class);
         ```
+
+      ![image](https://github.com/UQcsse3200/2023-studio-3/assets/114811082/d82bb410-259b-4594-9611-279a5e547ccd)
+
+
     - **Lava (Level 2)**:
         ```java
         case 2:
             background = ServiceLocator.getResourceService().getAsset("images/lava_bg.png", Texture.class);
         ```
+      
+      ![image](https://github.com/UQcsse3200/2023-studio-3/assets/114811082/7ef02561-f1d9-41d9-b327-54a8643ae522)
+
     - **Default (Other Levels)**:
         ```java
         default:
             background = ServiceLocator.getResourceService().getAsset("images/desert_bg.png", Texture.class);
         ```
+
+      ![image](https://github.com/UQcsse3200/2023-studio-3/assets/114811082/a3e28546-a012-4987-b8ed-f3d78f504384)
+
 
 3. **Return Background Texture**:
     ```java
