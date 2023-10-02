@@ -11,7 +11,6 @@ The game engine makes use of libgdx's Scene2D class to render UI elements such a
 
 # [ButtonFactory](ButtonFactory)
 
-# [Asset Loader](Asset Loader)
 # Usage
 
 Create a UI entity and add UI Components to it (entities can have multiple UI components as long as there's only one of each type):
