@@ -16,7 +16,7 @@ Entity boss = new Entity()
 
 ### Creating a Demon Boss `createDemonBoss()`
 
-This function will build upon the `createBaseBoss()` function and adds the specific AITaskComponent, `DemonBossTask`. Demon boss is able to shoot burn projectiles and do AOE damage.
+This function will build upon the `createBaseBoss()` function and adds the specific AITaskComponent, `DemonBossTask`. Demon boss is able to shoot burn projectiles and do AOE damage. Demon boss is also able to regenerate health once it hits half health.
 
 ```java
 AITaskComponent aiTaskComponent = new AITaskComponent()
@@ -38,7 +38,7 @@ Image for Demon:
 
 ### Creating a Patrick Boss `createPatrickBoss()`
 
-This function will build upon the `createBaseBoss()` function and adds the specific AITaskComponent, `PatrickBossTask`. Patrick is able to teleport to the closest entity and do damage as well as shoot projectiles and melee attack. 
+This function will build upon the `createBaseBoss()` function and adds the specific AITaskComponent, `PatrickBossTask`. Patrick is able to teleport to the closest entity and do damage as well as shoot projectiles and melee attack. Once Patrick hits half health, it will shoot 5 projectiles of random effect.
 
 ```java
 AITaskComponent aiTaskComponent = new AITaskComponent()
