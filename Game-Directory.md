@@ -64,11 +64,7 @@
 * [MapService](MapService)
 * [TerrainFactory](TerrainFactory)
 * [Tile Highlighting](Tile-Highlighting)
-* [Background Image](Background-Image)
-
-**UI (Team 3)**
-* [UI Exit Button](UI-Exit-Button)
-* [Button Sound Effects](Button-Sound-Effects)                                           
+* [Background Image](Background-Image)                                           
 
 
 **Mobs (Team 4)**
