@@ -66,6 +66,11 @@
 * [Tile Highlighting](Tile-Highlighting)
 * [Background Image](Background-Image)
 
+**UI (Team 3)**
+* [UI](UI)
+* [Animations]( Animations)
+* [Settings](Settings)
+
 
 **Mobs (Team 4)**
 * [Mob Wander Task](MobWanderTask)
