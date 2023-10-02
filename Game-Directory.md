@@ -66,6 +66,8 @@
 * [Tile Highlighting](Tile-Highlighting)
 * [Background Image](Background-Image)                                           
 
+**External-UI (Team 3)**
+* [Spritesheet for Main Menu]
 
 **Mobs (Team 4)**
 * [Mob Wander Task](MobWanderTask)
