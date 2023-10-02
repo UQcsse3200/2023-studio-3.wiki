@@ -1,4 +1,5 @@
  **Adding a Universal Exit Button and Sound Effects (MainMenu.java):**
+
 **Introduction**
 
 In the realm of game development, user interfaces are a critical element in shaping the player's experience. The MainMenu.java file is pivotal in presenting the main menu to players upon launching the game. In an effort to enhance user interaction and overall gameplay immersion, embark on the journey of adding a universal exit button and sound effects for all buttons.
