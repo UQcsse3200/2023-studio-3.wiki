@@ -10,6 +10,7 @@ To use `IceBabyTask`:
 
 Example:
 ```java
+Entity iceBaby = createBaseBoss();
 AITaskComponent aiTaskComponent = new AITaskComponent()
                 .addTask(new IceBabyTask());
 iceBaby
