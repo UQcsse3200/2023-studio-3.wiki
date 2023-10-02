@@ -57,4 +57,4 @@ This sprite sheet is used to create the animation for the "MM_Planet3" celestial
 
 These sprite sheets are essential for creating the visual elements and animations in the main menu of the game.
 
-For more details on how these sprite sheets are loaded and used in the code, please refer to the source code of the MainMenuScreen class.
+To ensure the proper display of the added sprites, manual testing was performed since general mocking was not feasible. This testing involved repeatedly changing the screen resolution from the settings menu and minimizing and maximizing the screen. The objective was to confirm whether the sprites remained consistent with the background image.
