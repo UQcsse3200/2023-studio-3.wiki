@@ -9,7 +9,7 @@
 * [Pause Menu Factory](Pause-Menu-Factory)
 
 # Components
-**All the newly added components for towers are mentioned below:**
+**All the newly added components for entities are mentioned below:**
 * [Cost Component](Cost-Component)
 * [Effects Component and Collision Mechanics](Effects-Component-and-Collision-Mechanics)
 * [Human Animation Controller](HumanAnimationController)
