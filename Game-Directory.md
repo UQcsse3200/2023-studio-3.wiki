@@ -11,7 +11,7 @@
 * [Cost Component](Cost-Component)
 * [Effects Component and Collision Mechanics](Effects-Component-and-Collision-Mechanics)
 * [Human Animation Controller](HumanAnimationController)
-* [Mob Boss Animation Controller](Mob-Boss-Animation-Controller)
+* [Mobs Animation Controller](Mobs-Animation-Controller)
 * [Popup Menu Component](Popup-Menu-Component)
 * [Projectile Animation Controller](Projectile-Animation-Controller)
 * [Tower Animation Controller](Tower-Animation-Controller)
