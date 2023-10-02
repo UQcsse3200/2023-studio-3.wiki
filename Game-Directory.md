@@ -69,6 +69,7 @@
 
 **External-UI (Team 3)**
 * [MainMenuScreen](MainMenuScreen)
+* [SettingsScreen](SettingsScreen)
 
 **Mobs (Team 4)**
 * [Mob Wander Task](MobWanderTask)
