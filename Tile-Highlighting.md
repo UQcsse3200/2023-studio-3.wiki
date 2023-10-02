@@ -59,5 +59,9 @@ The above `draw()` method sets the view of the `tiledMapRenderer` based on the c
 
 ---
 
+### Test Plan:
+
+The Tile Highlighting feature has been tested according to [Tile Highlighting Test](Tile-Highlighting-Test)
+
 **Note**: For anyone updating or working with this function, make sure you have the required dependencies and assets like "images/highlight_tile.png" available.
 
