@@ -2,6 +2,36 @@ The **MainMenuScreen** class in the game is responsible for rendering the main m
 
 ***
 
+# Background Image
+The main menu screen features a background image that sets the ambiance for the game's main menu. The background image, named "**main_menu_bg.png**" plays a vital role in immersing players in the game's universe.
+
+![](https://github.com/UQcsse3200/2023-studio-3/blob/1c5d278489bfc7cefb11c89eaf5e4b107c6a102b/source/core/assets/images/background/main_menu/main_menu_bg.png)
+
+```java
+public MainMenuScreen(GdxGame game) {
+  this.game = game;
+
+  // Initialize and load assets including sprite sheets
+  loadAssets(); // Loads sprite sheets and the main menu background image
+  createUI();
+}
+
+// ... (Previous code)
+
+// Load the main menu background image
+backgroundTexture = new Texture("images/background/main_menu/main_menu_bg.png");
+
+// ... (Previous code)
+
+// Render the background image
+batch.begin();
+batch.draw(backgroundTexture, 0, 0, screenWidth, screenHeight);
+batch.end();
+
+// ... (Previous code)
+```
+ ***
+
 # Sprite Sheets
 
 ## MM_Star1 Sprite Sheet
