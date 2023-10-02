@@ -67,7 +67,7 @@
 * [Background Image](Background-Image)                                           
 
 **External-UI (Team 3)**
-* [MainMenuScreen Sprite Sheets](MainMenuScreen-Sprite-Sheets)
+* [MainMenuScreen](MainMenuScreen)
 
 **Mobs (Team 4)**
 * [Mob Wander Task](MobWanderTask)
