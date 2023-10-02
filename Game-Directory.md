@@ -41,6 +41,7 @@
 **Mobs Enhancement (Team 1)**
 * [DemonBossTask](Demon-Boss-Task)
 * [PatrickTask](Patrick-Task)
+* [PatrickTeleportTask](Patrick-Teleport-Task)
 * [IceBabyTask](Ice-Baby-Task)
 
 **Towers (Team 2)**
