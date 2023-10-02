@@ -32,7 +32,7 @@ private static final String[] forestTextureAtlases = {
 };
 ```
 
-This code in ForestGameArea.java specifies the texture atlases used for the Bomb Ship and stun effect assets.
+This code in `ForestGameArea.java` specifies the texture atlases used for the Bomb Ship and stun effect assets.
 
 ## `Bombship.json:`
 
@@ -45,4 +45,4 @@ This code in ForestGameArea.java specifies the texture atlases used for the Bomb
 }
 ```
 
-The Bombship.json file defines attributes for the Bomb Ship, including health and base attack values.
+The `Bombship.json` file defines attributes for the Bomb Ship, including health and base attack values.
