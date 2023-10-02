@@ -1,14 +1,14 @@
-### Introduction
+# Introduction
 The Bomb Ship is a formidable in-game unit designed to add excitement and strategic depth to the game, offering players an unpredictable challenge. It targets and attacks enemy mobs within the game, requiring players to strategize and adapt to its presence.
 
-### Visual Design
+# Visual Design
 Image for the bomb ship: 
 
 ![bombship](https://github.com/UQcsse3200/2023-studio-3/assets/81094010/d1218122-ed10-427a-8215-901f57b00f24)
 
 Stun effect: ![stun_effect](https://github.com/UQcsse3200/2023-studio-3/assets/81094010/45fb708f-7674-4bba-a28e-488019566591)
 
-### Functionality
+# Functionality
 The Bomb Ship's functionality encompasses several vital aspects:
 1. Combat Task
 * The Combat Task coordinates the Bomb Ship's engagement with enemy mobs.
@@ -20,7 +20,7 @@ The Bomb Ship's functionality encompasses several vital aspects:
 * At times, the Bomb Ship may need to wait for specific in-game conditions or events.
 * The Wait Task is responsible for these idle periods, pausing the Bomb Ship's actions until a specified duration has passed.
 
-### Relevant Code Snippets
+# Relevant Code Snippets
 Here are code snippets related to the Bomb Ship feature:
 
 ## `ForestGameArea.java:`
