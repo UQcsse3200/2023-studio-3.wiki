@@ -58,7 +58,7 @@
 * [Scanner Task](Scanner-Task)
 
 **UI (Team 2)**
-
+* [UIElementsDisplay](UIElementsDisplay)
 
 **Maps (Team 2)**
 * [MapService](MapService)
