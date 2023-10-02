@@ -38,7 +38,7 @@ Image for Demon:
 
 ### Creating a Patrick Boss `createPatrickBoss()`
 
-This function will build upon the `createBaseBoss()` function and adds the specific AITaskComponent, `PatrickBossTask`. Patrick is able to teleport anywhere on the map.
+This function will build upon the `createBaseBoss()` function and adds the specific AITaskComponent, `PatrickBossTask`. Patrick is able to teleport to the closest entity and do damage as well as shoot projectiles and melee attack. 
 
 ```java
 AITaskComponent aiTaskComponent = new AITaskComponent()
