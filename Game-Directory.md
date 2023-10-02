@@ -57,6 +57,8 @@
 * [Human Wait Task](Human-Wait-Task)
 * [Scanner Task](Scanner-Task)
 
+**UI (Team 2)**
+
 
 **Maps (Team 3)**
 * [Grid Task](Grid-Task)
