@@ -26,7 +26,7 @@ The Bomb Ship's functionality encompasses several vital aspects:
 # Relevant Code Snippets
 Here are code snippets related to the Bomb Ship feature:
 
-## `ForestGameArea.java:`
+### `ForestGameArea.java:`
 
 ```java
 private static final String[] forestTextureAtlases = {
@@ -37,7 +37,7 @@ private static final String[] forestTextureAtlases = {
 
 This code in `ForestGameArea.java` specifies the texture atlases used for the Bomb Ship and stun effect assets.
 
-## `Bombship.json:`
+### `Bombship.json:`
 
 ```java
 {
