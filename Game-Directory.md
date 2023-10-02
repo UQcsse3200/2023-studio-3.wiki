@@ -63,7 +63,7 @@
 **Maps (Team 2)**
 * [MapService](MapService)
 * [TerrainFactory](TerrainFactory)
-* [Map Array Task](Map-Array-Task)
+* [Tile Highlighting](Tile-Highlighting)
 * [New Levels Task](New-Levels-Task)
 * [New background added](New-background-added)
 
