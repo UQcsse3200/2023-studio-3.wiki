@@ -80,5 +80,4 @@ Additionally, it also adds `CombatStatsComponent()` to ensure the Ice Baby has h
 
 Image for Ice Baby: 
 
-![intro_or_revive](https://github.com/UQcsse3200/2023-studio-3/assets/140469892/45240a1d-7fe3-4748-9133-ed7d18c674b9)
-
+![idle](https://github.com/UQcsse3200/2023-studio-3/assets/140469892/6dcee12c-973a-449f-9220-fae216b707b5)
