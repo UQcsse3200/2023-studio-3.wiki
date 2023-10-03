@@ -27,3 +27,8 @@ Each of the buttons in `UIElementsDisplay` has an associated listener. When a bu
 
 ![build_menu](https://github.com/UQcsse3200/2023-studio-3/assets/111224176/7efed445-581e-4965-9bb1-38109cb71c58)
 
+
+## UML Diagram
+The following UML diagram represents class structure of the BuildInputComponent
+
+![Screenshot 2023-10-03 122254](https://github.com/UQcsse3200/2023-studio-3/assets/90083703/4e9c9f01-2870-4fd2-960f-a5ad3f549707)
