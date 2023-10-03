@@ -1,5 +1,6 @@
 # Introduction
 The turret selection screen allows the user to pick 5 turrets from a list of all turrets. (The 5 turret maximum is highly subject to change)
+
 ![turret-select-png](https://github.com/UQcsse3200/2023-studio-3/assets/105903852/3133cad0-fedf-491d-a7b9-5eb1b551b063)
 
 
@@ -74,18 +75,18 @@ A `createButton()` function was made to make all of the buttons on the screen, i
 
     }
 ```
-This the main code that handles looping through the enumerate and adding the description, image and tower name.
-
+This handles the creation of buttons, button clicking, changing image when clicked, and updating the description label and description text on hover.
 
 ## Test Plan
 Due to the state of UI, it cannot be directly JUNIT/mockito tested. Here is a test plan for the screen:
 - [x] Background appears.
-- [x] All turrets appear (that are added in enumumerate).
-- [x] Image, description and turret name correctly display.
+- [x] Image and price display for each turret.
 - [x] Clicking a turret correctly adds it to the list of turrets picked.
 - [x] Clicking a turret in the list of turrets picked correctly removes turret from list.
 - [x] Clicking a turret in the list when it exceeds the maximum correctly displays message.
+- [x] Hovering over a turret button displays it's correct tower name
+- [x] Hovering over a turret button displays it's correct description text
 - [x] Clicking a turret in the list when it exceeds the maximum correctly stops turrets from being added to the list.
 - [x] Clicking continue takes you to the main game screen
 
-The test was manually conducted 3 times, all tests passed (for a single resolution) but a resolution bug was found (See issue #149)
+The test was manually conducted 3 times, all tests passed.
