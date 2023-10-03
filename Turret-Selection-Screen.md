@@ -16,7 +16,7 @@ The story screen uses a basic screen model that includes:
 A `createButton()` function was made to make all of the buttons on the screen, including the description label and description text box.
 
 ```java
-        private TextButton createButton(String defaultImageFilePath, String alternateImageFilePath, String cost,
+   private TextButton createButton(String defaultImageFilePath, String alternateImageFilePath, String cost,
                                     String towerName, String turretDesc) {
         Drawable defaultDrawable = new TextureRegionDrawable(new TextureRegion(new Texture(defaultImageFilePath)));
         Drawable alternateDrawable = new TextureRegionDrawable(new TextureRegion(new Texture(alternateImageFilePath)));
@@ -71,8 +71,6 @@ A `createButton()` function was made to make all of the buttons on the screen, i
         tb.setDisabled(true);
 
         return tb;
-    }        
-
     }
 ```
 This handles the creation of buttons, button clicking, changing image when clicked, and updating the description label and description text on hover.
