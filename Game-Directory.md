@@ -59,9 +59,6 @@
 * [Human Wait Task](Human-Wait-Task)
 * [Scanner Task](Scanner-Task)
 
-**UI (Team 2)**
-* [UIElementsDisplay](UIElementsDisplay)
-
 **Maps (Team 2)**
 * [MapService](MapService)
 * [TerrainFactory](TerrainFactory)
@@ -84,4 +81,5 @@
 # In-Game Elements
 
 * [Tower Build Menu](Tower-Build-Menu)
+* [UIElementsDisplay](UIElementsDisplay)
 
