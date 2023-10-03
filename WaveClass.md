@@ -1,4 +1,5 @@
 # Introduction
+The `WaveClass` is used to handle individual waves during a level. It checks what entities are contained in a wave and counts how many mobs there are.
 
 ## UML Diagram
 ![Waves UML](https://github.com/UQcsse3200/2023-studio-3/assets/128758122/dc7c939d-4c4d-4a8b-a785-b99be0514a28)
