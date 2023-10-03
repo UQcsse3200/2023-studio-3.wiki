@@ -14,3 +14,5 @@ There a some engineer related classes, namely:
 - [HumanWaitTask](https://github.com/UQcsse3200/2023-studio-3/wiki/Human-Wait-Task) - Task dealing with engineers during an idle event.
 - [HumanMovementTask](https://github.com/UQcsse3200/2023-studio-3/wiki/Human-Wait-Task) - Task dealing with movement of engineers.
 - [HumanAnimationController](https://github.com/UQcsse3200/2023-studio-3/wiki/HumanAnimationController) - Controller dealing with animations and movement.
+
+## UML
