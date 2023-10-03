@@ -36,3 +36,6 @@ This method takes an `int` representing the number of seconds to delay spawning 
 
 ## getSpawnDelay()
 This method returns an `int` representing the spawn delay, in seconds, between each level where the mobs spawn. It was decided to have this as a service member as it may be useful to have accessible for UI elements or settings etc. May be depreciated in future if better implemented elsewhere.
+
+# Testing Plan
+
