@@ -75,6 +75,21 @@ A `createButton()` function was made to make all of the buttons on the screen, i
 ```
 This handles the creation of buttons, button clicking, changing image when clicked, and updating the description label and description text on hover.
 
+The `updateDescriptionLabel()` function sets the description label to display the current turret name which is stored under `turretDescripion`
+
+```java
+private void updateDescriptionLabel() {
+        descriptionLabel.setText("Description: " + turretDescription);
+    }
+```
+
+The `updateDescriptionText()` function sets the description text to display the current turret description which is stored under `turretDescripionText`
+```java
+private void updateDescriptionText() {
+        descText.setText(turretDescriptionText);
+    }
+```
+
 ## Test Plan
 Due to the state of UI, it cannot be directly JUNIT/mockito tested. Here is a test plan for the screen:
 - [x] Background appears.
