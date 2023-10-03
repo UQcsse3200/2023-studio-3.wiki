@@ -59,7 +59,7 @@ fireWorm
             .addComponent(new FireWormAnimationController());
 ```
 
-Image for Fireworm:
+Animations for Fireworm:
 ![Attack](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/0bd9728b-8f8c-492d-a4b4-e9946be52f52)
 ![Walk](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/1ab2f041-bdc5-49b4-8b32-787a20082297)
 ![Death](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/f6cf9c5d-6aa6-4138-b46b-901d75176039)
@@ -89,7 +89,7 @@ public static Entity createDodgingDragonKnight() {
     return fireWorm;
   }
 ```
-Image for DragonKnight:
+Animations for DragonKnight:
 ![dragon_knight_run](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/a0b138c6-dd9a-43f4-bb59-b49d5b0f5510)
 ![dragon_knight_attack_1](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/89062d2e-53d3-42a5-b05d-fc57d3d12bcd)
 ![dragon_knight_death](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/887d38eb-0133-4992-9425-bc08d876e2a3)
@@ -118,7 +118,7 @@ public static Entity createSplittingWaterSlime() {
   }
 ```
 
-Image for Water Slime:
+Animations for Water Slime:
 ![slime-move-0](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/4fbc7f4b-db81-4d63-b322-8e97788c5ed6)
 ![slime-move-1](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/b32cfe65-97c5-4f55-9ba9-98850bca79ac)
 ![slime-move-2](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/181a923b-5976-4a6a-9b3f-209428d7cbc0)
@@ -142,7 +142,7 @@ WaterQueen
             .addComponent(new WaterQueenAnimationController());
 ```
 
-Image for Water Queen:
+Animations for Water Queen:
 
 ![03_surf](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/dcc5259d-e1db-4bce-8ee0-620b6802ece9)
 ![08_2_atk](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/7c14e7e4-1de2-4de1-b991-9dd8e71fc554)
@@ -164,7 +164,7 @@ skeleton
             .addComponent(new SkeletonAnimationController());
 ```
 
-Image for Skeletons:
+Animations for Skeletons:
 
 ![Skeleton enemy](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/0ef87aca-4044-41f6-bf33-4ad9362458ee)
 
@@ -192,7 +192,7 @@ public static Entity createDeflectWizard() {
   }
 ```
 
-Image for Wizard:
+Animations for Wizard:
 ![Attack2](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/ce8a8e77-57b3-4aed-9c1a-cbfcabd9e2f1)
 ![Run](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/428cccdc-eabc-4567-afe7-fab45c889c58)
 ![Death](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/dc4a7a6c-503d-4eb4-9a13-5bb05e2b7222)
