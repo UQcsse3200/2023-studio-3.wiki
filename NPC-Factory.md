@@ -143,6 +143,7 @@ WaterQueen
 ```
 
 Image for Water Queen:
+
 ![03_surf](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/dcc5259d-e1db-4bce-8ee0-620b6802ece9)
 ![08_2_atk](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/7c14e7e4-1de2-4de1-b991-9dd8e71fc554)
 ![14_death](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/042f98d1-1cdd-4042-bc66-54b9f5f446ce)
@@ -164,6 +165,8 @@ skeleton
 ```
 
 Image for Skeletons:
+
+![Skeleton enemy](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/0ef87aca-4044-41f6-bf33-4ad9362458ee)
 
 ## Creating Wizard `createWizard()`
 This function will build upon the `createRangedBaseNPC()` function and adds the specific animation and projectiles. Wizards are able to deflect projectiles using `createDeflectingWizard`.
@@ -190,3 +193,6 @@ public static Entity createDeflectWizard() {
 ```
 
 Image for Wizard:
+![Attack2](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/ce8a8e77-57b3-4aed-9c1a-cbfcabd9e2f1)
+![Run](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/428cccdc-eabc-4567-afe7-fab45c889c58)
+![Death](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/dc4a7a6c-503d-4eb4-9a13-5bb05e2b7222)
