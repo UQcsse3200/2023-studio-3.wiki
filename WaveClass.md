@@ -15,6 +15,6 @@ This method converts a HashMap of mobs with their quantities to a list which can
 This method returns the size of an individual wave. In other words, this is the total number of mobs which are spawned in that wave.
 
 ### getMobs()
-This methods returns the internal list storing the mobs and their order for the wave.
+This method returns the internal list storing the mobs and their order for the wave.
 
 # Testing Plan
