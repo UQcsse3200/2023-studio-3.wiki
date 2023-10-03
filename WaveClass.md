@@ -17,5 +17,3 @@ This method returns the size of an individual wave. In other words, this is the 
 
 ### getMobs()
 This method returns the internal list storing the mobs and their order for the wave.
-
-# Testing Plan
