@@ -2,7 +2,7 @@
 
 The mob boss entity is created to ensure that each level has its corresponding final boss. This is to create a diversity between levels and planets to make the game more enjoyable. 
 
-![Class Diagram0](https://github.com/UQcsse3200/2023-studio-3/assets/88090962/7aa9ae70-df13-432b-933e-adf56e7c8612)
+![MobBoss](https://github.com/UQcsse3200/2023-studio-3/assets/88090962/e00d6796-a606-46c7-91f5-b664fb053c05)
 
 ### Base Mob Boss function `createBaseBoss()`
 
