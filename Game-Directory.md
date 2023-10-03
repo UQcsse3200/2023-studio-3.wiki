@@ -42,6 +42,7 @@
 **Mobs Enhancement (Team 1)**
 * [DemonBossTask](Demon-Boss-Task)
 * [SlimeyBoyTask](Slimey-Boy)
+* [DemonDeathTask](Demon-Death-Task)
 * [PatrickTask](Patrick-Task)
 * [PatrickTeleportTask](Patrick-Teleport-Task)
 * [IceBabyTask](Ice-Baby-Task)
