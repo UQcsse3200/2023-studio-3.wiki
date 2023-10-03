@@ -1,7 +1,7 @@
 # Introduction
 
 ## UML Diagram
-![Waves UML](https://github.com/UQcsse3200/2023-studio-3/assets/128758122/5ba78221-19df-4de2-8bf4-0a6e6c4ab279)
+![Waves UML](https://github.com/UQcsse3200/2023-studio-3/assets/128758122/dc7c939d-4c4d-4a8b-a785-b99be0514a28)
 
 ## Methods
 
