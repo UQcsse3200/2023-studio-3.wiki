@@ -20,13 +20,13 @@ This method sets a `boolean` value, `levelCompleted` to be true. This is called 
 Returns true if the level has been completed, or false if there are still mobs or waves remaining.
 
 ## getWaveCount()
-Returns the current wave number.
+Returns an `int` representing the current wave number.
 
 ## setWaveCount()
-Used to set the current wave number in the service so that it can be accessed from elsewhere in elements such as UI.
+This method takes an `int` and is used to set the current wave number in the service so that it can be accessed from elsewhere in elements such as UI.
 
 ## getNextWaveTime()
 This method returns a `long` timestamp of when the next mobs will spawn for the player. This will return a new value at the start of each wave and remain the same throughout the wave.
 
 ## setNextWaveTime()
-This method takes a `long` and sets the timestamp for when the next wave will be. 
+This method takes a `long` and sets the timestamp for when the next wave will be.
