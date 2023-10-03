@@ -31,3 +31,7 @@ The test plan for the input component is as follows:
 - [x] When an engineer is clicked, the outline and engineer menu shows up
 - [x] After an engineer is selected and the Move button is clicked, and a place on the screen is clicked, the engineer moves to that spot
 - [x] After an engineer is selected pressing 'p' makes the engineer shoot
+
+# UML
+See [Here](https://github.com/UQcsse3200/2023-studio-3/wiki/Engineers#uml)
+> Input Component covered in Engineers UML
