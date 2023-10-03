@@ -1,6 +1,6 @@
 ## Introduction
 
-The NPC Factory is responsible for creating the different mobs on the different planets. This includes the Fireworm, DragonKnight, Skeleton, Wizard, Water slime and Water Queen. 
+The NPC Factory is responsible for creating the different mobs on the different planets. This includes the Fireworm, DragonKnight, Skeleton, Wizard, Water slime and Water Queen.  
 
 ## Base melee mob function `createMeleeBaseNPC()`
 
@@ -60,9 +60,13 @@ fireWorm
 ```
 
 Image for Fireworm:
+![Attack](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/0bd9728b-8f8c-492d-a4b4-e9946be52f52)
+![Walk](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/1ab2f041-bdc5-49b4-8b32-787a20082297)
+![Death](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/f6cf9c5d-6aa6-4138-b46b-901d75176039)
 
 ## Creating DragonKnight `createDragonKnight()`
 This function will build upon the `createMeleeBaseNPC()` function and adds the specific animation and projectiles. DragonKnight is able to dodge projectiles using `createDodgingDragonKnight()`.
+
 
 ```java
 Entity dragonKnight = createMeleeBaseNPC();
@@ -86,6 +90,9 @@ public static Entity createDodgingDragonKnight() {
   }
 ```
 Image for DragonKnight:
+![dragon_knight_run](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/a0b138c6-dd9a-43f4-bb59-b49d5b0f5510)
+![dragon_knight_attack_1](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/89062d2e-53d3-42a5-b05d-fc57d3d12bcd)
+![dragon_knight_death](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/887d38eb-0133-4992-9425-bc08d876e2a3)
 
 ## Creating WaterSlime `createBaseWaterSlime()`
 This function will build upon the `createMeleeBaseNPC()` function and adds the specific animation and projectiles. Water slimes are able to split once dead using `createSplittingWaterSlimes()`.
@@ -112,7 +119,13 @@ public static Entity createSplittingWaterSlime() {
 ```
 
 Image for Water Slime:
-
+![slime-move-0](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/4fbc7f4b-db81-4d63-b322-8e97788c5ed6)
+![slime-move-1](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/b32cfe65-97c5-4f55-9ba9-98850bca79ac)
+![slime-move-2](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/181a923b-5976-4a6a-9b3f-209428d7cbc0)
+![slime-move-3](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/44daa01a-31d2-40ff-8529-6f5bc9c4dd41)
+![slime-die-0](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/baf49bb1-1730-4467-a559-a51a9d34d05d)
+![slime-die-1](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/e83573fb-cfee-408a-95d3-068a63a09446)
+![slime-die-2](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/ee7120c1-62c8-405a-a041-7f4531532a56)
 
 ## Creating WaterQueen `createWaterQueen()`
 This function will build upon the `createRangedBaseNPC()` function and adds the specific animation and projectiles. Water Queens are able to shoot towards the towers.
@@ -130,6 +143,9 @@ WaterQueen
 ```
 
 Image for Water Queen:
+![03_surf](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/dcc5259d-e1db-4bce-8ee0-620b6802ece9)
+![08_2_atk](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/7c14e7e4-1de2-4de1-b991-9dd8e71fc554)
+![14_death](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/042f98d1-1cdd-4042-bc66-54b9f5f446ce)
 
 ## Creating Skeleton `createSkeleton()`
 This function will build upon the `createMeleeBaseNPC()` function and adds the specific animation and projectiles. Skeletons are able to do close range attack damage.
