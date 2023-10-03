@@ -16,3 +16,4 @@ There a some engineer related classes, namely:
 - [HumanAnimationController](https://github.com/UQcsse3200/2023-studio-3/wiki/HumanAnimationController) - Controller dealing with animations and movement.
 
 ## UML
+![image](https://github.com/UQcsse3200/2023-studio-3/assets/104761532/92a52a73-c3e8-4658-8a96-7fd5a248e2cb)
