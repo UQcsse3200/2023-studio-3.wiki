@@ -90,6 +90,7 @@ public static Entity createDodgingDragonKnight() {
   }
 ```
 Animations for DragonKnight:
+
 ![dragon_knight_run](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/a0b138c6-dd9a-43f4-bb59-b49d5b0f5510)
 ![dragon_knight_attack_1](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/89062d2e-53d3-42a5-b05d-fc57d3d12bcd)
 ![dragon_knight_death](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/887d38eb-0133-4992-9425-bc08d876e2a3)
