@@ -56,9 +56,11 @@ When an upgrade is clicked, an indicator appears for the cost and if you have en
 Before Upgrade:  
 ![image](https://github.com/UQcsse3200/2023-studio-3/assets/104761532/becb1b3d-c6d5-4012-afbe-8c2938d19a30)
 > The image depicts the mouse hovering the upgrade scrap button
+
 After Upgrade:  
 ![image](https://github.com/UQcsse3200/2023-studio-3/assets/104761532/9b18f0f7-7a83-4bdb-b1cb-5c6f8c1bd816)
 > 30s has decreased to 25s
+
 ## UML
 
 
