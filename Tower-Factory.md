@@ -43,16 +43,18 @@ Finally, the `AITaskComponent()`, `AnimationRenderComponent()` `CombatStatsCompo
 For more information about how components work you can refer to the [Components](Components) page.
 
 ## Creating a wall `createWallTower`
-The **Wall** tower is initialized using `createWallTower` function using the same base entity created using `createBaseTower`. Since the only functionality of wall tower is to obstruct the path of enemies, it does not require an `AnimationComponent` or an `AITaskComponent`. The only components added are mention in the code snippet below. These components follow the same functionality path as in `createWeaponTower`.
+The **Wall** tower is initialized using `createWallTower` function using the same base entity created using `createBaseTower`. Since the only functionality of wall tower is to obstruct the path of enemies, it does require a aitaskcomponent to constantly update to get the status of death and instead of using a image it uses the idle state in the atlas which is just a loop of one instance to appear as picture but as health reaches 0 it will update to death state and run its death animation and is flagged for delete. These components follow the same functionality path as in `createWeaponTower` or any other tower in the towerfactory.
 ```java
 wall
         .addComponent(new CombatStatsComponent(config.health, config.baseAttack))
         .addComponent(new CostComponent(config.cost))
-        .addComponent(new TextureRenderComponent("images/wall.png"));
+        .addcomponent(animator)
+        .addcomponent(aiTaskComponent)
+        .addComponent(new WallTowerAnimationController());
 ```
 The png image used for walls:
 
-![wallTower](https://github.com/UQcsse3200/2023-studio-3/assets/90083703/0b46f3f2-93a3-4119-83c3-a8c0ef3f5ed2)
+![wallTower](https://github.com/UQcsse3200/2023-studio-3/blob/main/source/core/assets/images/towers/wall_tower.png)
 
 ## Further Tower Creation
 Furthermore complex and unique towers are created using the `createBaseTower` method. All the newly made towers will have the same component structure but will differ in component values and have different properties.
@@ -104,12 +106,15 @@ The stun tower, as its name suggests, fires a projectile that induces stun upon 
 
 ## Fireworks Tower
 The fireworks tower fires a projectile that splits on contact with its target. It was chosen that the projectile would split into 3 smaller projectiles upon contact. Further details regarding the functionality of the split fireworks projectile can be found on the [Projectile Factory](https://github.com/UQcsse3200/2023-studio-3/wiki/Projectile-Factory) page. This tower adheres to the same component structure as the other towers. However, it has its own config file (which is used to assign health, attack damage and cost values) and combat task (which is used to dictate how the tower behaves). The `FireworksTowerCombatTask` functions similarly to the above mentioned `StunTowerCombatTask`. It also employs a finite state machine via the `updateTowerState` method to manage the tower's state and trigger animations. Just as before, the `AnimationRenderComponent` actively listens for these events and executes the necessary animations.
+![states of fireworks tower](https://github.com/UQcsse3200/2023-studio-3/blob/main/source/core/assets/images/towers/fireworks_tower.png) 
 
 ## Pierce Tower
 The pierce tower fires a projectile that pierces through targets and does not dissipate upon contact. Further functionality of the pierce projectile can be found on the [Projectile Factory](https://github.com/UQcsse3200/2023-studio-3/wiki/Projectile-Factory) page. The component structure of this tower adheres to the precedent set by the other towers. Similarly to the fireworks tower it has its own config file and combat task; which are used to set stats for the tower and to set the behaviour of the tower respectively. The `PierceTowerCombatTask` functions similarly to the `StunTowerCombatTask`. It also similarly uses the `updateTowerState` method to employ a state machine which manages the tower's state and trigger animations. These events are actively listened for by the `AnimationRenderComponent` which, in turn, executes the necessary animations.
+![Idle state of pierce tower](https://github.com/UQcsse3200/2023-studio-3/blob/main/source/core/assets/images/towers/PierceTower.png) 
 
 ## Ricochet Tower
 The ricochet tower fires a projectile that upon contact does damage and changes direction. The [Projectile Factory](https://github.com/UQcsse3200/2023-studio-3/wiki/Projectile-Factory) page can be read to gain understanding about further functionality. This tower adheres to the component structures of the other towers. It also, like the previous towers, has its own config file (used for setting the health, attack damage and cost values) and combat task (which tells the tower how to behave). The `RicochetTowerCombatTask` was built off of the code for the `StunTowerCombatTask` and as such functions similarly. The tower also employs a finiste state machine via the `updatTowerState` mehod to manage the tower's state and trigger animations. Just as before, the `AnimationRenderComponent` actively listens for these events and executes the necessary animations.
+![Idle state of pierce tower](https://github.com/UQcsse3200/2023-studio-3/blob/main/source/core/assets/images/towers/RicochetTower.png) 
 
 ## Sequential Diagrams
 
