@@ -12,39 +12,65 @@ The story screen uses a basic screen model that includes:
 - resize()
 - dispose()
 
-A 
+A `createButton()` function was made to make all of the buttons on the screen, including the description label and description text box.
+
 ```java
-                // Create a TextButton for the turret name
-                TextButton turretButton = new TextButton(turret.getTowerName(), skin);
-                turretButton.addListener(new ClickListener() {
-                    @Override
-                    public void clicked(InputEvent event, float x, float y) {
-                        logger.info(String.valueOf(selectedTurrets.size()));
-                        if (selectedTurrets.size() > MAX_SELECTED_TURRETS) {
-                            message.setText("You can only select up to 5 turrets.");
-                        } else {
-                            message.setText("Select your turrets");
-                        }
-                        if (selectedTurrets.contains(turret)) {
-                            // Turret is already selected, unselect it
-                            selectedTurrets.remove(turret);
-                            // You can also change the button appearance to indicate unselection
-                            logger.info(selectedTurrets.toString());
-                            turretsPicked.setText("Turrets picked: " + selectedTurrets.toString());
-                        } else if (selectedTurrets.size() == MAX_SELECTED_TURRETS) {
-                            // Turret is not selected, but the max number of turrets has been reached
-                            message.setText("You can only select up to 5 turrets.");
-                        } else if (selectedTurrets.size() < MAX_SELECTED_TURRETS) {
-                            // Turret is not selected, select it
-                            selectedTurrets.add(turret);
-                            turretsPicked.setText("Turrets picked: " + selectedTurrets.toString());
-                            logger.info(selectedTurrets.toString());
-                        }
-                        else {
-                            // Turret is not selected, select it
-                            selectedTurrets.add(turret);
-                            turretsPicked.setText("Turrets picked: " + selectedTurrets.toString());
-                            //logger.info(selectedTurrets.toString());
+        private TextButton createButton(String defaultImageFilePath, String alternateImageFilePath, String cost,
+                                    String towerName, String turretDesc) {
+        Drawable defaultDrawable = new TextureRegionDrawable(new TextureRegion(new Texture(defaultImageFilePath)));
+        Drawable alternateDrawable = new TextureRegionDrawable(new TextureRegion(new Texture(alternateImageFilePath)));
+
+        TextButton.TextButtonStyle buttonStyle = new TextButton.TextButtonStyle();
+        buttonStyle.font = new BitmapFont(); // Set your desired font
+        buttonStyle.up = defaultDrawable; // Default state
+
+        // Create button
+        TextButton tb = new TextButton(cost, buttonStyle);
+
+        final boolean[] isDefaultImage = {true}; // Keep track of the image state
+
+        tb.addListener(new ClickListener() {
+            @Override
+            public void clicked(InputEvent event, float x, float y) {
+                super.clicked(event, x, y);
+
+                // Toggle the image
+                if (isDefaultImage[0]) {
+                    tb.getStyle().up = alternateDrawable;
+                } else {
+                    tb.getStyle().up = defaultDrawable;
+                }
+
+                // Update the image state
+                isDefaultImage[0] = !isDefaultImage[0];
+            }
+        });
+
+        // Add a hover listener to update turretName when hovered over
+        tb.addListener(new InputListener() {
+            @Override
+            public void enter(InputEvent event, float x, float y, int pointer, com.badlogic.gdx.scenes.scene2d.Actor fromActor) {
+                super.enter(event, x, y, pointer, fromActor);
+                turretDescription = towerName;  // Update turretDescription when hovering over the button
+                turretDescriptionText = turretDesc;
+                updateDescriptionLabel();
+                updateDescriptionText();
+            }
+
+            @Override
+            public void exit(InputEvent event, float x, float y, int pointer, com.badlogic.gdx.scenes.scene2d.Actor toActor) {
+                super.exit(event, x, y, pointer, toActor);
+                turretDescription = "";  // Reset turretDescription when exiting the button
+                turretDescriptionText = "";
+                updateDescriptionLabel();
+                updateDescriptionText();
+            }
+        });
+
+        tb.setDisabled(true);
+
+        return tb;
+    }        
 
     }
 ```
