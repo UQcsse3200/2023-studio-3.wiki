@@ -8,7 +8,7 @@ This method of UIElementsDisplay handles positioning of tables, which are furthe
 
 In order to position the respective buttons, `buttonTable` is added to the top-right of the stage (which is essentially the display screen) using `.top().right()`, and the `towerTable` is placed in the middle-top using `.top()`. 
 
-Further down, all the user selected towers are added to the tower select ui. A list containing default towers is created, which is used in the case no towers are selected by the user in the tower select screen. If the user selects towers of their choice in the tower select screen, the selected towers are stored in a list and used to create text buttons for each tower using the following code:
+Further down, all the user selected towers are added to the tower build menu. A list containing default towers is created, which is used in the case no towers are selected by the user in the tower select screen. If the user selects towers, the towers they have selected get saved in a list, and this list is then utilized to generate text buttons for each tower, employing the subsequent code:
 
 ```java
 Array<TowerType> towers = new Array<>();
@@ -20,7 +20,7 @@ Moreover, each tower button is created using names of towers retrieved from the 
 ```java
 TextButton tower1 = new TextButton(towers.get(0).getTowerName(), skin);
 ```
-After each button is created, listeners are added for all buttons which trigger necessary events like currency deduction and spawning of the towers in the selected tile. 
+After each button is created, listeners are added for all buttons which trigger necessary events like currency deduction and spawning of the towers in the selected tile. More about how tower build menu is created, can be found at [Tower Build Menu](Tower-Build-Menu)
 
 Towards the end of this method, all the created buttons (remaining mobs button and wave timer button) and tower buttons are added to their respective tables with appropriate padding. These buttons are further drawn by stage which houses the tables containing buttons. 
 
