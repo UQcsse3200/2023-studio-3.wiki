@@ -103,3 +103,7 @@ Due to the state of UI, it cannot be directly JUNIT/mockito tested. Here is a te
 - [x] Clicking continue takes you to the main game screen
 
 The test was manually conducted 3 times, all tests passed.
+
+## UML
+See [Link](https://github.com/UQcsse3200/2023-studio-3/wiki/Game-Screens#screens-uml-structure)
+> Logic functions the same for this turret selection screen
