@@ -2,6 +2,8 @@
 
 The mob boss entity is created to ensure that each level has its corresponding final boss. This is to create a diversity between levels and planets to make the game more enjoyable. 
 
+![Class Diagram0](https://github.com/UQcsse3200/2023-studio-3/assets/88090962/7aa9ae70-df13-432b-933e-adf56e7c8612)
+
 ### Base Mob Boss function `createBaseBoss()`
 
 The function `createBaseBoss()` is responsible for assigning the base components for all mob bosses within the game. The components added for the base boss are `PhysicsCollider()`, `ColliderComponent()`, `PhysicsMovementComponent()`, `HitboxComponent()` and `TouchAttackComponent()`.
