@@ -63,8 +63,7 @@ After Upgrade:
 
 ## UML
 
-
-
+![image](https://github.com/UQcsse3200/2023-studio-3/assets/104761532/c63ab5dd-49e6-4006-ac92-a5d6dfa1019c)
 
 
 
