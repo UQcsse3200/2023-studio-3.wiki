@@ -1,6 +1,6 @@
 This component listens for events being sent to the tower signalling that an upgrade has been done, and makes the necessary changes to the tower's statistics to implement the upgrade specified.
 
-> Hasakev: I made some changes to adhere to the new changes to fire rate and income :)
+> Hasakev: I made some changes to adhere to the new changes to fire rate and income - Sprint 3 :)
 
 The type of upgrade performed is dependent on the first argument supplied with the triggered event, an UPGRADE enum.
 * UPGRADE.ATTACK causes the component to upgrade the tower's attack stat in the Combat Stats Component
