@@ -33,6 +33,7 @@ demon
 Additionally, it also adds `CombatStatsComponent()` to ensure the demon has health and attack. 
 
 Image for Demon:
+
 ![01_d_idle](https://github.com/UQcsse3200/2023-studio-3/assets/140469892/37f78432-e49d-4c7e-a603-e83727d5d975)
 
 
@@ -55,6 +56,7 @@ demon
 Additionally, it also adds `CombatStatsComponent()` to ensure the Patrick has health and attack. 
 
 Image for Patrick:
+
 ![Bringer-of-Death_Idle_1](https://github.com/UQcsse3200/2023-studio-3/assets/140469892/00d82ede-39cb-42d4-b680-d8407ccb1e69)
 
 
