@@ -1,8 +1,9 @@
 # Introduction
 The turret selection screen allows the user to pick 5 turrets from a list of all turrets. (The 5 turret maximum is highly subject to change)
-![image](https://github.com/UQcsse3200/2023-studio-3/assets/104761532/1cd6e2f3-8205-4548-a7cc-6b7143993a71)
+![turret-select-png](https://github.com/UQcsse3200/2023-studio-3/assets/105903852/3133cad0-fedf-491d-a7b9-5eb1b551b063)
 
-The user is given information on what each turret does.
+
+The user is given a description on what each turret does. This is shown when the user hovers over a turret, it will appear in the top right of the screen.
 
 # Development
 The story screen uses a basic screen model that includes:
@@ -11,6 +12,7 @@ The story screen uses a basic screen model that includes:
 - resize()
 - dispose()
 
+A 
 ```java
                 // Create a TextButton for the turret name
                 TextButton turretButton = new TextButton(turret.getTowerName(), skin);
