@@ -5,7 +5,7 @@ Engineer input is handled in the `EngineerInputComponent`, a class which listens
 
 # Development
 There a some engineer related classes, namely: 
-- `EngineerInputComponent`: Handling user input relating to engineers
+- [EngineerInputComponent](https://github.com/UQcsse3200/2023-studio-3/wiki/Engineer-Input-Component): Handling user input relating to engineers
 - [EngineerFactory](https://github.com/UQcsse3200/2023-studio-3/wiki/Engineer-Factory): Builds the engineers from a base entity
 - `EngineerMenuComponent`: The menu for the engineer's actions
 - [GameEndService](https://github.com/UQcsse3200/2023-studio-3/wiki/Game-End-Service): The service which checks if the game is ended (when total engineers is 0)
