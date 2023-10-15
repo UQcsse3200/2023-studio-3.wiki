@@ -65,7 +65,8 @@
 * [MapService](MapService)
 * [TerrainFactory](TerrainFactory)
 * [Tile Highlighting](Tile-Highlighting)
-* [Background Image](Background-Image)                                           
+* [Background Image](Background-Image) 
+* [CameraShaker](CameraShaker)                                          
 
 **External-UI (Team 3)**
 * [MainMenuScreen](MainMenuScreen)
