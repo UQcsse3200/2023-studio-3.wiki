@@ -31,4 +31,10 @@ Each of the buttons in `UIElementsDisplay` has an associated listener. When a bu
 ## UML Diagram
 The following UML diagram represents class structure of the BuildInputComponent
 
-![Screenshot 2023-10-03 122254](https://github.com/UQcsse3200/2023-studio-3/assets/90083703/4e9c9f01-2870-4fd2-960f-a5ad3f549707)
+![BuildInputComponent UML](https://github.com/UQcsse3200/2023-studio-3/assets/111224176/8d344b7d-4edf-41a8-9eb0-9dc08722e0cd)
+
+## Sequence Diagram
+The sequence diagram below illustrates the logical flow of building a tower in-game when a tower has been selected\
+
+![Tower building logical flow - Tower Selected](https://github.com/UQcsse3200/2023-studio-3/assets/111224176/e3118a1e-bef9-4e7c-9b0b-50bc90ee4dcf)
+
