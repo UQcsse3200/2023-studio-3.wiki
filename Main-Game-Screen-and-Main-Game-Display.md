@@ -32,6 +32,9 @@ private void createUI() {
     ServiceLocator.getEntityService().register(ui);
 ```
 
+The Pause button and the Tower build menu functionality is implemented in `MainGameDisplay`, where the UI elements are instantiated, and event listeners are created to detect and respond to user input. This in turn interacts with game services such as `EntityService` and `CurrencyService`. 
+Some UI visual effects are also produced in this class using Actions added to various Actors in the UI table.
+
 ## Assets
 In-game background visual and audio assets are loaded via `loadAssets()`. Any additional background assets that need to be added to the game need to be added in this class, by adding the paths the class variables and then ensuring that the assets are included in the `loadAssets()` function.
 
