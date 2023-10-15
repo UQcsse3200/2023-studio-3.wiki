@@ -296,7 +296,7 @@ public class TurretSelectionScreen extends ScreenAdapter {
 
 ## Main Game Screen
 
-The "Main Game Screen" is the core gameplay screen where players interact with the game world. It includes elements like the game area, entities, and user interfaces.
+The ["Main Game Screen"](Main-Game-Screen-and-Main-Game-Display) is the core gameplay screen where players interact with the game world. It includes elements like the game area, entities, and user interfaces.
 
 UI Elements:
 **Exit Button:** Clicking the "Quit" button in the "MainGameExitDisplay" triggers the "exit" event.
