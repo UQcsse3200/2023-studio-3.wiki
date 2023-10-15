@@ -84,6 +84,7 @@
 
 # In-Game Elements
 
+* [Main Game Screen](Main-Game-Screen-and-Main-Game-Display)
 * [Tower Build Menu](Tower-Build-Menu)
 * [UIElementsDisplay](UIElementsDisplay)
 
