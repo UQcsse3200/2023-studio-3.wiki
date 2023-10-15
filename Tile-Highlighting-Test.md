@@ -1,16 +1,14 @@
-
-
 **Test Case: testTileHighlightOnHover in TerrainComponentTest**
 ---
 
 **Objective**: 
-Confirm that hovering over a tile changes its texture to a highlighted state.
+Confirm that hovering over a tile changes its texture based on the game's conditions, such as the player's currency or existing entities in the tile.
 
 ---
 
 **Overview**:
 
-The `TerrainComponent` class provides functionality to highlight tiles when they are hovered over by the cursor. This feature enhances user interaction by visually indicating the active tile. The test for this functionality will confirm that, given a specific mouse position, the tile underneath it is highlighted appropriately by changing its texture region.
+The `TerrainComponent` class provides functionality to highlight tiles when they are hovered over by the cursor. Depending on the game's state, such as available currency or if a tower is placed, the tile might be highlighted in different colors. This test aims to confirm that these conditions correctly influence the tile's highlighting.
 
 ---
 
@@ -25,28 +23,49 @@ The `TerrainComponent` class provides functionality to highlight tiles when they
 
 3. **Mock Map Components**:
     - Create mock objects for the map layers, cells, and tiles to emulate a real map environment.
-    - This allows for controlled testing where the state of each map component is known and manipulated.
 
 4. **Simulate Mouse Hover**:
     - Call the `hoverHighlight()` method of `TerrainComponent`.
 
 5. **Validation**:
-    - Verify that the `setTextureRegion` method of the mock tile is called.
-    - This confirms that the tile's texture region was indeed changed to the highlighted state.
+    - Depending on the test scenario (e.g., having enough currency to buy a tower or not), verify that the `setTextureRegion` method of the mock tile is called with the expected texture (e.g., green or red).
 
 ---
 
 **Expected Outcome**:
 
-When the mouse hovers over a tile, the tile's texture region should be updated to represent a highlighted state. If the test confirms this behavior, it means the hover functionality of `TerrainComponent` is working as expected.
+When the mouse hovers over a tile, the tile's texture should be updated to represent the game's current state (e.g., whether the player can afford a tower or not).
 
 ---
 
 **Potential Challenges**:
 
-1. **Multiple Hover Regions**: If the game design includes multiple hover states or varying levels of highlighting based on certain conditions (like tile type, tile state, etc.), then this test might need to be adapted or expanded to cover those scenarios.
+1. **Multiple Hover Regions**: If the game design includes multiple hover states based on several conditions, this test might need to be adapted or expanded to cover those scenarios.
 
-2. **Interactions with Other Systems**: If the highlighting mechanism interacts with other game systems, it could be worth isolating those interactions to ensure they don't interfere with the basic functionality of tile highlighting on hover.
+2. **Interactions with Other Systems**: Ensure that the highlighting mechanism's interactions with other game systems are isolated so they don't interfere with the basic functionality of tile highlighting on hover.
 
-3. **Tile Boundaries**: Ensuring that the highlighted region is constrained to the boundaries of the tile and does not overflow can be another area to inspect.
+3. **Tile Boundaries**: It's essential to ensure that the highlighted region is constrained to the boundaries of the tile and does not overflow.
 
+---
+
+**Detailed Test Scenarios**:
+
+1. **Green Highlight on Hover with Affordability**:
+
+    **Objective**: Ensure that the tile turns green when the player has enough currency to buy a specific tower type.
+    
+    **Steps**:
+    - Use the `setUp()` method to initialize the required mocks.
+    - Mock the tower type to be `TowerType.WEAPON`.
+    - Ensure that the entity does not exist on the tile and that the player can afford the tower.
+    - Simulate the hover action and verify that the tile's texture region changes to green.
+
+2. **Red Highlight on Hover without Affordability**:
+
+    **Objective**: Ensure that the tile turns red when the player does not have enough currency to buy a specific tower type.
+
+    **Steps**:
+    - Use the `setUp()` method to initialize the required mocks.
+    - Mock the tower type to be `TowerType.TNT`.
+    - Ensure that the entity does not exist on the tile and that the player cannot afford the tower.
+    - Simulate the hover action and verify that the tile's texture region changes to red.
