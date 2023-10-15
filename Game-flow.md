@@ -368,7 +368,7 @@ public class MainGameLoseDisplay extends UIComponent {
 ```
 
 
-## Main Game Exit
+## Main Game Exit - (THIS IS NOW ONLY ACCESSIBLE THROUGH THE PAUSE MENU)
 
 The "MainGameExitDisplay" component is responsible for displaying a "Quit" button in the main game screen. Clicking this button triggers the "exit" event to return to the main menu.
 
