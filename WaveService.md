@@ -11,7 +11,8 @@ The method takes an `int` value, which represents the number of mobs in the wave
 This method returns the number of enemies currently alive.
 
 ## updateEnemyCount()
-When an enemy is killed and disposed of, this method is called and decrements the number of mobs. 
+When an enemy is killed and disposed of, this method is called and decrements the number of mobs. It also links to the UI Display which shows the user the number of mobs remaining in the current wave. This can be seen in the Sequence Diagram below.
+![Decrementing Mob Counter](https://github.com/UQcsse3200/2023-studio-3/assets/128758122/455970b3-0a29-4fbe-ad16-058120b34566)
 
 ## setLevelCompleted()
 This method sets a `boolean` value, `levelCompleted` to be true. This is called in `WaveTask` when the number of mobs is 0 and the wave index has reached the number of waves (i.e. there are no more waves to be spawned).
