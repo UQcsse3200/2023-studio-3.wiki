@@ -76,6 +76,7 @@
 * [WinningScreen](WinningScreen)
 * [gamecutscenescreen](gamecutscenescreen) 
 * [Helpscreen](Helpscreen) 
+* [Loadingscreen](Loadingscreen)
 
 **Mobs (Team 4)**
 * [Mob Wander Task](MobWanderTask)
