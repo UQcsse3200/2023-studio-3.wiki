@@ -30,8 +30,10 @@ textButtonX.addListener(
 
 ### *`createTimerButton()`*
 
-As the name suggests the `createTimerButton()` creates the timer button using `ButtonFactory`. This button reflects the time remaining till the next wave of mobs starts in a MM:SS format (minutes:seconds). 
+As the name suggests the `createTimerButton()` creates the timer button using `ButtonFactory`. This button reflects the time remaining till the next wave of mobs starts in a MM:SS format (minutes:seconds).
+
 The skin for the button and the text on the button are loaded in the `ButtonFactory`. After creating the button, start-up animation is added using `.addActions()` method. `addAction()` method provides various forms of animations that can be performed on the buttons whenever desired. For this instance, slide-in animations are added for the timer button. When the timer button is spawned using `createTimerButton()`, the added slide-in animation will be played. This is achieved by adding a Sequence action `moveTo()` which moves the desired button to specific coordinates on the game screen. The first 2 arguments of the method specify the final coordinates of the button, followed by time required to reach the final position (perform the animation) and lastly specifying the type of animation required.
+
 Animation for the `timerButton` is implemented using the following code:
 ```java
 timerButton.setPosition(Gdx.graphics.getWidth(), Gdx.graphics.getHeight() - 300);
