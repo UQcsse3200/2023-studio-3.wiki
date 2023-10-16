@@ -80,6 +80,6 @@ The above `draw()` method configures the view of the `tiledMapRenderer` based on
 
 ### Test Plan:
 
-Make sure to execute tests in accordance with the [Tile Highlighting Test Plan](Tile-Highlighting-Test).
+The following test plan has been used: [Tile Highlighting Test Plan](Tile-Highlighting-Test).
 
 **Note**: For those updating or working with this function, ensure that you have the requisite dependencies and assets, such as "images/green_tile.png", "images/red_tile.png", and "images/terrain_use.png".
