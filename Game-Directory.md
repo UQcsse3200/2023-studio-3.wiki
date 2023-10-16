@@ -71,6 +71,9 @@
 **External-UI (Team 3)**
 * [MainMenuScreen](MainMenuScreen)
 * [SettingsScreen](SettingsScreen)
+* [LosingScreen](LosingScreen)
+* [NextLevelScreen](NextLevelScreen)
+* [WinningScreen](WinningScreen)
 * [gamecutscenescreen](gamecutscenescreen) 
 
 **Mobs (Team 4)**
