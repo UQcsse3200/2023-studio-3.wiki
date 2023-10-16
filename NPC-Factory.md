@@ -1,6 +1,7 @@
 ## Introduction
 
-The NPC Factory is responsible for creating the different mobs on the different planets. This includes the Fireworm, DragonKnight, Skeleton, Wizard, Water slime and Water Queen.  
+The NPC Factory is responsible for creating the different mobs on the different planets. This includes the Fireworm, DragonKnight, Skeleton, Wizard, Water slime, Water Queen & ArcaneArcher.  
+![image](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/0ae38f0f-2434-4b4e-828d-ab61fa4dc0e9)
 
 ## Base melee mob function `createMeleeBaseNPC()`
 
