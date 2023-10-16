@@ -20,7 +20,7 @@ textButtonX.addListener(
         new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
-                // stuff that need to be done when textButtonX is pressed
+                // stuff that needs to be done when textButtonX is pressed
             }
         }
 );
