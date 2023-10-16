@@ -13,7 +13,8 @@ Towards the end of this method, all the created buttons (remaining mobs button a
 ## **Updating mob count: `updateMobCount()`**
 The updateMobCount() function uses WaveService and updates (rewrites) the text written on the `remainingMobsButton`. Text on any `TextButton` can be rewritten using the `.setText()` method. `ServiceLocator.getWaveService().getEnemyCount()` returns the mob count at any instance in the game. 
 This button can also be used to skip the buffer period between any two waves. This is achieved by adding a listener which flips the value of `skipDelay` flag present in the WaveService. The value of this flag determines if a wave is started or not. More about how this works can be found at the Wave Service page.
-A listener for when a button is pressed can be added using the following code:
+
+A listener for an event triggered by button press can be added using the following code:
 ```java
 textButtonX.addListener(
         new ChangeListener() {
