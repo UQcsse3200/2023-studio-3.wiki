@@ -8,6 +8,7 @@ The game engine makes use of libgdx's Scene2D class to render UI elements such a
 * **Renderer** - Creates the stage, a canvas for UI elements (actors): `Renderer`.
 * **Render Service** - Provides global access to the stage: `RenderService`.
 * **UI Components** - Components containing actors to render onto the stage: extend `UIComponent`.
+
 # [LosingScreen](LosingScreen)
 # [ButtonFactory](ButtonFactory)
 # [Assetloader](Assetloader)
