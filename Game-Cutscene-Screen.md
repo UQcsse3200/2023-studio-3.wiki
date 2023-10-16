@@ -120,6 +120,31 @@ import com.badlogic.gdx.scenes.scene2d.utils.ClickListener;
 import com.badlogic.gdx.utils.viewport.FitViewport;
 import com.csse3200.game.GdxGame;
 ```
+### new story screen 
+it provides access to in game functionality 
+
+```java
+public StoryScreen(GdxGame game) {
+        this.game = game;
+        this.images = new Texture[IMAGE_PATHS.length];
+        this.currentIndex = 0;
+        this.imageDuration = 100000.0f; // Time (in seconds) per image
+
+        preferences = Gdx.app.getPreferences("MyPreferences");
+        preferences.putInteger("HighestLevelReached", -1);
+        preferences.flush();
+
+        this.elapsedTime = 0f;
+
+        for (int i = 0; i < IMAGE_PATHS.length; i++) {
+            images[i] = new Texture(IMAGE_PATHS[i]);
+        }
+        ServiceLocator.registerResourceService(new ResourceService());
+        ServiceLocator.getResourceService().loadMusic(bgm);
+        ServiceLocator.getResourceService().loadAll();
+        music = ServiceLocator.getResourceService().getAsset(bgm[0], Music.class);
+    }
+```
 
 ### Constants 
 Constants used to define image file paths and associated text for the story. These are used to load images and display text sequentially.
