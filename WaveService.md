@@ -38,5 +38,12 @@ This method takes an `int` representing the number of seconds to delay spawning 
 ## getSpawnDelay()
 This method returns an `int` representing the spawn delay, in seconds, between each level where the mobs spawn. It was decided to have this as a service member as it may be useful to have accessible for UI elements or settings etc. May be depreciated in future if better implemented elsewhere.
 
-# Testing Plan
+## getDisplay()
+Used for adding this instance of UIElementsDisplay to the mainGameScreen. This is needed as update is performed for this instance of the display.
+
+## toggleGamePause()
+Toggles whether the game is paused or not, to keep track of how long the game is paused. When unpaused, offsets the NextWaveTime by however long the game has been paused.
+
+## totalMobs()
+Retrieve the total number of mobs for the entire level.
 
