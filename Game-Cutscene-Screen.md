@@ -270,6 +270,20 @@ The dispose method is called when the screen is no longer needed to release reso
   // Releasing resources when the screen is no longer needed
 }
 ```
+# Test Plan 
+Due to the state of UI, it cannot be directly JUNIT/mockito tested. Here is a test plan for the screen.
+
+- [x] when selecting the start button on main menu the first image is displayed 
+- [x] when the first image is displayed the skip button is displayed on the top right corner of the screen
+- [x] when the skip button is clicked it moves on to the next screen that is planet select 
+- [x] when the first image is displayed the continue button is displayed on the top right corner of the screen next to skip button.
+- [x] when the continue button is clicked it displays the next image  in line .
+- [x] when the first image is displayed the accompanying text is displayed on the bottom of the image without any glitches or bugs.
+- [x] when the first image is displayed it has the proper resolution without any texture glitches 
+- [x] when the cutscene is playing there is no white screen covering the screen
+- [x] when the cutscene is playing if the user does not press the continue button after a certain ammount of time the time based failsafe will trigger 
+      and skip the cutscene screen and push the user to the planet / level select screen
+- [x] after the last image is displayed and either the continue button or skip button is clicked it will take the user to the level select screen
 
 
 
