@@ -4,34 +4,67 @@
 The following page describes how everything is created and added to the main game screen.
 
 ## Adding 'actors' using `addActors()`
-This method of UIElementsDisplay handles positioning of tables, which are further used to place buttons/labels into the screen. For this implementation, two seperate tables namely `buttonTable` and `towerTable` are created housing (`remainingMobsButton`, `timerButton`) and the tower select buttons respectively.
+This method of UIElementsDisplay handles positioning of tables, which are further used to place buttons/labels into the screen. For this implementation, a table named `buttonTable` is created which contains `remainingMobsButton` and `timerButton`.
 
-In order to position the respective buttons, `buttonTable` is added to the top-right of the stage (which is essentially the display screen) using `.top().right()`, and the `towerTable` is placed in the middle-top using `.top()`. 
+In order to position the respective buttons, `buttonTable` is added to the top-right of the stage (which is essentially the display screen) using `.top().right()`. 
 
-Further down, all the user selected towers are added to the tower build menu. A list containing default towers is created, which is used in the case no towers are selected by the user in the tower select screen. If the user selects towers, the towers they have selected get saved in a list, and this list is then utilized to generate text buttons for each tower, employing the subsequent code:
-
-```java
-Array<TowerType> towers = new Array<>();
-for (TowerType tower : ServiceLocator.getTowerTypes()) {
-    towers.add(tower);
-}
-```
-Moreover, each tower button is created using names of towers retrieved from the list formed earlier by the following code. The same format code is run for all different towers in the `towers` list.
-```java
-TextButton tower1 = new TextButton(towers.get(0).getTowerName(), skin);
-```
-After each button is created, listeners are added for all buttons which trigger necessary events like currency deduction and spawning of the towers in the selected tile. More about how tower build menu is created, can be found at [Tower Build Menu](Tower-Build-Menu)
-
-Towards the end of this method, all the created buttons (remaining mobs button and wave timer button) and tower buttons are added to their respective tables with appropriate padding. These buttons are further drawn by stage which houses the tables containing buttons. 
+Towards the end of this method, all the created buttons (remaining mobs button and wave timer button) are added to the button table with appropriate padding. These buttons are further drawn by stage which houses the tables containing buttons. 
 
 ## **Updating mob count: `updateMobCount()`**
-The updateMobCount() function uses WaveService and updates (rewrites) the text written on the `remainingMobsButton`. Text on any `TextButton` can be rewritten using the `.setText()` method. `ServiceLocator.getWaveService().getEnemyCount()` returns the mob count in that time instance. 
+The updateMobCount() function uses WaveService and updates (rewrites) the text written on the `remainingMobsButton`. Text on any `TextButton` can be rewritten using the `.setText()` method. `ServiceLocator.getWaveService().getEnemyCount()` returns the mob count at any instance in the game. 
+This button can also be used to skip the buffer period between any two waves. This is achieved by adding a listener which flips the value of `skipDelay` flag present in the WaveService. The value of this flag determines if a wave is started or not. More about how this works can be found at the Wave Service page.
+A listener for when a button is pressed can be added using the following code:
+```java
+textButtonX.addListener(
+        new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                ServiceLocator.getWaveService().toggleDelay();
+            }
+        }
+);
+```
 
 ## **Creating and updating the Timer Button: `createTimerButton()` and `updateTimerButton()`**
-As the name suggests the `createTimerButton()` creates the timer button. This is achieved using the ButtonFactory's `createButton()` method. In order to add this button to the stage, the same table (which was used for remainingMobsButton) is used however, the timerButton is added to a new row which is just below reaminingMobsButton. A new row is created using `.row()` method and the button is added using `.add()` with appropriate padding. 
 
-The `updateTimerButton()` method decrements the value of the timer based off how long the game has run for. An initial start value of 110 is used (which up to now is the minimum time required to complete this level) which gets decremented by 1 for every passing second in the game. This is done by calling the method every time game is rendered (that is, method is called in the render function of `MainGameScreen.java`). The final calculated value in minutes and seconds, based off of how much time has passed since the level started, is stored in a `MM:SS` format (where MM means minutes and SS means seconds) in `finalTime` variable which is added to the updated text using the `setText()` method.
+### *`createTimerButton()`*
+
+As the name suggests the `createTimerButton()` creates the timer button using `ButtonFactory`. This button reflects the time remaining till the next wave of mobs starts in a MM:SS format (minutes:seconds). 
+The skin for the button and the text on the button are loaded in the `ButtonFactory`. After creating the button, start-up animation is added using `.addActions()` method. `addAction()` method provides various forms of animations that can be performed on the buttons whenever desired. For this instance, slide-in animations are added for the timer button. When the timer button is spawned using `createTimerButton()`, the added slide-in animation will be played. This is achieved by adding a Sequence action `moveTo()` which moves the desired button to specific coordinates on the game screen. The first 2 arguments of the method specify the final coordinates of the button, followed by time required to reach the final position (perform the animation) and lastly specifying the type of animation required.
+Animation for the `timerButton` is implemented using the following code:
+```java
+timerButton.setPosition(Gdx.graphics.getWidth(), Gdx.graphics.getHeight() - 300);
+timerButton.addAction(new SequenceAction(Actions.moveTo(Gdx.graphics.getWidth() - 435,
+Gdx.graphics.getHeight() - 300, 1f, Interpolation.fastSlow)));
+```
+
+### *`updateTimerButton()`*
+This function is responsible for creating and updating the text on the `timerButton`. First it is checked if the game has been paused using the following condition:
+```java
+if (!(ServiceLocator.getWaveService().getGamePaused())) {}
+```
+If the game is not paused, the difference between the next wave and current time is calculated in milliseconds and further checks are performed. After storing the value of time difference in `finalTime` variable, it is checked if the buffer period between waves is active using the following code:
+```java
+if (ServiceLocator.getTimeSource().getTime() < ServiceLocator.getWaveService().getNextWaveTime()) {}
+```
+If the condition is true (that is, the game is in buffer period), the `timerButton` is created and updated with the `finalTime` value calculated before. Although, before creating the button it is also checked if the button already exists in the table using the custom made `findActor()` method (more about this method is written below). If the button is not present in the table, it is created and the text is updated. However, if the condition is not true (the game is not in buffer state) any and all buttons named `timerButton` are removed from the table (`buttonTable`). After removing, the table is updated and stage is redrawn to update the current state of the table.
+
+## `findActors(Actor actor)`
+This method, as the name suggests, returns `true` if there exists an instance of `actor` actor in the `buttonTable` and false otherwise. However, this function can also be updated to check specific actors in specific tables just by adding a new parameter for the table instance and changing the for-each loop to:
+```java
+for (Actor actors: tableInstace.getChildren()) {
+    if (actors == actor) {
+        return true;
+    }
+}
+```
 
 ## **Conclusion**
 
 UIElementsDisplay simplifies the process of incorporating various types of UI elements, such as text buttons, labels, or even intricate features like tower placement, with great ease. It offers the flexibility to customize the positioning and scaling of each element on the screen, streamlining the creation of UI components into a straightforward and efficient task.
+
+## UML Sequence Diagram
+
+The following diagram describes the logical flow of UI elements `timerButton` and `remainingMobsButton` in UIElementsDisplay:
+
+![Screenshot 2023-10-17 000203](https://github.com/UQcsse3200/2023-studio-3/assets/90083703/b9b6d5f8-cdb8-47d0-9828-c79b908ab331)
