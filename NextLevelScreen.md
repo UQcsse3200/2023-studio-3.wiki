@@ -68,4 +68,4 @@ The `NextLevelScreen` class provides an integral part of the game experience, al
 
 ## Image Source
 
-The background image used in the `LosingScreen` class is produced by [Ideogram AI](https://ideogram.ai/). This image is designed to complement the loss-themed visual aesthetics of the screen and enhance the overall user experience. It adds a unique touch to the game's graphics and helps set the mood for the losing screen. Proper attribution and licensing should be ensured when using images from external sources in a game project.
+The background image used in the `NextLevelScreen` class is produced by [Ideogram AI](https://ideogram.ai/). This image is selected to match the thematic design of the screen and contribute to a visually appealing gameplay experience. It is essential to observe appropriate licensing and attribution when incorporating images from external sources into a game project.
