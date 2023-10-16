@@ -200,3 +200,33 @@ Animations for Wizard:
 ![Attack2](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/ce8a8e77-57b3-4aed-9c1a-cbfcabd9e2f1)
 ![Run](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/428cccdc-eabc-4567-afe7-fab45c889c58)
 ![Death](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/dc4a7a6c-503d-4eb4-9a13-5bb05e2b7222)
+
+## Creating ArcaneArcher `createArcaneArcher()`
+public static Entity createArcaneArcher(int health) {
+    Entity arcaneArcher = createBaseNPC();
+    ArrayList<Currency> drops = new ArrayList<>();
+
+    AnimationRenderComponent animator =
+            new AnimationRenderComponent(
+                    ServiceLocator.getResourceService().getAsset("images/mobs/arcane_archer.atlas", TextureAtlas.class));
+    animator.addAnimation("arcane_archer_run", 0.1f, Animation.PlayMode.LOOP);
+    animator.addAnimation("arcane_archer_attack", 0.1f);
+    animator.addAnimation("arcane_archer_death", 0.1f);
+    animator.addAnimation("arcane_archer_dodge", 0.1f);
+    animator.addAnimation(DEFAULT, 0.1f);
+
+    AITaskComponent aiTaskComponent = new AITaskComponent()
+            .addTask(new MobTask(MobType.ARCANE_ARCHER));
+
+    arcaneArcher
+            .addComponent(new CombatStatsComponent(health, 0, drops))
+            .addComponent(animator)
+            .addComponent(new ArcaneArcherAnimationController())
+            .addComponent(aiTaskComponent);
+
+    arcaneArcher.getComponent(HitboxComponent.class).setAsBoxAligned(new Vector2(.3f, .5f), PhysicsComponent.AlignX.RIGHT, PhysicsComponent.AlignY.BOTTOM);
+    arcaneArcher.getComponent(AnimationRenderComponent.class).scaleEntity();
+
+    return arcaneArcher;
+  }
+![arcane_archer](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/a04f2177-2bb7-4bfe-a8ac-eed8a08d54e0)
