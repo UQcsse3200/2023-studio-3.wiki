@@ -1,11 +1,13 @@
 # HelpScreen
 
-The help Button on the Main Menu screen aims to introduce the user to the game through descriptions of mobs, boss mobs, towers, game description and how to play along with a basic tutorial for the game.
+The Help Button on the Main Menu screen aims to introduce the user to the game through descriptions of mobs, boss mobs, towers, game description and how to play along with a basic tutorial for the game.
 ***
 ![UML](https://github.com/UQcsse3200/2023-studio-3/assets/140365709/6a0522ad-cafa-49f8-b85d-5b0d7fb258d9)
+
 UML of various classes in the Help Screen
 ***
-![SeQuence_Diagram](https://github.com/UQcsse3200/2023-studio-3/assets/140365709/39ecf5a8-6b35-48c8-859d-d6123e78ac7e)
+![Sequence_Diagram](https://github.com/UQcsse3200/2023-studio-3/assets/140365709/1d6dc90e-0494-4f2c-b262-aa5bd11d470b) 
+
 Sequence Diagram of various classes in Help Screen
 ***
 ## Table of Contents
