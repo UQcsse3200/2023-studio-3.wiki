@@ -28,14 +28,18 @@ Making these guidelines the standard we got the following result for each extern
 ![image](https://github.com/UQcsse3200/2023-studio-3/assets/140365709/2313a0a9-8cc5-49d6-a0fd-1dc9cebd830a)
 
 ## WinScreen(level)
+![image](https://github.com/UQcsse3200/2023-studio-3/assets/140461576/ed793baf-0baf-4930-9cf7-07bf1eab0cbf)
 * Background image shows up as intended
 * Buttons placement is correct and works properly
 
 ## WinScreen(Overall)
+![image](https://github.com/UQcsse3200/2023-studio-3/assets/140461576/66bb52bb-2259-427e-bc79-cc7988edd5bc)
 * Background image shows up as intended
 * Buttons placement is correct and works properly
 
 ## LooseScreen
+![image](https://github.com/UQcsse3200/2023-studio-3/assets/140461576/0eb910b7-24ab-4653-b433-dda4046d19b8)
+
 * Background image show up as intended
 * Buttons placement is correct and works properly
 
