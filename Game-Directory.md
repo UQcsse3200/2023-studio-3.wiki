@@ -84,6 +84,12 @@
 * [Mob Attack Task](MobAttackTask)
 * [Mob Spawn Waves Task](Mob-SpawnWaveTask)
 
+**Waves (Team 4)**
+* [Wave Task](WaveTask)
+* [Wave Class](WaveClass)
+* [Level Waves](LevelWaves)
+* [Tuple](Tuple)
+
 # Services
 
 * [GameEndService](Game-End-Service)
