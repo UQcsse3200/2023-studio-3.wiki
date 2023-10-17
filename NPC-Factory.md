@@ -203,32 +203,31 @@ Animations for Wizard:
 
 ## Creating ArcaneArcher `createArcaneArcher()`
 ```java
-public static Entity createArcaneArcher(int health) {
-    Entity arcaneArcher = createBaseNPC();
+public static Entity createNecromancer(int health) {
+    Entity necromancer = createBaseNPC();
     ArrayList<Currency> drops = new ArrayList<>();
 
     AnimationRenderComponent animator =
             new AnimationRenderComponent(
-                    ServiceLocator.getResourceService().getAsset("images/mobs/arcane_archer.atlas", TextureAtlas.class));
-    animator.addAnimation("arcane_archer_run", 0.1f, Animation.PlayMode.LOOP);
-    animator.addAnimation("arcane_archer_attack", 0.1f);
-    animator.addAnimation("arcane_archer_death", 0.1f);
-    animator.addAnimation("arcane_archer_dodge", 0.1f);
+                    ServiceLocator.getResourceService().getAsset("images/mobs/necromancer.atlas", TextureAtlas.class));
+    animator.addAnimation("necromancer_walk", 0.1f, Animation.PlayMode.LOOP);
+    animator.addAnimation("necromancer_attack", 0.1f);
+    animator.addAnimation("necromancer_death", 0.1f);
     animator.addAnimation(DEFAULT, 0.1f);
 
     AITaskComponent aiTaskComponent = new AITaskComponent()
-            .addTask(new MobTask(MobType.ARCANE_ARCHER));
+            .addTask(new MobTask(MobType.NECROMANCER));
 
-    arcaneArcher
+    necromancer
             .addComponent(new CombatStatsComponent(health, 0, drops))
             .addComponent(animator)
-            .addComponent(new ArcaneArcherAnimationController())
+            .addComponent(new NecromancerAnimationController())
             .addComponent(aiTaskComponent);
 
-    arcaneArcher.getComponent(HitboxComponent.class).setAsBoxAligned(new Vector2(.3f, .5f), PhysicsComponent.AlignX.RIGHT, PhysicsComponent.AlignY.BOTTOM);
-    arcaneArcher.getComponent(AnimationRenderComponent.class).scaleEntity();
+    necromancer.getComponent(HitboxComponent.class).setAsBoxAligned(new Vector2(.3f, .5f), PhysicsComponent.AlignX.RIGHT, PhysicsComponent.AlignY.BOTTOM);
+    necromancer.getComponent(AnimationRenderComponent.class).scaleEntity();
 
-    return arcaneArcher;
-  }
+    return necromancer;
 ```
-![arcane_archer](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/a04f2177-2bb7-4bfe-a8ac-eed8a08d54e0)
+![Necromancer_creativekind-Sheet](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/6832bae3-fddb-4f37-9e4c-5bf9c864b048)
+
