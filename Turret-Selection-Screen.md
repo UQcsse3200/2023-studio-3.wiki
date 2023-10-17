@@ -1,7 +1,7 @@
 # Introduction
 The turret selection screen allows the user to pick 5 turrets from a list of all turrets. (The 5 turret maximum is highly subject to change)
 
-![turret-select-png](https://github.com/UQcsse3200/2023-studio-3/assets/105903852/3133cad0-fedf-491d-a7b9-5eb1b551b063)
+![image](https://github.com/UQcsse3200/2023-studio-3/assets/105903852/66c8ab7b-52f7-405c-8930-7d703f17fce2)
 
 
 The user is given a description on what each turret does. This is shown when the user hovers over a turret, it will appear in the top right of the screen.
