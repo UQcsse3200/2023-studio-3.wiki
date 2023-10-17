@@ -67,69 +67,6 @@ Animations for Fireworm:
 ![Walk](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/1ab2f041-bdc5-49b4-8b32-787a20082297)
 ![Death](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/f6cf9c5d-6aa6-4138-b46b-901d75176039)
 
-## Creating DragonKnight `createDragonKnight()`
-This function will build upon the `createMeleeBaseNPC()` function and adds the specific animation and projectiles. DragonKnight is able to dodge projectiles using `createDodgingDragonKnight()`.
-
-
-```java
-Entity dragonKnight = createMeleeBaseNPC();
-    BaseEnemyConfig config = configs.xenoGrunt;
-    ArrayList<Melee> melee = new ArrayList<>(Arrays.asList(PredefinedWeapons.sword, PredefinedWeapons.kick));
-    // tester projectiles
-    ArrayList<ProjectileConfig> projectiles = new ArrayList<>(Arrays.asList(PredefinedWeapons.fireBall, PredefinedWeapons.frostBall));
-    ArrayList<Currency> drops = new ArrayList<>();
-dragonKnight
-            .addComponent(new CombatStatsComponent(config.fullHeath, config.baseAttack, drops, melee, projectiles))
-            .addComponent(animator)
-            .addComponent(new DragonKnightAnimationController());
-
-public static Entity createDodgingDragonKnight() {
-    Entity fireWorm = createDragonKnight();
-
-    fireWorm.addComponent(new DodgingComponent(PhysicsLayer.PROJECTILE, 0.25f));
-   fireWorm.getComponent(AITaskComponent.class).addTask(new MobDodgeTask(new Vector2(2f, 2f), 2f, 5));
-
-    return fireWorm;
-  }
-```
-Animations for DragonKnight:
-
-![dragon_knight_run](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/a0b138c6-dd9a-43f4-bb59-b49d5b0f5510)
-![dragon_knight_attack_1](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/89062d2e-53d3-42a5-b05d-fc57d3d12bcd)
-![dragon_knight_death](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/887d38eb-0133-4992-9425-bc08d876e2a3)
-
-## Creating WaterSlime `createBaseWaterSlime()`
-This function will build upon the `createMeleeBaseNPC()` function and adds the specific animation and projectiles. Water slimes are able to split once dead using `createSplittingWaterSlimes()`.
-
-```java
-Entity waterSlime = createMeleeBaseNPC();
-    BaseEnemyConfig config = configs.xenoGrunt;
-    ArrayList<Melee> melee = new ArrayList<>(Arrays.asList(PredefinedWeapons.sword, PredefinedWeapons.kick));
-    // tester projectiles
-    ArrayList<ProjectileConfig> projectiles = new ArrayList<>(Arrays.asList(PredefinedWeapons.fireBall, PredefinedWeapons.frostBall));
-    ArrayList<Currency> drops = new ArrayList<>();
-waterSlime
-            .addComponent(new CombatStatsComponent(config.fullHeath, config.baseAttack, drops, melee, projectiles))
-            .addComponent(animator)
-            .addComponent(new WaterSlimeAnimationController());
-
-public static Entity createSplittingWaterSlime() {
-    Entity splitWaterSlime = createBaseWaterSlime()
-
-        .addComponent(new SplitMoblings(7, 0.5f));
-        
-    return splitWaterSlime;
-  }
-```
-
-Animations for Water Slime:
-![slime-move-0](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/4fbc7f4b-db81-4d63-b322-8e97788c5ed6)
-![slime-move-1](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/b32cfe65-97c5-4f55-9ba9-98850bca79ac)
-![slime-move-2](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/181a923b-5976-4a6a-9b3f-209428d7cbc0)
-![slime-move-3](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/44daa01a-31d2-40ff-8529-6f5bc9c4dd41)
-![slime-die-0](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/baf49bb1-1730-4467-a559-a51a9d34d05d)
-![slime-die-1](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/e83573fb-cfee-408a-95d3-068a63a09446)
-![slime-die-2](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/ee7120c1-62c8-405a-a041-7f4531532a56)
 
 ## Creating WaterQueen `createWaterQueen()`
 This function will build upon the `createRangedBaseNPC()` function and adds the specific animation and projectiles. Water Queens are able to shoot towards the towers.
@@ -172,34 +109,7 @@ Animations for Skeletons:
 
 ![Skeleton enemy](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/0ef87aca-4044-41f6-bf33-4ad9362458ee)
 
-## Creating Wizard `createWizard()`
-This function will build upon the `createRangedBaseNPC()` function and adds the specific animation and projectiles. Wizards are able to deflect projectiles using `createDeflectingWizard`.
 
-```java
-Entity wizard = createRangedBaseNPC();
-    BaseEnemyConfig config = configs.xenoGrunt;
-    ArrayList<Melee> melee = new ArrayList<>(Arrays.asList(PredefinedWeapons.sword, PredefinedWeapons.kick));
-    // tester projectiles
-    ArrayList<ProjectileConfig> projectiles = new ArrayList<>(Arrays.asList(PredefinedWeapons.fireBall, PredefinedWeapons.frostBall));
-    ArrayList<Currency> drops = new ArrayList<>();
-wizard
-            .addComponent(new CombatStatsComponent(config.fullHeath, config.baseAttack, drops, melee, projectiles))
-            .addComponent(animator)
-            .addComponent(new WizardAnimationController());
-
-public static Entity createDeflectWizard() {
-    Entity deflectWizard = createWizard();
-    deflectWizard.addComponent(new DeflectingComponent(
-        PhysicsLayer.PROJECTILE, PhysicsLayer.TOWER, 10));
-
-    return deflectWizard;
-  }
-```
-
-Animations for Wizard:
-![Attack2](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/ce8a8e77-57b3-4aed-9c1a-cbfcabd9e2f1)
-![Run](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/428cccdc-eabc-4567-afe7-fab45c889c58)
-![Death](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/dc4a7a6c-503d-4eb4-9a13-5bb05e2b7222)
 
 ## Creating Necromancer `createNecromancer()`
 This function will build upon the `createBaseNPC()` function and add the specific animation and projectiles. 
@@ -233,6 +143,8 @@ public static Entity createNecromancer(int health) {
 ```
 ![Necromancer_creativekind-Sheet](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/6832bae3-fddb-4f37-9e4c-5bf9c864b048)
 
+
+# Special Feature Mobs
 ## Creating NightBorne `createNightBorne()`
 This function will build upon the `createBaseNPC()` function and adds the specific animation and projectiles. NightBornes are able to split into multiple night bornes using `createSplittingNightBorne`.
 ```java
@@ -269,3 +181,98 @@ public static Entity createSplittingNightBorne(int health) {
 ```
 ![NightBorne](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/981572eb-f86b-41df-9250-6052a7dabb63)
 
+
+
+## Creating Wizard `createWizard()`
+This function will build upon the `createRangedBaseNPC()` function and adds the specific animation and projectiles. Wizards are able to deflect projectiles using `createDeflectingWizard`.
+
+```java
+Entity wizard = createRangedBaseNPC();
+    BaseEnemyConfig config = configs.xenoGrunt;
+    ArrayList<Melee> melee = new ArrayList<>(Arrays.asList(PredefinedWeapons.sword, PredefinedWeapons.kick));
+    // tester projectiles
+    ArrayList<ProjectileConfig> projectiles = new ArrayList<>(Arrays.asList(PredefinedWeapons.fireBall, PredefinedWeapons.frostBall));
+    ArrayList<Currency> drops = new ArrayList<>();
+wizard
+            .addComponent(new CombatStatsComponent(config.fullHeath, config.baseAttack, drops, melee, projectiles))
+            .addComponent(animator)
+            .addComponent(new WizardAnimationController());
+
+public static Entity createDeflectWizard() {
+    Entity deflectWizard = createWizard();
+    deflectWizard.addComponent(new DeflectingComponent(
+        PhysicsLayer.PROJECTILE, PhysicsLayer.TOWER, 10));
+
+    return deflectWizard;
+  }
+```
+
+Animations for Wizard:
+![Attack2](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/ce8a8e77-57b3-4aed-9c1a-cbfcabd9e2f1)
+![Run](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/428cccdc-eabc-4567-afe7-fab45c889c58)
+![Death](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/dc4a7a6c-503d-4eb4-9a13-5bb05e2b7222)
+
+
+## Creating WaterSlime `createBaseWaterSlime()`
+This function will build upon the `createMeleeBaseNPC()` function and adds the specific animation and projectiles. Water slimes are able to split once dead using `createSplittingWaterSlimes()`.
+
+```java
+Entity waterSlime = createMeleeBaseNPC();
+    BaseEnemyConfig config = configs.xenoGrunt;
+    ArrayList<Melee> melee = new ArrayList<>(Arrays.asList(PredefinedWeapons.sword, PredefinedWeapons.kick));
+    // tester projectiles
+    ArrayList<ProjectileConfig> projectiles = new ArrayList<>(Arrays.asList(PredefinedWeapons.fireBall, PredefinedWeapons.frostBall));
+    ArrayList<Currency> drops = new ArrayList<>();
+waterSlime
+            .addComponent(new CombatStatsComponent(config.fullHeath, config.baseAttack, drops, melee, projectiles))
+            .addComponent(animator)
+            .addComponent(new WaterSlimeAnimationController());
+
+public static Entity createSplittingWaterSlime() {
+    Entity splitWaterSlime = createBaseWaterSlime()
+
+        .addComponent(new SplitMoblings(7, 0.5f));
+        
+    return splitWaterSlime;
+  }
+```
+
+Animations for Water Slime:
+![slime-move-0](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/4fbc7f4b-db81-4d63-b322-8e97788c5ed6)
+![slime-move-1](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/b32cfe65-97c5-4f55-9ba9-98850bca79ac)
+![slime-move-2](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/181a923b-5976-4a6a-9b3f-209428d7cbc0)
+![slime-move-3](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/44daa01a-31d2-40ff-8529-6f5bc9c4dd41)
+![slime-die-0](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/baf49bb1-1730-4467-a559-a51a9d34d05d)
+![slime-die-1](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/e83573fb-cfee-408a-95d3-068a63a09446)
+![slime-die-2](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/ee7120c1-62c8-405a-a041-7f4531532a56)
+
+## Creating DragonKnight `createDragonKnight()`
+This function will build upon the `createMeleeBaseNPC()` function and adds the specific animation and projectiles. DragonKnight is able to dodge projectiles using `createDodgingDragonKnight()`.
+
+
+```java
+Entity dragonKnight = createMeleeBaseNPC();
+    BaseEnemyConfig config = configs.xenoGrunt;
+    ArrayList<Melee> melee = new ArrayList<>(Arrays.asList(PredefinedWeapons.sword, PredefinedWeapons.kick));
+    // tester projectiles
+    ArrayList<ProjectileConfig> projectiles = new ArrayList<>(Arrays.asList(PredefinedWeapons.fireBall, PredefinedWeapons.frostBall));
+    ArrayList<Currency> drops = new ArrayList<>();
+dragonKnight
+            .addComponent(new CombatStatsComponent(config.fullHeath, config.baseAttack, drops, melee, projectiles))
+            .addComponent(animator)
+            .addComponent(new DragonKnightAnimationController());
+
+public static Entity createDodgingDragonKnight() {
+    Entity fireWorm = createDragonKnight();
+
+    fireWorm.addComponent(new DodgingComponent(PhysicsLayer.PROJECTILE, 0.25f));
+   fireWorm.getComponent(AITaskComponent.class).addTask(new MobDodgeTask(new Vector2(2f, 2f), 2f, 5));
+
+    return fireWorm;
+  }
+```
+Animations for DragonKnight:
+
+![dragon_knight_run](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/a0b138c6-dd9a-43f4-bb59-b49d5b0f5510)
+![dragon_knight_attack_1](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/89062d2e-53d3-42a5-b05d-fc57d3d12bcd)
+![dragon_knight_death](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/887d38eb-0133-4992-9425-bc08d876e2a3)
