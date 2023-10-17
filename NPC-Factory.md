@@ -365,4 +365,8 @@ Split Rocky is one of the special feature mobs of the fire planet.
 ```
 Animations for Rocky:
 
-![Fire Elemental Sprite](https://github.com/UQcsse3200/2023-studio-3/assets/140469892/f4cc8e58-6e0c-4521-bff4-ec20660b1a8d)
+![fire_split_move5](https://github.com/UQcsse3200/2023-studio-3/assets/140469892/851d19aa-b9c9-4b32-97f3-ed626a789ffc)
+![fire_split_move4](https://github.com/UQcsse3200/2023-studio-3/assets/140469892/377037c3-ca58-48fc-9ca5-fd54f4accc99)
+![fire_split_move3](https://github.com/UQcsse3200/2023-studio-3/assets/140469892/d607f9d3-d1bf-410d-baba-422a3b007b46)
+![fire_split_move1](https://github.com/UQcsse3200/2023-studio-3/assets/140469892/1a898969-031a-4009-95cf-6aac1c43d50f)
+
