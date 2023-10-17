@@ -1,6 +1,6 @@
 ## Introduction
 
-The NPC Factory is responsible for creating the different mobs on the different planets. This includes the Fireworm, DragonKnight, Skeleton, Wizard, Water slime, Water Queen & ArcaneArcher.  
+The NPC Factory is responsible for creating the different mobs on the different planets. This includes the Fireworm, Necromancer, Skeleton, Wizard, Coat & Water Queen. Special Feature Mobs include WaterSlime, Night Borne, ArcaneArcher, DragonKnight, FireWizard & Wizard. 
 
 Here is the life cycle of an Arcane Archer visualised with a sequence diagram
 ![image](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/0ae38f0f-2434-4b4e-828d-ab61fa4dc0e9)
