@@ -20,12 +20,25 @@ Making these guidelines the standard we got the following result for each extern
 
 ## MainMenuScreen
 ![image](https://github.com/UQcsse3200/2023-studio-3/assets/140365709/8b4d9e5b-bd05-4e7b-9925-3345d134d342)
+* Background appears in place.
+* Sprites of celestial bodies appear in place.
+* Background & sprite remain in sync even after resolution change and minimising and maximising. 
+* Buttons appear in place and work as intended. 
 
 ## LevelSelectScreen
 ![image](https://github.com/UQcsse3200/2023-studio-3/assets/140365709/5511992e-c192-45c9-8b5b-9896b93b3ee8)
+* Background appears in place.
+* Sprites of planets (levels) appear in place.
+* Background & sprite remain in sync even after resolution change and minimising and maximising. 
+* Unlocked planets are clikable.
+* Planet description & borders comes up when mouse is hovered over them.
+* To verify level lock mechanism, win & lose conditions were modified in `MainGameScreen`, to trigger one of these conditions, and therefore trigger one of `WinningScreen`, `NextLevelScreen` and `LoosingScreen`, as soon as the level was clicked. This also proved to be a time effective approach.
 
 ## SettingsScreen
 ![image](https://github.com/UQcsse3200/2023-studio-3/assets/140365709/2313a0a9-8cc5-49d6-a0fd-1dc9cebd830a)
+* Background appears in place.
+* Background remain in sync even after resolution change and minimising and maximising. 
+* Buttons appear in place and work as intended. 
 
 ## WinScreen(level)
 ![image](https://github.com/UQcsse3200/2023-studio-3/assets/140461576/ed793baf-0baf-4930-9cf7-07bf1eab0cbf)
