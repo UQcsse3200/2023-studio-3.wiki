@@ -101,6 +101,39 @@ Animations for Wizard:
 ![Run](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/428cccdc-eabc-4567-afe7-fab45c889c58)
 ![Death](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/dc4a7a6c-503d-4eb4-9a13-5bb05e2b7222)
 
+## Creating Coat `createCoat()`
+This function will build upon the `createMeleeBaseNPC()` function and adds the specific animation 
+```java
+  public static Entity createCoat(int health) {
+    Entity coat = createBaseNPC();
+    ArrayList<Currency> drops = new ArrayList<>();
+
+    AnimationRenderComponent animator =
+            new AnimationRenderComponent(
+                    ServiceLocator.getResourceService().getAsset("images/mobs/coat.atlas", TextureAtlas.class));
+    animator.addAnimation("coat_run", 0.1f, Animation.PlayMode.LOOP);
+    animator.addAnimation("coat_attack", 0.1f);
+    animator.addAnimation("coat_death", 0.1f);
+    animator.addAnimation("default", 0.1f);
+
+    AITaskComponent aiTaskComponent = new AITaskComponent()
+            .addTask(new MobTask(MobType.COAT));
+
+    coat
+            .addComponent(new CombatStatsComponent(health, 0, drops))
+            .addComponent(animator)
+            .addComponent(new CoatAnimationController())
+            .addComponent(aiTaskComponent);
+
+    coat.getComponent(HitboxComponent.class).setAsBoxAligned(new Vector2(.3f, .5f), PhysicsComponent.AlignX.RIGHT, PhysicsComponent.AlignY.BOTTOM);
+    coat.getComponent(AnimationRenderComponent.class).scaleEntity();
+
+    return coat;
+  }
+```
+Animation for Coat:
+
+
 
 ## Creating WaterQueen `createWaterQueen()`
 This function will build upon the `createRangedBaseNPC()` function and adds the specific animation and projectiles. Water Queens are able to shoot towards the towers.
@@ -249,8 +282,54 @@ Animations for Water Slime:
 ![slime-die-1](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/e83573fb-cfee-408a-95d3-068a63a09446)
 ![slime-die-2](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/ee7120c1-62c8-405a-a041-7f4531532a56)
 
+## Creating Dodging Arcane Archer `createDodgingArcaneArcher()`
+Arcane Archer is able to dodge incoming projectiles by moving up or down the map. 
+```java
+  public static Entity createArcaneArcher(int health) {
+    Entity coat = createBaseNPC();
+    ArrayList<Currency> drops = new ArrayList<>();
+
+    AnimationRenderComponent animator =
+            new AnimationRenderComponent(
+                    ServiceLocator.getResourceService().getAsset("images/mobs/arcane_archer.atlas", TextureAtlas.class));
+    animator.addAnimation("arcane_archer_run", 0.1f, Animation.PlayMode.LOOP);
+    animator.addAnimation("arcane_archer_attack", 0.1f);
+    animator.addAnimation("arcane_archer_death", 0.1f);
+    animator.addAnimation("arcane_archer_dodge", 0.1f);
+    animator.addAnimation("default", 0.1f);
+
+    AITaskComponent aiTaskComponent = new AITaskComponent()
+            .addTask(new MobTask(MobType.ARCANE_ARCHER));
+
+    coat
+            .addComponent(new CombatStatsComponent(health, 0, drops))
+            .addComponent(animator)
+            .addComponent(new ArcaneArcherAnimationController())
+            .addComponent(aiTaskComponent);
+
+    coat.getComponent(HitboxComponent.class).setAsBoxAligned(new Vector2(.3f, .5f), PhysicsComponent.AlignX.RIGHT, PhysicsComponent.AlignY.BOTTOM);
+    coat.getComponent(AnimationRenderComponent.class).scaleEntity();
+
+    return coat;
+  }
+
+  public static Entity createDodgingArcaneArcher(int health) {
+    Entity dodgeKnight = createArcaneArcher(health);
+
+    dodgeKnight.addComponent(new DodgingComponent(PhysicsLayer.PROJECTILE, 0.25f));
+    // dodgeKnight.getComponent(AITaskComponent.class).addTask(new MobDodgeTask(new Vector2(2f, 2f), 2f, 5));
+    dodgeKnight.getComponent(AITaskComponent.class).
+    addTask(new MobDodgeTask(MobType.DRAGON_KNIGHT, 5));
+    PhysicsUtils.setScaledCollider(dodgeKnight, 0.3f, 0.7f);
+    dodgeKnight.setScale(0.3f, 0.7f);
+
+    return dodgeKnight;
+  }
+```
+Animation for Arcane Archer:
+
 ## Creating DragonKnight `createDragonKnight()`
-This function will build upon the `createMeleeBaseNPC()` function and adds the specific animation and projectiles. DragonKnight is able to dodge projectiles using `createDodgingDragonKnight()`.
+This function will build upon the `createMeleeBaseNPC()` function and adds the specific animation. DragonKnight is able to dodge projectiles using `createDodgingDragonKnight()`.
 
 
 ```java
