@@ -7,6 +7,7 @@
 * [Mob Boss Factory](Mob-Boss-Factory)
 * [NPC Factory](NPC-Factory)
 * [Pause Menu Factory](Pause-Menu-Factory)
+* [Wave Factory](WaveFactory)
 
 # Components
 **All the newly added components for entities are mentioned below:**
