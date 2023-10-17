@@ -86,6 +86,7 @@
 # Services
 
 * [GameEndService](Game-End-Service)
+* [WaveService](WaveService)
 
 # In-Game Elements
 
