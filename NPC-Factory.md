@@ -327,6 +327,8 @@ Arcane Archer is able to dodge incoming projectiles by moving up or down the map
   }
 ```
 Animation for Arcane Archer:
+![spritesheet](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/db5b94ad-bce2-4f69-90bf-8c8f320a803d)
+
 
 ## Creating DragonKnight `createDragonKnight()`
 This function will build upon the `createMeleeBaseNPC()` function and adds the specific animation. DragonKnight is able to dodge projectiles using `createDodgingDragonKnight()`.
