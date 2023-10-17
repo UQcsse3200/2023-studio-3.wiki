@@ -1,5 +1,5 @@
 # Description
-The wave slider is a bar that displays the total progress made on that planet. It visualizes the mobs killed so far (green) and the remaining mobs (red) separated by a slider.
+The Wave Slider displays the total progress made on that planet. It visualizes the mobs killed so far (green) and the remaining mobs (red) separated by a slider.
 ![image](https://github.com/UQcsse3200/2023-studio-3/assets/65392157/ef0af1e0-b63d-41fb-b532-1dde9b19b423)
 
 # Functionality
