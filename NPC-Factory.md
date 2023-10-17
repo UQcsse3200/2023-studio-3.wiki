@@ -202,6 +202,7 @@ Animations for Wizard:
 ![Death](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/dc4a7a6c-503d-4eb4-9a13-5bb05e2b7222)
 
 ## Creating Necromancer `createNecromancer()`
+This function will build upon the `createBaseNPC()` function and add the specific animation and projectiles. 
 ```java
 public static Entity createNecromancer(int health) {
     Entity necromancer = createBaseNPC();
@@ -233,6 +234,7 @@ public static Entity createNecromancer(int health) {
 ![Necromancer_creativekind-Sheet](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/6832bae3-fddb-4f37-9e4c-5bf9c864b048)
 
 ## Creating NightBorne `createNightBorne()`
+This function will build upon the `createBaseNPC()` function and adds the specific animation and projectiles. NightBornes are able to split into multiple night bornes using `createSplittingNightBorne`.
 ```java
 public static Entity createNightBorne(int health) {
     Entity nightBorne = createBaseNPC();
@@ -259,6 +261,10 @@ public static Entity createNightBorne(int health) {
     nightBorne.getComponent(AnimationRenderComponent.class).scaleEntity();
 
     return nightBorne;
+  }
+
+public static Entity createSplittingNightBorne(int health) {
+    return createNightBorne(health).addComponent(new SplitMoblings(MobType.NIGHT_BORNE, 7, 0.5f));
   }
 ```
 ![NightBorne](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/981572eb-f86b-41df-9250-6052a7dabb63)
