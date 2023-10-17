@@ -201,7 +201,7 @@ Animations for Wizard:
 ![Run](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/428cccdc-eabc-4567-afe7-fab45c889c58)
 ![Death](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/dc4a7a6c-503d-4eb4-9a13-5bb05e2b7222)
 
-## Creating ArcaneArcher `createArcaneArcher()`
+## Creating Necromancer `createNecromancer()`
 ```java
 public static Entity createNecromancer(int health) {
     Entity necromancer = createBaseNPC();
