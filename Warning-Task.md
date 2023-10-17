@@ -1,7 +1,7 @@
 # Description
 The WarningTask is ran for 3 seconds to allow the WarningComponent to display an incoming mob warning.
 # Functionality
-The starting time is stored in a ```long startTime``` variable. With every update, the task updates the owner's ```WarningComponent```, checks for the 3 seconds limit, and exits along with the component using the following methodology:
+The starting time is stored in a ```long startTime``` variable. With every update, the task updates the owner's ```WarningComponent```, checks for the 3 second limit, and exits along with the component using the following methodology:
 
 ```
 public void update() {
