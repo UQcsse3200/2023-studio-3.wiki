@@ -131,8 +131,7 @@ This function will build upon the `createMeleeBaseNPC()` function and adds the s
     return coat;
   }
 ```
-Animation for Coat:
-
+![Fullmain](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/708d24dc-a5c0-40d1-a6a2-bb31b6061cdb)
 
 
 ## Creating WaterQueen `createWaterQueen()`
