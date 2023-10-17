@@ -47,3 +47,29 @@ Toggles whether the game is paused or not, to keep track of how long the game is
 ## totalMobs()
 Retrieve the total number of mobs for the entire level.
 
+#Testing Plan
+The most important members of WaveService currently have each have simple tests to check functionality. These members are pretty essential to the UI elements of the game and user experience and thus testing was incredibly important.
+
+## setUp() Test
+This test sets up the WaveService and the services needed for it. Mocks several classes and registers needed services.
+
+## testSetWaveCount() Test
+This test checks the functionality of the setter method of waveCount in the WaveService. This is very important for the wave display UI element on the players screen.
+
+## testSetLevelCompleted() Test
+This test checks the functionality of letting the service know that the level is completed. This is also very important for gameplay as it is required for the game to end or the next level to start. That's why this methods functionality is tested.
+
+## testSetNextLane() Test
+This test checks the functionality of the set next lane method which will let the player know, using UI elements, what lane a mob will spawn next in. It's an important part of gameplay and that's why this method has been tested.
+
+## testToggleDelay() Test
+This test checks the functionality of the delay skipping part of the game. Players can choose to skip the delay at the start of each wave and that's what this method of the service is used for. It's importance is why we chose to test this method.
+
+## testSetTotalMobs() Test
+This test checks the functionality of setting the total mobs that will be present in a wave. This is important for the UI elements of the game and letting a player know how many mobs will spawn in total in a wave.
+
+## testToggleGamePaused() Test
+This test is important as it checks the functionality of pausing a wave when the game is paused itself. The service is used to pause the level when the game is paused. That's why this method was tested.
+
+
+
