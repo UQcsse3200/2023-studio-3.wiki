@@ -7,7 +7,6 @@ Engineer input is handled in the `EngineerInputComponent`, a class which listens
 There a some engineer related classes, namely: 
 - [EngineerInputComponent](https://github.com/UQcsse3200/2023-studio-3/wiki/Engineer-Input-Component): Handling user input relating to engineers
 - [EngineerFactory](https://github.com/UQcsse3200/2023-studio-3/wiki/Engineer-Factory): Builds the engineers from a base entity
-- `EngineerMenuComponent`: The menu for the engineer's actions
 - [GameEndService](https://github.com/UQcsse3200/2023-studio-3/wiki/Game-End-Service): The service which checks if the game is ended (when total engineers is 0)
 - [EngineerCombatTask](https://github.com/UQcsse3200/2023-studio-3/wiki/Engineer-Combat-Task) - The task dealing with engineers in combat.
 - [HumanWanderTask](https://github.com/UQcsse3200/2023-studio-3/wiki/Human-Wander-Task) - The task dealing with Human movement, acting as a controller.
@@ -17,3 +16,6 @@ There a some engineer related classes, namely:
 
 ## UML
 ![image](https://github.com/UQcsse3200/2023-studio-3/assets/104761532/92a52a73-c3e8-4658-8a96-7fd5a248e2cb)
+![Engineer UML](https://github.com/UQcsse3200/2023-studio-3/assets/140460160/682c3c5f-b584-480b-807f-e6bb8372af24)
+
+
