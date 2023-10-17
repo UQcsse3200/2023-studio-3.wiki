@@ -279,3 +279,89 @@ Animations for DragonKnight:
 ![dragon_knight_run](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/a0b138c6-dd9a-43f4-bb59-b49d5b0f5510)
 ![dragon_knight_attack_1](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/89062d2e-53d3-42a5-b05d-fc57d3d12bcd)
 ![dragon_knight_death](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/887d38eb-0133-4992-9425-bc08d876e2a3)
+
+
+## Creating Deflecting FireWizard `createFirewizard()`
+Deflecting FireWizard is one of the special feature mobs of the fire planet. 
+
+```java
+public static Entity createFirewizard(int health) {
+    Entity Firewizard = createBaseNPC();
+    ArrayList<Currency> drops = new ArrayList<>();
+
+    AnimationRenderComponent animator =
+            new AnimationRenderComponent(
+                    ServiceLocator.getResourceService().getAsset("images/mobs/firewizard.atlas", TextureAtlas.class));
+    animator.addAnimation("firewizard_move", 0.1f, Animation.PlayMode.LOOP);
+    animator.addAnimation("firewizard_attack", 0.1f);
+    animator.addAnimation("firewizard_death", 0.1f);
+    animator.addAnimation("default", 0.1f);
+
+    AITaskComponent aiTaskComponent = new AITaskComponent()
+            .addTask(new MobTask(MobType.FIREWIZARD));
+
+    Firewizard
+            .addComponent(new CombatStatsComponent(health, 0, drops))
+            .addComponent(animator)
+            .addComponent(new FirewizardAnimationController())
+            .addComponent(aiTaskComponent);
+
+    Firewizard.getComponent(HitboxComponent.class).setAsBoxAligned(new Vector2(.3f, .5f), PhysicsComponent.AlignX.RIGHT, PhysicsComponent.AlignY.BOTTOM);
+    Firewizard.getComponent(AnimationRenderComponent.class).scaleEntity();
+
+    return Firewizard;
+  }
+
+public static Entity createDeflectFireWizard(int health) {
+    Entity deflectWizard = createFirewizard(health);
+    deflectWizard.addComponent(new DeflectingComponent(
+            PhysicsLayer.PROJECTILE, PhysicsLayer.TOWER, 10));
+
+    return deflectWizard;
+  }
+```
+
+Animation for FireWizard:
+![Attack](https://github.com/UQcsse3200/2023-studio-3/assets/140469892/3ea0fdd5-0cbe-4287-9333-eb7aa05d4299)
+![Death](https://github.com/UQcsse3200/2023-studio-3/assets/140469892/243abdb5-6957-4432-955b-bbeee20c67da)
+![Move](https://github.com/UQcsse3200/2023-studio-3/assets/140469892/2d437dad-45f9-4cc3-9c3b-cb8e141f6469)
+
+## Creating Split Rocky `createSplitRocky()`
+Split Rocky is one of the special feature mobs of the fire planet. 
+```java
+  public static Entity createRocky(int health) {
+    Entity coat = createBaseNPC();
+    ArrayList<Currency> drops = new ArrayList<>();
+
+    AnimationRenderComponent animator =
+            new AnimationRenderComponent(
+                    ServiceLocator.getResourceService().getAsset("images/mobs/rocky.atlas", TextureAtlas.class));
+    animator.addAnimation("rocky_move", 0.1f, Animation.PlayMode.LOOP);
+    animator.addAnimation("rocky_attack", 0.1f);
+    animator.addAnimation("night_borne_death", 0.1f);
+    animator.addAnimation("default", 0.1f);
+
+    AITaskComponent aiTaskComponent = new AITaskComponent()
+            .addTask(new MobTask(MobType.NIGHT_BORNE));
+
+    coat
+            .addComponent(new CombatStatsComponent(health, 0, drops))
+            .addComponent(animator)
+            .addComponent(new RockyAnimationController())
+            .addComponent(aiTaskComponent);
+
+    coat.getComponent(HitboxComponent.class).setAsBoxAligned(new Vector2(.3f, .5f), PhysicsComponent.AlignX.RIGHT, PhysicsComponent.AlignY.BOTTOM);
+    coat.getComponent(AnimationRenderComponent.class).scaleEntity();
+
+    return coat;
+  }
+   public static Entity createSplittingRocky(int health) {
+    Entity splitRocky = createRocky(health)
+
+            .addComponent(new SplitMoblings(MobType.ROCKY, 7, 0.5f));
+
+    return splitRocky;
+  }
+```
+Animations for Rocky:
+![Fire Elemental Sprite](https://github.com/UQcsse3200/2023-studio-3/assets/140469892/f4cc8e58-6e0c-4521-bff4-ec20660b1a8d)
