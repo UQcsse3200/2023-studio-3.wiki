@@ -228,6 +228,38 @@ public static Entity createNecromancer(int health) {
     necromancer.getComponent(AnimationRenderComponent.class).scaleEntity();
 
     return necromancer;
+}
 ```
 ![Necromancer_creativekind-Sheet](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/6832bae3-fddb-4f37-9e4c-5bf9c864b048)
+
+## Creating NightBorne `createNightBorne()`
+```java
+public static Entity createNightBorne(int health) {
+    Entity nightBorne = createBaseNPC();
+    ArrayList<Currency> drops = new ArrayList<>();
+
+    AnimationRenderComponent animator =
+            new AnimationRenderComponent(
+                    ServiceLocator.getResourceService().getAsset("images/mobs/night_borne.atlas", TextureAtlas.class));
+    animator.addAnimation("night_borne_run", 0.1f, Animation.PlayMode.LOOP);
+    animator.addAnimation("night_borne_attack", 0.1f);
+    animator.addAnimation("night_borne_death", 0.1f);
+    animator.addAnimation(DEFAULT, 0.1f);
+
+    AITaskComponent aiTaskComponent = new AITaskComponent()
+            .addTask(new MobTask(MobType.NIGHT_BORNE));
+
+    nightBorne
+            .addComponent(new CombatStatsComponent(health, 0, drops))
+            .addComponent(animator)
+            .addComponent(new NightBorneAnimationController())
+            .addComponent(aiTaskComponent);
+
+    nightBorne.getComponent(HitboxComponent.class).setAsBoxAligned(new Vector2(.3f, .5f), PhysicsComponent.AlignX.RIGHT, PhysicsComponent.AlignY.BOTTOM);
+    nightBorne.getComponent(AnimationRenderComponent.class).scaleEntity();
+
+    return nightBorne;
+  }
+```
+![NightBorne](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/981572eb-f86b-41df-9250-6052a7dabb63)
 
