@@ -78,6 +78,7 @@
 * [gamecutscenescreen](gamecutscenescreen) 
 * [Helpscreen](Helpscreen) 
 * [Loadingscreen](Loadingscreen)
+* [LevelLock on LevelSelectScreen](LevelLock-on-LevelSelectScreen)
 
 **Mobs (Team 4)**
 * [Mob Wander Task](MobWanderTask)
