@@ -47,7 +47,7 @@ Toggles whether the game is paused or not, to keep track of how long the game is
 ## totalMobs()
 Retrieve the total number of mobs for the entire level.
 
-#Testing Plan
+# Testing Plan
 The most important members of WaveService currently have each have simple tests to check functionality. These members are pretty essential to the UI elements of the game and user experience and thus testing was incredibly important.
 
 ## setUp() Test
