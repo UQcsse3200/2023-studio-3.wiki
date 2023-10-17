@@ -7,11 +7,15 @@ Tower selection is done via the `CurrencyService`, in which the tower type to be
 
 ## The Menu
 
-The menu takes the form of five buttons arranged in a row at the top of the screen, and labeled with the tower names that were selected by the player
+The menu takes the form of five buttons arranged in a row at the top of the screen, and labeled with the tower names and tower sprites that were selected by the player
 
-![image](https://github.com/UQcsse3200/2023-studio-3/assets/111224176/334c4f84-11ab-40ed-8d0e-0e67a30b8506)
+![buildMenuclose](https://github.com/UQcsse3200/2023-studio-3/assets/111224176/1059b041-4cb5-4370-851e-bfbf07fe228e)
 
-If the player did not select towers in the pre-game turret select screen, the build menu will be populated with a default set of tower types, which are defined in `UIElementsDisplay.java` in the `addActors()` method
+These buttons will be populated as a result of the players selections in the Turret Selection screen
+
+![towerSelect](https://github.com/UQcsse3200/2023-studio-3/assets/111224176/6de17415-7a5b-488e-85a5-0e1961a6d972)
+
+If the player does not select towers in the pre-game turret select screen, the build menu will be populated with a default set of tower types, which are defined in `UIElementsDisplay.java` in the `addActors()` method
 
 ```
 TowerType[] defaultTowers = {
@@ -23,10 +27,9 @@ TowerType[] defaultTowers = {
         };
 ```
 
-Each of the buttons in `UIElementsDisplay` has an associated listener. When a button is clicked, the towerType is toggled in `CurrencyService`. Any subsequent mouse clicks on unoccupied tiles in the map area will cause an attempt at instantiating the selected tower. If the tile is not occupied by a mob, tower or engineer, and if the scrap balance is sufficient, a new tower entity will be created and registered with the `EntityService`, resulting in the tower spawning at the selected location. The cost of the tower is then decremented from the balance, and the currency display is updated to suit.
+Each of the buttons in `UIElementsDisplay` has an associated listener. When a button is clicked, the towerType is toggled in `CurrencyService`. Any subsequent mouse clicks on unoccupied tiles in the map area will cause an attempt at instantiating the selected tower. If the tile is not occupied by a tower or engineer, and if the scrap balance is sufficient, a new tower entity will be created and registered with the `EntityService`, resulting in the tower spawning at the selected location. The cost of the tower is then decremented from the balance, and the currency display is updated to suit.
 
-![build_menu](https://github.com/UQcsse3200/2023-studio-3/assets/111224176/7efed445-581e-4965-9bb1-38109cb71c58)
-
+![buildMenu](https://github.com/UQcsse3200/2023-studio-3/assets/111224176/f2947f90-610b-4011-9ff7-61c241df4186)
 
 ## UML Diagram
 The following UML diagram represents class structure of the BuildInputComponent
