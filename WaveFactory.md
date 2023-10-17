@@ -14,16 +14,30 @@ waves.getEvents().addListener("spawnWave", this::spawnMob);
 This method is responsible for defining the appropriate inputs to create the waves for a level. When the level begins, it will detect the planet selected and will generate the appropriate waves for the planet.
 
 ### createLevel()
-The purpose of this method is to construct the levels randomly to ensure a unique experience for every wave. Based on which level is selected in `createWaves()`, different difficulties are constructed relating to each level/planet:
-* 1 -> easy, water planet, 5 waves, start wave of 5, final wave of 9 mobs and 1 boss
-* 2 -> medium, magic planet, 10 waves, start wave of 6, final wave of 15 mobs and 2 bosses
-* 3 -> hard, fire planet, 15 waves, start wave of 8 mobs, final wave of 22 mobs and 3 bosses
+The purpose of this function is to construct the level, based on the planet the user selects. To ensure that the waves increase in difficulty in as many ways as possible, the waves for the levels are constructed to distribute the abilities. The first wave of each planet is a melee, which will bring in different melee attacks over time, and later on phase in other abilities. The last wave of every planet is a boss with no minor mobs. 
+* 1 -> easy, water planet, 5 waves, start wave of 5
+* 2 -> medium, magic planet, 10 waves, start wave of 6
+* 3 -> hard, fire planet, 15 waves, start wave of 8 mobs
+
+The types of mobs are predefined for each wave, however the number of each is randomised to provide some uniqueness to each instance.
 
 As the difficulty increases the following occurs:
 * The health increment increases 
 * The number of mobs increases 
 * The number of waves increases
 
-On every 5th wave a boss is included such as 5th wave -> 1 boss, 10th wave -> 2 bosses and 15th wave -> 3 bosses. 
-For each of the levels it has been predefined a type as mentioned above such as water, magic or fiery, this is to group the type of mobs that spawn. The only shared mobs among each planet are the xenos. Depending on the defined level, the waves will be constructed of two different types of mobs selected from a predefined set of mobs so the aesthetic matches the planet.
+Note that the health of melee mobs are greater than ranged mobs since ranged causes more damage which melee have to reach their target before attacking. 
+
+### Wave Structure
+The table shows the structure of the mobs for each wave in each planet. The only variation that will occur is the proportions of each mob in the waves. There is a minimum of 2 entities for each type of mob per wave. 
+
+![image](https://github.com/UQcsse3200/2023-studio-3/assets/128573381/7c218224-4702-4b60-a182-87b2adbbdaa5) 
+
+### Planet Mobs
+The following table depicts all mobs that are included in the waves (excluding bosses), which planet they are assigned to, their type of combat and any special abilities if they have them. Top to bottom also indicates the order in which they are intended to be introduced based 
+on their ability difficulty. 
+
+![image](https://github.com/UQcsse3200/2023-studio-3/assets/128573381/27d3265a-0f5c-4392-a785-730fb169d504)
+
+
 
