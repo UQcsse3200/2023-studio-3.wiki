@@ -99,6 +99,7 @@ Due to the state of UI, it cannot be directly JUNIT/mockito tested. Here is a te
 - [x] Clicking a turret in the list when it exceeds the maximum correctly displays message.
 - [x] Hovering over a turret button displays it's correct tower name
 - [x] Hovering over a turret button displays it's correct description text
+- [x] Clicking a button makes a clicking sound
 - [x] Clicking a turret in the list when it exceeds the maximum correctly stops turrets from being added to the list.
 - [x] Clicking continue takes you to the main game screen
 
