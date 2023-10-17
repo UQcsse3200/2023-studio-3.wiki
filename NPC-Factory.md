@@ -68,6 +68,37 @@ Animations for Fireworm:
 ![Death](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/f6cf9c5d-6aa6-4138-b46b-901d75176039)
 
 
+
+## Creating Wizard `createWizard()`
+This function will build upon the `createRangedBaseNPC()` function and adds the specific animation and projectiles. Wizards are able to deflect projectiles using `createDeflectingWizard`.
+
+```java
+Entity wizard = createRangedBaseNPC();
+    BaseEnemyConfig config = configs.xenoGrunt;
+    ArrayList<Melee> melee = new ArrayList<>(Arrays.asList(PredefinedWeapons.sword, PredefinedWeapons.kick));
+    // tester projectiles
+    ArrayList<ProjectileConfig> projectiles = new ArrayList<>(Arrays.asList(PredefinedWeapons.fireBall, PredefinedWeapons.frostBall));
+    ArrayList<Currency> drops = new ArrayList<>();
+wizard
+            .addComponent(new CombatStatsComponent(config.fullHeath, config.baseAttack, drops, melee, projectiles))
+            .addComponent(animator)
+            .addComponent(new WizardAnimationController());
+
+public static Entity createDeflectWizard() {
+    Entity deflectWizard = createWizard();
+    deflectWizard.addComponent(new DeflectingComponent(
+        PhysicsLayer.PROJECTILE, PhysicsLayer.TOWER, 10));
+
+    return deflectWizard;
+  }
+```
+
+Animations for Wizard:
+![Attack2](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/ce8a8e77-57b3-4aed-9c1a-cbfcabd9e2f1)
+![Run](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/428cccdc-eabc-4567-afe7-fab45c889c58)
+![Death](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/dc4a7a6c-503d-4eb4-9a13-5bb05e2b7222)
+
+
 ## Creating WaterQueen `createWaterQueen()`
 This function will build upon the `createRangedBaseNPC()` function and adds the specific animation and projectiles. Water Queens are able to shoot towards the towers.
 ```java
@@ -180,37 +211,6 @@ public static Entity createSplittingNightBorne(int health) {
   }
 ```
 ![NightBorne](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/981572eb-f86b-41df-9250-6052a7dabb63)
-
-
-
-## Creating Wizard `createWizard()`
-This function will build upon the `createRangedBaseNPC()` function and adds the specific animation and projectiles. Wizards are able to deflect projectiles using `createDeflectingWizard`.
-
-```java
-Entity wizard = createRangedBaseNPC();
-    BaseEnemyConfig config = configs.xenoGrunt;
-    ArrayList<Melee> melee = new ArrayList<>(Arrays.asList(PredefinedWeapons.sword, PredefinedWeapons.kick));
-    // tester projectiles
-    ArrayList<ProjectileConfig> projectiles = new ArrayList<>(Arrays.asList(PredefinedWeapons.fireBall, PredefinedWeapons.frostBall));
-    ArrayList<Currency> drops = new ArrayList<>();
-wizard
-            .addComponent(new CombatStatsComponent(config.fullHeath, config.baseAttack, drops, melee, projectiles))
-            .addComponent(animator)
-            .addComponent(new WizardAnimationController());
-
-public static Entity createDeflectWizard() {
-    Entity deflectWizard = createWizard();
-    deflectWizard.addComponent(new DeflectingComponent(
-        PhysicsLayer.PROJECTILE, PhysicsLayer.TOWER, 10));
-
-    return deflectWizard;
-  }
-```
-
-Animations for Wizard:
-![Attack2](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/ce8a8e77-57b3-4aed-9c1a-cbfcabd9e2f1)
-![Run](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/428cccdc-eabc-4567-afe7-fab45c889c58)
-![Death](https://github.com/UQcsse3200/2023-studio-3/assets/108577988/dc4a7a6c-503d-4eb4-9a13-5bb05e2b7222)
 
 
 ## Creating WaterSlime `createBaseWaterSlime()`
