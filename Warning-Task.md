@@ -6,8 +6,8 @@ The starting time is stored in a ```long startTime``` variable. With every updat
 ```
 public void update() {
     owner.getEntity().getComponent(WarningComponent.class).update();
-        if (ServiceLocator.getTimeSource().getTime() > startTime + 3000) {
-    owner.getEntity().dispose();
+    if (ServiceLocator.getTimeSource().getTime() > startTime + 3000) {
+        owner.getEntity().dispose();
     }
 }
 ```
