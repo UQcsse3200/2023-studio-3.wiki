@@ -15,6 +15,7 @@ There a some engineer related classes, namely:
 - [HumanAnimationController](https://github.com/UQcsse3200/2023-studio-3/wiki/HumanAnimationController) - Controller dealing with animations and movement.
 
 ## UML
+Updated UML (as of Sprint 4)
 ![Engineer Updated UML](https://github.com/UQcsse3200/2023-studio-3/assets/140460160/fbf299cd-9594-4a87-bb51-68e045f69999)
 
 
