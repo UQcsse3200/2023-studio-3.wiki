@@ -1,7 +1,7 @@
 # CameraShaker Wiki Documentation
 
 ## Introduction:
-The `CameraShaker` class provides a simple yet effective mechanism to implement a shake effect on any camera in the libGDX framework. This effect can be useful to emphasize events or actions in a game, such as explosions, collisions, or in this particular case, the spawning of a Boss mob. This class is loosely based on 'Mastering LibGDX Game Development' - Chapter 9 - Camera Shake. 
+The `CameraShaker` class provides a simple yet effective mechanism to implement a shake effect on any camera in the libGDX framework. This effect can be useful to emphasize events or actions in a game, such as explosions, collisions, or in this particular case, the spawning of each wave. This class is loosely based on 'Mastering LibGDX Game Development' - Chapter 9 - Camera Shake. 
 
 ## Attributes:
 
