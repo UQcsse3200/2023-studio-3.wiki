@@ -13,6 +13,7 @@
 **All the newly added components for entities are mentioned below:**
 * [Cost Component](Cost-Component)
 * [Effects Component and Collision Mechanics](Effects-Component-and-Collision-Mechanics)
+* [Effect Component](Effect-Component)
 * [Human Animation Controller](HumanAnimationController)
 * [Mobs Animation Controller](Mobs-Animation-Controller)
 * [Popup Menu Input Component](Popup-Menu-Input-Component)
@@ -84,6 +85,8 @@
 * [Mob Wander Task](MobWanderTask)
 * [Mob Attack Task](MobAttackTask)
 * [Mob Spawn Waves Task](Mob-SpawnWaveTask)
+* [Mob Task](Mob-Task)
+* [Mob Type](Mob-Type)
 
 **Waves (Team 4)**
 * [Wave Task](WaveTask)
