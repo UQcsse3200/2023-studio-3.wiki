@@ -51,7 +51,7 @@ Or use the simplified constructor for default values:
 CameraShaker shaker = new CameraShaker(cameraInstance);
 ```
 
-Whenever you want to start the camera shake, for instance, when the Boss mob spawns:
+Whenever you want to start the camera shake, for instance, when a wave gets spawned:
 
 ```java
 shaker.startShaking();
