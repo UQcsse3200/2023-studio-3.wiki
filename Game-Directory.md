@@ -8,6 +8,7 @@
 * [NPC Factory](NPC-Factory)
 * [Pause Menu Factory](Pause-Menu-Factory)
 * [Wave Factory](WaveFactory)
+* [Warning Factory](Warning-Factory)
 
 # Components
 **All the newly added components for entities are mentioned below:**
@@ -24,6 +25,7 @@
 * [Deflecting Component](Deflecting-Component)
 * [Dodging Component](Dodging-Component)
 * [Split Moblings](Split-Moblings)
+* [Warning Component](Warning-Component)
 
 # Mobs New Files
 **Change this section if better suited elsewhere.**
@@ -62,6 +64,9 @@
 * [Human Wander Task](Human-Wander-Task)
 * [Human Wait Task](Human-Wait-Task)
 * [Scanner Task](Scanner-Task)
+
+**UI (Team 2)**
+* [Warning Task](Warning-Task)
 
 **Maps (Team 2)**
 * [MapService](MapService)
