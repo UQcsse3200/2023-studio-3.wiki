@@ -86,4 +86,6 @@ Image for Ice Baby:
 
 
 ## Sequence diagram for Ice Baby
-iceBabySequence.pdf
+
+<img width="1270" alt="Screen Shot 2023-10-19 at 6 59 31 pm" src="https://github.com/UQcsse3200/2023-studio-3/assets/140469892/9937c557-404f-40a6-b46f-cbbd74767285">
+
