@@ -83,3 +83,7 @@ Additionally, it also adds `CombatStatsComponent()` to ensure the Ice Baby has h
 Image for Ice Baby: 
 
 ![2_atk](https://github.com/UQcsse3200/2023-studio-3/assets/140469892/4f60b1d7-1701-4040-97c6-27622ac46869)
+
+
+## Sequence diagram for Ice Baby
+iceBabySequence.pdf
