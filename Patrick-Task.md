@@ -21,6 +21,8 @@ aiTaskComponent.addTask(new PatrickTask());
 patrick.addComponent(aiTaskComponent);
 ```
 
+![IMG_0076](https://github.com/UQcsse3200/2023-studio-3/assets/86044792/95ee7053-8d76-479f-a1e8-7d4a38dcb388)
+
 ### State Management: `update()` and `changeState(PatrickState state)`
 The `update()` and `changeState(PatrickState state)` methods manage the Patrick Boss's states and transitions. These methods toggle between multiple states described by the `PatrickState` enum: [`IDLE`](#IDLE), [`APPEAR`](#APPEAR), [`ATTACK`](#ATTACK), [`WALK`](#WALK), [`HURT`](#HURT), [`SPELL`](#SPELL), and [`DEATH`](#DEATH).
 
