@@ -21,6 +21,7 @@ aiTaskComponent.addTask(new DemonBossTask());
 demon.addComponent(aiTaskComponent);
 ```
 
+![IMG_0075](https://github.com/UQcsse3200/2023-studio-3/assets/86044792/725f0e09-3260-4a7d-aa5f-4fc48bc8cf5f)
 ### State Management: `update()` and `changeState(DemonState state)`
 The `update()` and `changeState(DemonState state)` methods manage the Demon Boss's states and transitions. These methods toggle between multiple states described by the `DemonState` enum: [`TRANSFORM`](#TRANSFORM), [`IDLE`](#IDLE), [`SMASH`](#SMASH), [`BREATH`](#BREATH), [`CLEAVE`](#CLEAVE), [`TAKE_HIT`](#TAKE_HIT), [`CAST`](#CAST), [`WALK`](#WALK), and [`DEATH`](#DEATH).
 
@@ -68,7 +69,6 @@ The `update()` and `changeState(DemonState state)` methods manage the Demon Boss
 ##### DEATH
 - **Description**: This state is activated when the Demon Boss's health drops to zero.
 - **Behavior**: Flags Demon Boss for deletion once the death animation is finished and spawns [Slimey Boy](Mob-Boss-Factory#slimey-boy).
-![IMG_0075](https://github.com/UQcsse3200/2023-studio-3/assets/86044792/725f0e09-3260-4a7d-aa5f-4fc48bc8cf5f)
 
 ##### Constants and variables to be taken into consideration:
 ```java
