@@ -21,8 +21,11 @@ aiTaskComponent.addTask(new MobTask(MobType.SKELETON));
 skeleton.addComponent(aiTaskComponent);
 ```
 
+## Sequence Diagram
+![IMG_0077](https://github.com/UQcsse3200/2023-studio-3/assets/86044792/51c2564a-0448-410f-8c5e-cb3e7094e661)
+
 ## Methods
-## animate()
+### animate()
 This method handles all the animations and sounds for every general mob.
 
 ### changeState()
