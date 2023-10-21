@@ -50,6 +50,7 @@
 * [PatrickTask](Patrick-Task)
 * [PatrickTeleportTask](Patrick-Teleport-Task)
 * [IceBabyTask](Ice-Baby-Task)
+* [Mob Task](Mob-Task)
 
 **Towers (Team 2)**
 * [Tower Combat Task](Tower-Combat-Task)
@@ -91,7 +92,6 @@
 * [Mob Wander Task](MobWanderTask)
 * [Mob Attack Task](MobAttackTask)
 * [Mob Spawn Waves Task](Mob-SpawnWaveTask)
-* [Mob Task](Mob-Task)
 * [Mob Type](Mob-Type)
 
 **Waves (Team 4)**
