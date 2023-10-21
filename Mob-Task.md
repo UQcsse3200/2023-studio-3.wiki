@@ -20,3 +20,25 @@ aiTaskComponent.addTask(new MobTask(MobType.SKELETON));
 // Add AiTaskComponent to Droid entity
 skeleton.addComponent(aiTaskComponent);
 ```
+
+### Methods
+## animate()
+This method handles all the animations and sounds for every general mob.
+
+## changeState()
+This method handles all state changes of the general mob
+
+## enemyDetected()
+This method detects if a human entity is within proximity for melee mobs to attack. If a mob is stuck this method will also check nearby tiles and attack the closest human entity which is causing it to be stuck.
+
+## meleeAttack()
+Performs a melee attack by getting the combat stats of a target set by enemyDetected(). The base damage (10) of a general mob is then done to the target.
+
+## rangeAttack()
+Stops the movement of a ranged mob to shoot a projectile every few seconds and continues moving after.
+
+## setDodge()
+Sets dodge flag to true if mob is able to dodge projectiles.
+
+## dropCurrency()
+Drops currency upon death based on a predetermined probability.
