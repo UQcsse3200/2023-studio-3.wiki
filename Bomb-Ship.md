@@ -20,7 +20,7 @@ The Bomb Ship's functionality encompasses several vital aspects:
 * The Wander Task guides the Bomb Ship's movement, ensuring it roams within the designated area or follows a predefined path.
 
 **3. Wait Task**
-* At times, the Bomb Ship may need to wait for specific in-game conditions or events.
+* At times, the Bomb Ship may need to wait for specific in-game conditions or events , like the engineer count is less than 3.
 * The Wait Task is responsible for these idle periods, pausing the Bomb Ship's actions until a specified duration has passed.
 
 # Relevant Code Snippets
