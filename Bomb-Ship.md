@@ -13,7 +13,7 @@ The Bomb Ship's functionality encompasses several vital aspects:
 
 **1. Combat Task**
 * The Combat Task coordinates the Bomb Ship's engagement with enemy mobs.
-* It triggers attacks when viable targets are within range.
+* It triggers attacks when viable targets are within range and the engineer count is less than 3.
 
 **2. Wander Task**
 * Between combat encounters, the Bomb Ship employs a Wander Task to navigate the game world.
